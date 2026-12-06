@@ -1,0 +1,240 @@
+# Name a country
+fillers: country, the country of, republic of, kingdom of
+-- more
+United States|USA|US|America|United States of America
+Canada
+Mexico
+China
+Japan
+France
+Germany
+Italy
+Brazil
+Australia
+India
+Russia
+Spain
+United Kingdom|UK|Britain|Great Britain
+England
+Egypt
+South Africa
+Argentina
+Ireland
+Greece
+Sweden
+Norway
+South Korea|Korea
+New Zealand
+Switzerland
+Netherlands|Holland
+Portugal
+Poland
+Turkey|Turkiye
+Thailand
+Jamaica
+Peru
+Chile
+Colombia
+Cuba
+Kenya
+Nigeria
+Iceland
+Finland
+Denmark
+Belgium
+Austria
+Vietnam
+Philippines
+Indonesia
+Israel
+Iran
+Iraq
+Pakistan
+Afghanistan
+Saudi Arabia
+Morocco
+Ukraine
+Scotland
+Wales
+North Korea
+Venezuela
+Ecuador
+Bolivia
+Paraguay
+Uruguay
+Costa Rica
+Panama
+Honduras
+Guatemala
+El Salvador
+Nicaragua
+Belize
+Haiti
+Dominican Republic
+Puerto Rico
+Bahamas
+Barbados
+Trinidad and Tobago
+Grenada
+Saint Lucia
+Saint Vincent and the Grenadines
+Saint Kitts and Nevis
+Antigua and Barbuda
+Dominica
+Guyana
+Suriname
+French Guiana
+Greenland
+Malaysia
+Singapore
+Cambodia
+Laos
+Myanmar|Burma
+Bangladesh
+Nepal
+Bhutan
+Sri Lanka
+Maldives
+Mongolia
+Taiwan
+Hong Kong
+Macau
+Brunei
+East Timor|Timor-Leste
+Papua New Guinea
+Fiji
+Samoa
+Tonga
+Vanuatu
+Solomon Islands
+Kiribati
+Tuvalu
+Nauru
+Palau
+Marshall Islands
+Micronesia
+Kazakhstan
+Uzbekistan
+Turkmenistan
+Kyrgyzstan
+Tajikistan
+Azerbaijan
+Armenia
+Georgia
+Syria
+Lebanon
+Jordan
+Palestine
+Kuwait
+Qatar
+Bahrain
+United Arab Emirates|UAE
+Oman
+Yemen
+Libya
+Tunisia
+Algeria
+Sudan
+South Sudan
+Ethiopia
+Eritrea
+Djibouti
+Somalia
+Uganda
+Rwanda
+Burundi
+Tanzania
+Democratic Republic of the Congo|DRC|DR Congo|Zaire
+Republic of the Congo|Congo
+Gabon
+Equatorial Guinea
+Cameroon
+Central African Republic
+Chad
+Niger
+Mali
+Mauritania
+Senegal
+Gambia
+Guinea
+Guinea-Bissau
+Sierra Leone
+Liberia
+Ivory Coast|Cote d'Ivoire
+Ghana
+Togo
+Benin
+Burkina Faso
+Cape Verde|Cabo Verde
+Sao Tome and Principe
+Angola
+Zambia
+Zimbabwe
+Malawi
+Mozambique
+Botswana
+Namibia
+Lesotho
+Eswatini|Swaziland
+Madagascar
+Mauritius
+Seychelles
+Comoros
+Czech Republic|Czechia
+Slovakia
+Hungary
+Romania
+Bulgaria
+Serbia
+Croatia
+Slovenia
+Bosnia and Herzegovina|Bosnia
+Montenegro
+North Macedonia|Macedonia
+Albania
+Kosovo
+Moldova
+Belarus
+Lithuania
+Latvia
+Estonia
+Luxembourg
+Liechtenstein
+Monaco
+Andorra
+San Marino
+Vatican City|Vatican|Holy See
+Malta
+Cyprus
+Northern Ireland
+Western Sahara
+Somaliland
+Abkhazia
+Transnistria
+Northern Cyprus
+Kurdistan
+Tibet
+Yugoslavia
+Soviet Union|USSR
+Czechoslovakia
+East Germany
+Prussia
+Persia
+Siam
+Ceylon
+Rhodesia
+Zaire
+Burma
+Ottoman Empire
+Austria-Hungary
+Gran Colombia
+Wakanda
+Genovia
+Narnia
+Atlantis
+Latveria
+Freedonia
+Sokovia
+Panem
+Westeros
+Zamunda

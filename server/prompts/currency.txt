@@ -1,0 +1,324 @@
+# Name a currency
+fillers: currency, money
+Dollar|US dollar
+Euro
+Pound|British pound|Pound sterling
+Yen
+Peso
+Rupee
+Bitcoin
+Franc|Swiss franc
+Yuan|Renminbi
+Ruble|Rouble
+Canadian dollar
+Won
+Real
+Krona
+Krone
+Lira
+Rand
+Australian dollar
+Dinar
+Dirham
+Shekel
+Baht
+Zloty
+Forint
+Riyal
+Ringgit
+Rupiah
+Dong
+Peseta
+Drachma
+Mark|Deutsche mark
+Guilder
+Lira
+Naira
+Shilling
+Hryvnia
+Koruna
+Lev
+Leu
+Kuna
+Taka
+Kwacha
+Cedi
+Birr
+Tenge
+Som
+Manat
+Lari
+Dram
+Tugrik
+Kyat
+Kip
+Riel
+Ngultrum
+Pula
+Loti
+Lilangeni
+Ouguiya
+Pa'anga|Paanga
+Vatu
+Doubloon
+Ducat
+-- more
+Japanese yen
+Chinese yuan
+Indian rupee
+Mexican peso
+Brazilian real
+South African rand
+Russian ruble
+Turkish lira
+Swiss franc
+Swedish krona
+Norwegian krone
+Danish krone
+Icelandic krona
+Polish zloty
+Hungarian forint
+Czech koruna
+Romanian leu
+Bulgarian lev
+Serbian dinar
+Albanian lek|Lek
+Macedonian denar|Denar
+Bosnian mark|Convertible mark
+Moldovan leu
+Ukrainian hryvnia
+Belarusian ruble
+Georgian lari
+Armenian dram
+Azerbaijani manat
+Kazakh tenge
+Uzbek som|Sum
+Kyrgyz som
+Tajik somoni|Somoni
+Turkmen manat
+Mongolian tugrik
+Afghan afghani|Afghani
+Pakistani rupee
+Sri lankan rupee
+Nepalese rupee
+Mauritian rupee
+Seychellois rupee
+Maldivian rufiyaa|Rufiyaa
+Bangladeshi taka
+Bhutanese ngultrum
+Myanmar kyat
+Thai baht
+Lao kip
+Cambodian riel
+Vietnamese dong
+Malaysian ringgit
+Singapore dollar
+Brunei dollar
+Indonesian rupiah
+Philippine peso
+Hong kong dollar
+Macanese pataca|Pataca
+New taiwan dollar|Taiwan dollar
+South korean won
+North korean won
+New zealand dollar
+Fijian dollar
+Samoan tala|Tala
+Tongan pa'anga
+Papua new guinean kina|Kina
+Solomon islands dollar
+Vanuatu vatu
+CFP franc
+Canadian dollar
+Australian dollar
+Jamaican dollar
+Bahamian dollar
+Barbadian dollar
+Belize dollar
+Bermudian dollar
+Cayman islands dollar
+East caribbean dollar
+Trinidad and tobago dollar
+Guyanese dollar
+Surinamese dollar
+Liberian dollar
+Namibian dollar
+Zimbabwean dollar
+Haitian gourde|Gourde
+Dominican peso
+Cuban peso
+Argentine peso
+Chilean peso
+Colombian peso
+Uruguayan peso
+Peruvian sol|Sol
+Bolivian boliviano|Boliviano
+Paraguayan guarani|Guarani
+Venezuelan bolivar|Bolivar
+Costa rican colon|Colon
+Salvadoran colon
+Guatemalan quetzal|Quetzal
+Honduran lempira|Lempira
+Nicaraguan cordoba|Cordoba
+Panamanian balboa|Balboa
+Egyptian pound
+Lebanese pound
+Syrian pound
+Sudanese pound
+South sudanese pound
+Israeli new shekel
+Jordanian dinar
+Kuwaiti dinar
+Bahraini dinar
+Iraqi dinar
+Libyan dinar
+Tunisian dinar
+Algerian dinar
+Moroccan dirham
+UAE dirham|Emirati dirham
+Saudi riyal
+Qatari riyal
+Omani rial
+Yemeni rial
+Iranian rial|Rial
+Toman
+Nigerian naira
+Ghanaian cedi
+Kenyan shilling
+Ugandan shilling
+Tanzanian shilling
+Somali shilling
+Ethiopian birr
+Eritrean nakfa|Nakfa
+Rwandan franc
+Burundian franc
+Congolese franc
+Djiboutian franc
+Comorian franc
+Guinean franc
+West african cfa franc|CFA franc
+Central african cfa franc
+Malagasy ariary|Ariary
+Malawian kwacha
+Zambian kwacha
+Mozambican metical|Metical
+Angolan kwanza|Kwanza
+Botswana pula
+Lesotho loti
+Swazi lilangeni
+Gambian dalasi|Dalasi
+Sierra leonean leone|Leone
+Cape verdean escudo|Escudo
+Sao tome dobra|Dobra
+Mauritanian ouguiya
+Gibraltar pound
+Falkland islands pound
+Saint helena pound
+Manx pound
+Jersey pound
+Guernsey pound
+Scottish pound
+Irish pound|Punt
+Italian lira
+French franc
+Belgian franc
+Luxembourg franc
+Spanish peseta
+Portuguese escudo
+Greek drachma
+German mark|Deutschmark
+Austrian schilling
+Dutch guilder
+Finnish markka|Markka
+Estonian kroon|Kroon
+Latvian lats|Lats
+Lithuanian litas|Litas
+Slovak koruna
+Slovenian tolar|Tolar
+Croatian kuna
+Cypriot pound
+Maltese lira
+East german mark
+Reichsmark
+Soviet ruble
+Yugoslav dinar
+Sestertius
+Denarius
+Drachma
+Obol
+Talent
+Shekel
+Solidus
+Florin
+Ducat
+Doubloon
+Piece of eight|Pieces of eight
+Real de a ocho
+Thaler
+Guinea
+Crown
+Half crown
+Sovereign
+Farthing
+Shilling
+Penny|Pence
+Cent
+Nickel
+Dime
+Quarter
+Half dollar
+Gold coin
+Silver dollar
+Wampum
+Cowrie shells
+Rai stones
+Tally sticks
+Ethereum|Ether
+Litecoin
+Dogecoin
+Ripple|XRP
+Tether
+Cardano
+Solana
+Monero
+Stablecoin
+Euro
+US dollar
+British pound
+Yen
+Yuan
+Rupee
+Peso
+Ruble
+Won
+Real
+Rand
+Lira
+Franc
+Krona
+Krone
+Dinar
+Dirham
+Riyal
+Shekel
+Baht
+Zloty
+Forint
+Ringgit
+Rupiah
+Dong
+Bitcoin
+Gold
+Silver
+Schrute bucks
+Galleons|Galleon
+Sickles
+Knuts
+Gil
+Rupees
+Bottle caps
+V-bucks
+Robux
+Simoleons
+Monopoly money
+Dollar

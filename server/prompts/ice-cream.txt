@@ -1,0 +1,319 @@
+# Name an ice cream flavor
+fillers: ice cream, flavor, flavour, gelato
+Vanilla
+Chocolate
+Strawberry
+Mint chocolate chip|Mint chip|Mint
+Cookies and cream|Cookies n cream
+Cookie dough|Chocolate chip cookie dough
+Rocky road
+Butter pecan
+Coffee
+Neapolitan
+Pistachio
+Salted caramel|Caramel
+Chocolate chip
+Rainbow sherbet|Sherbet
+Birthday cake|Cake batter
+Moose tracks
+Mango
+Cherry garcia|Cherry
+Peanut butter
+Cotton candy
+Bubblegum
+Coconut
+Banana
+Lemon
+Raspberry
+Black cherry
+Rum raisin
+Green tea|Matcha
+French vanilla
+Dulce de leche
+Spumoni
+Tutti frutti
+Pumpkin
+Peach
+Maple walnut
+Cinnamon
+Honey lavender|Lavender
+Black sesame
+Ube
+Red bean
+Stracciatella
+Gelato
+Lucuma
+Earl grey
+Olive oil
+Ginger
+Black licorice|Licorice
+Rose
+Taro
+Durian
+-- more
+Double chocolate
+Dark chocolate
+White chocolate
+Milk chocolate
+Chocolate fudge
+Fudge brownie|Chocolate fudge brownie
+Brownie batter
+Chocolate peanut butter
+Peanut butter cup
+Reese's
+Snickers
+Twix
+Butterfinger
+Oreo
+Heath bar
+Toffee
+English toffee
+Butterscotch
+Butter brickle
+Caramel swirl
+Salted caramel pretzel
+Pretzel
+Caramel cone
+Sea salt caramel
+Dulce de leche
+Cajeta
+Praline
+Pralines and cream
+Butter pecan
+Butter almond
+Almond
+Toasted almond
+Hazelnut|Nocciola
+Gianduja
+Ferrero rocher
+Nutella
+Walnut
+Black walnut
+Maple
+Maple bacon
+Bacon
+Candied bacon
+Pecan pie
+Pumpkin pie
+Apple pie
+Cherry pie
+Key lime pie
+Lemon meringue
+Banana cream pie
+Banana pudding
+Bananas foster
+Chunky monkey
+Phish food
+Half baked
+Americone dream
+Cherry garcia
+Cookie monster
+Monster cookie
+Cookie butter|Biscoff
+Speculoos
+Snickerdoodle
+Gingerbread
+Sugar cookie
+Oatmeal cookie
+Chocolate chip cookie
+Cookies and cream
+Mint oreo
+Mint chip
+Peppermint
+Peppermint stick
+Candy cane
+Spearmint
+Chocolate mint
+Grasshopper
+Andes mint
+Thin mint
+Tiramisu
+Cannoli
+Cheesecake
+Strawberry cheesecake
+New york cheesecake
+Blueberry cheesecake
+Red velvet
+Cake batter
+Birthday cake
+Funfetti
+Confetti
+Unicorn
+Rainbow
+Cotton candy
+Bubble gum
+Superman
+Blue moon
+Moose tracks
+Rocky road
+Tin roof
+Spumoni
+Neapolitan
+Tutti frutti
+Rum raisin
+Eggnog
+Irish cream|Baileys
+Bourbon
+Whiskey
+Amaretto
+Kahlua
+Champagne
+Rose wine
+Beer
+Stout
+Coffee
+Espresso
+Mocha
+Mocha almond fudge
+Jamoca almond fudge
+Cappuccino
+Latte
+Affogato
+Vietnamese coffee
+Thai tea
+Chai
+Earl grey
+Matcha
+Green tea
+Black sesame
+Red bean
+Taro
+Ube
+Mango
+Lychee
+Durian
+Jackfruit
+Coconut
+Toasted coconut
+Pineapple
+Passion fruit
+Guava
+Papaya
+Dragon fruit
+Kiwi
+Watermelon
+Cantaloupe
+Honeydew
+Peach
+Peach cobbler
+Apricot
+Plum
+Fig
+Date
+Raspberry
+Black raspberry
+Raspberry ripple
+Blackberry
+Blueberry
+Mixed berry
+Strawberry
+Strawberry shortcake
+Cherry
+Black cherry
+Sour cherry
+Amarena|Amarena cherry
+Cranberry
+Pomegranate
+Grape
+Orange
+Orange creamsicle|Creamsicle
+Blood orange
+Lemon
+Lime
+Grapefruit
+Yuzu
+Lemon sorbet
+Raspberry sorbet
+Mango sorbet
+Sherbet
+Rainbow sherbet
+Orange sherbet
+Lime sherbet
+Frozen yogurt
+Vanilla bean
+Madagascar vanilla
+Tahitian vanilla
+Sweet cream
+Fior di latte
+Stracciatella
+Cream
+Malt|Malted milk
+Chocolate malt
+Milk
+Honey
+Honeycomb|Hokey pokey
+Lavender
+Rose
+Rosewater
+Saffron
+Pistachio
+Cardamom
+Kulfi
+Mango kulfi
+Cinnamon
+Ginger
+Nutmeg
+Pumpkin spice
+Sweet potato
+Corn
+Avocado
+Olive oil
+Basil
+Mint
+Cucumber
+Tomato
+Beet
+Goat cheese
+Ricotta
+Mascarpone
+Blue cheese
+Pepper
+Chili
+Mexican chocolate
+Spicy chocolate
+Garlic
+Wasabi
+Soy sauce
+Miso
+Brown butter
+Butter
+Popcorn
+Caramel popcorn
+Kettle corn
+Cereal milk
+Fruity pebbles
+Cinnamon toast crunch
+Lucky charms
+Marshmallow
+S'mores
+Rocky road
+Campfire
+Licorice
+Black licorice
+Root beer
+Root beer float
+Cola
+Dr pepper
+Mountain dew
+Grape soda
+Blue raspberry
+Sour apple
+Green apple
+Apple
+Pear
+Caramel apple
+Banana split
+Peanut butter
+Peanut butter and jelly
+Graham cracker
+Animal cracker
+Cookie dough
+Chocolate chip cookie dough
+Brownie
+Brownie sundae
+Hot fudge
+Chocolate chip
+Mint chocolate chip
+Chocolate
+Vanilla
+Strawberry

@@ -101,7 +101,9 @@ function createServer({ statsFile, gameOpts } = {}) {
 if (require.main === module) {
   const port = Number(process.env.PORT) || 3000;
   const statsFile = process.env.STATS_FILE || path.join(__dirname, '..', 'data', 'stats.json');
-  const { server, stats } = createServer({ statsFile });
+  // Optional safety cap on players per room; unset or 0 means no limit.
+  const maxPlayers = Number(process.env.MAX_PLAYERS) || 0;
+  const { server, stats } = createServer({ statsFile, gameOpts: { maxPlayers } });
   server.listen(port, () => console.log(`Nebulous running on http://localhost:${port}`));
   const shutdown = () => {
     stats.flush();

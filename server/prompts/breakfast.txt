@@ -1,0 +1,378 @@
+# Name something people eat for breakfast
+fillers: breakfast, for breakfast
+Eggs|Egg
+Cereal
+Pancakes|Pancake
+Bacon
+Toast
+Oatmeal|Porridge
+Waffles|Waffle
+Yogurt|Yoghurt
+Sausage
+Bagel
+French toast
+Muffin
+Fruit
+Banana
+Croissant
+Omelette|Omelet
+Hash browns
+Granola
+Smoothie
+Biscuits and gravy|Biscuit
+Donut|Doughnut
+Avocado toast
+Breakfast burrito
+Scrambled eggs
+Grits
+Ham
+Cinnamon roll
+Eggs benedict
+Quiche
+Leftover pizza|Pizza
+Crepe
+Toaster pastry|Pop tart
+English muffin
+Danish
+Scone
+Congee
+Miso soup
+Shakshuka
+Huevos rancheros
+Chilaquiles
+Kippers
+Black pudding
+Baked beans|Beans
+Natto
+Idli
+Dosa
+Paratha
+Arepa
+Lox
+Corned beef hash
+Kedgeree
+Muesli
+-- more
+Fried eggs
+Poached eggs
+Boiled eggs|Hard boiled eggs
+Soft boiled eggs
+Sunny side up eggs
+Over easy eggs
+Deviled eggs
+Egg sandwich
+Bacon egg and cheese|BEC
+Sausage mcmuffin
+Egg mcmuffin|McMuffin
+Breakfast sandwich
+Breakfast taco
+Breakfast pizza
+Breakfast casserole
+Frittata
+Strata
+Egg bites
+Egg white omelette
+Steak and eggs
+Chicken and waffles
+Fried chicken
+Country ham
+Canadian bacon
+Turkey bacon
+Sausage links
+Sausage patty
+Scrapple
+Spam
+Spam musubi
+Loco moco
+Fried rice
+Rice
+Rice porridge
+Jook
+Juk
+Okayu
+Tamagoyaki
+Natto rice
+Onigiri
+Grilled fish
+Salmon
+Smoked salmon
+Bagel and lox
+Bagel with cream cheese
+Everything bagel
+Toast and jam
+Jam
+Jelly
+Marmalade
+Peanut butter toast
+Nutella
+Butter toast
+Cinnamon toast
+Texas toast
+Sourdough toast
+Rye toast
+Fairy bread
+Vegemite toast|Vegemite
+Marmite
+Beans on toast
+Cheese on toast
+Welsh rarebit
+Eggs on toast
+Mushrooms on toast
+Fried bread
+Fried tomato
+Grilled tomato
+Full english breakfast|Fry up|Full English
+Full irish
+Ulster fry
+Scottish breakfast
+Haggis
+White pudding
+Potato farl
+Soda bread
+Tattie scones
+Bubble and squeak
+Hash
+Home fries
+Breakfast potatoes
+Tater tots
+Latkes
+Rosti
+Potato pancakes
+Blini
+Syrniki
+Kasha
+Buckwheat
+Semolina
+Cream of wheat
+Farina
+Polenta
+Cornmeal mush
+Johnnycakes
+Hoecakes
+Cornbread
+Biscuit
+Sausage gravy
+Sawmill gravy
+Red eye gravy
+Shrimp and grits
+Cheese grits
+Fried green tomatoes
+Pancakes
+Blueberry pancakes
+Chocolate chip pancakes
+Buttermilk pancakes
+Silver dollar pancakes
+Dutch baby
+Swedish pancakes
+Kaiserschmarrn
+Belgian waffles
+Liege waffles
+Frozen waffles|Eggo
+French toast sticks
+Crepes
+Galette
+Croissant
+Pain au chocolat|Chocolate croissant
+Almond croissant
+Brioche
+Kouign amann
+Bear claw
+Danish pastry
+Strudel
+Turnover
+Kolache
+Coffee cake
+Banana bread
+Zucchini bread
+Pumpkin bread
+Scones
+Crumpets
+English muffins
+Muffins
+Blueberry muffin
+Bran muffin
+Morning glory muffin
+Breakfast bar|Granola bar
+Protein bar
+Protein shake
+Smoothie bowl
+Acai bowl
+Chia pudding
+Overnight oats
+Steel cut oats
+Instant oatmeal
+Porridge
+Bircher muesli
+Yogurt parfait
+Greek yogurt
+Skyr
+Kefir
+Cottage cheese
+Fruit salad
+Berries
+Grapefruit
+Orange
+Apple
+Melon
+Orange juice
+Coffee
+Tea
+Hot chocolate
+Milk
+Chocolate milk
+Cereal with milk
+Cornflakes
+Frosted flakes
+Cheerios
+Froot loops
+Lucky charms
+Cinnamon toast crunch
+Rice krispies
+Raisin bran
+Special k
+Cocoa puffs
+Captain crunch
+Honey nut cheerios
+Weetabix
+Shredded wheat
+Bran flakes
+Granola
+Muesli
+Pop-tarts
+Toaster strudel
+Doughnuts
+Donut holes
+Cronut
+Beignets
+Churros
+Sopapillas
+Pan dulce|Concha
+Huevos divorciados
+Huevos a la mexicana
+Migas
+Breakfast burrito
+Breakfast quesadilla
+Tamales
+Menudo
+Pozole
+Gallo pinto
+Mangu
+Arepas
+Empanadas
+Pao de queijo
+Tapioca
+Ackee and saltfish
+Johnny cakes
+Fry jacks
+Bake and saltfish
+Doubles
+Roti
+Puri
+Poha
+Upma
+Paratha
+Aloo paratha
+Idli sambar
+Dosa
+Masala dosa
+Uttapam
+Vada
+Pongal
+Chole bhature
+Halwa puri
+Paratha and chai
+Nihari
+Paya
+Ful medames
+Falafel
+Hummus
+Labneh
+Manakish
+Shakshouka
+Menemen
+Simit
+Turkish breakfast
+Borek
+Khachapuri
+Pierogi
+Twarog
+Fried halloumi
+Feta
+Olives
+Tomatoes and cucumbers
+Bread and butter
+Cheese
+Cold cuts
+Salami
+Ham
+Liverwurst
+Pickled herring
+Rye bread
+Knackebrod|Crispbread
+Smorrebrod
+Kanelbulle|Cinnamon bun
+Pastry
+Baguette
+Tartine
+Croque madame
+Croque monsieur
+Pain perdu
+Brioche toast
+Cornetto
+Sfogliatella
+Maritozzo
+Biscotti
+Cappuccino
+Espresso
+Latte
+Congee
+Youtiao
+Soy milk
+Baozi|Bao
+Jianbing
+Dim sum
+Shumai
+Har gow
+Zongzi
+Banh mi
+Pho
+Xoi
+Nasi lemak
+Roti canai
+Kaya toast
+Nasi goreng
+Bubur ayam
+Silog
+Tapsilog
+Longsilog
+Champorado
+Pandesal
+Spanish omelette|Tortilla espanola
+Pan con tomate
+Churros con chocolate
+Tostada
+Medialunas
+Facturas
+Mate
+Dulce de leche toast
+Leftovers
+Cold pizza
+Ramen
+Instant noodles
+Chips
+Avocado toast
+Eggs benedict
+Eggs florentine
+Eggs royale
+Huevos rancheros
+Chilaquiles
+Quiche
+Waffles
+Pancakes
+French toast
+Bacon
+Sausage
+Eggs
+Toast
+Cereal
+Oatmeal

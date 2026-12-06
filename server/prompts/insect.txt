@@ -1,0 +1,263 @@
+# Name an insect or bug
+fillers: insect, bug, bugs
+-- more
+Ant
+Bee
+Butterfly
+Fly|Housefly
+Mosquito
+Ladybug|Ladybird
+Spider
+Grasshopper
+Beetle
+Cockroach|Roach
+Dragonfly
+Wasp
+Moth
+Cricket
+Caterpillar
+Firefly|Lightning bug
+Praying mantis|Mantis
+Flea
+Termite
+Bumblebee
+Honeybee
+Hornet
+Yellow jacket
+Tick
+Louse|Lice
+Bed bug
+Gnat
+Fruit fly
+Horsefly
+Stink bug
+Centipede
+Millipede
+Scorpion
+Earwig
+Silverfish
+Aphid
+Cicada
+Locust
+Katydid
+Walking stick|Stick insect
+Leaf insect
+Weevil
+Dung beetle
+Stag beetle
+Rhinoceros beetle
+Hercules beetle
+Goliath beetle
+June bug|June beetle
+Japanese beetle
+Potato beetle
+Click beetle
+Bombardier beetle
+Tiger beetle
+Ground beetle
+Water beetle
+Diving beetle
+Whirligig beetle
+Carpet beetle
+Bark beetle
+Longhorn beetle
+Blister beetle
+Firebug
+Assassin bug
+Water strider|Pond skater
+Water boatman
+Backswimmer
+Giant water bug
+Kissing bug
+Leafhopper
+Planthopper
+Treehopper
+Spittlebug
+Mealybug
+Scale insect
+Whitefly
+Thrips
+Lacewing
+Antlion
+Doodlebug
+Dobsonfly
+Hellgrammite
+Alderfly
+Snakefly
+Scorpionfly
+Mayfly
+Stonefly
+Caddisfly
+Damselfly
+Crane fly|Daddy longlegs
+Harvestman
+Horse fly
+Deer fly
+Botfly
+Blowfly|Bluebottle
+Bottle fly
+Flesh fly
+Tsetse fly
+Sand fly
+Black fly
+Midge
+No-see-um
+Hoverfly
+Robber fly
+Bee fly
+Drone fly
+Carpenter ant
+Fire ant
+Army ant
+Leafcutter ant
+Bullet ant
+Weaver ant
+Honeypot ant
+Bulldog ant
+Velvet ant
+Sugar ant
+Carpenter bee
+Mason bee
+Leafcutter bee
+Sweat bee
+Killer bee|Africanized bee
+Orchid bee
+Stingless bee
+Paper wasp
+Mud dauber
+Potter wasp
+Tarantula hawk
+Cicada killer
+Spider wasp
+Fig wasp
+Gall wasp
+Ichneumon wasp
+Sawfly
+Murder hornet|Asian giant hornet
+European hornet
+Bald-faced hornet
+Monarch butterfly|Monarch
+Swallowtail
+Painted lady
+Red admiral
+Blue morpho
+Cabbage white
+Viceroy
+Mourning cloak
+Skipper
+Fritillary
+Birdwing
+Luna moth
+Atlas moth
+Hawk moth|Sphinx moth
+Hummingbird moth
+Silk moth|Silkworm
+Gypsy moth
+Clothes moth
+Tiger moth
+Death's-head hawkmoth
+Owl moth
+Rosy maple moth
+Inchworm
+Woolly bear
+Hornworm
+Tomato hornworm
+Armyworm
+Cutworm
+Bagworm
+Grub
+Maggot
+Larva
+Nymph
+Pupa
+Mole cricket
+Camel cricket|Cave cricket
+Jerusalem cricket
+Weta
+Mantisfly
+Orchid mantis
+Ghost mantis
+Devil's flower mantis
+Cockchafer|Maybug
+Glowworm
+Jewel beetle
+Rove beetle
+Darkling beetle
+Mealworm
+Superworm
+Waxworm
+Booklouse
+Bark louse
+Springtail
+Bristletail
+Firebrat
+Pill bug|Roly poly|Woodlouse
+Sow bug
+Mite
+Dust mite
+Chigger
+Spider mite
+Tarantula
+Black widow
+Brown recluse
+Wolf spider
+Jumping spider
+Huntsman spider
+Orb weaver
+Garden spider
+Trapdoor spider
+Funnel-web spider
+Daddy long-legs spider
+Cellar spider
+Crab spider
+Fishing spider
+Peacock spider
+Camel spider
+Whip scorpion
+Vinegaroon
+Pseudoscorpion
+Pincher bug
+Hissing cockroach
+German cockroach
+American cockroach
+Palmetto bug
+Water bug
+Lubber grasshopper
+Desert locust
+Cicada nymph
+Periodical cicada
+Mantid
+Termite queen
+Queen bee
+Drone
+Worker bee
+Hercules moth
+Owlet moth
+Lantern fly|Spotted lanternfly
+Emerald ash borer
+Boll weevil
+Asian lady beetle
+Kudzu bug
+Chinch bug
+Squash bug
+Lygus bug
+Box elder bug
+Shield bug
+Ambush bug
+Wheel bug
+Treehopper
+Thorn bug
+Peanut-head bug
+Giraffe weevil
+Titan beetle
+Atlas beetle
+Rainbow stag beetle
+Golden tortoise beetle
+Ant-mimic spider
+Bagworm moth
+Snow flea
+Ice crawler
+Gladiator bug
+Zorapteran
+Webspinner
+Rock crawler

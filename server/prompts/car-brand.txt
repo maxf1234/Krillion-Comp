@@ -1,0 +1,335 @@
+# Name a car brand
+fillers: car, cars, motors, motor company, automobile
+Toyota
+Ford
+Honda
+Chevrolet|Chevy
+Tesla
+BMW
+Mercedes|Mercedes-Benz
+Nissan
+Audi
+Volkswagen|VW
+Hyundai
+Jeep
+Kia
+Subaru
+Porsche
+Ferrari
+Lamborghini
+Mazda
+Dodge
+Lexus
+Volvo
+Cadillac
+Buick
+GMC
+Chrysler
+Ram
+Mitsubishi
+Jaguar
+Land Rover
+Bentley
+Rolls-Royce|Rolls Royce
+Maserati
+Acura
+Infiniti
+Lincoln
+Mini
+Fiat
+Alfa Romeo
+Peugeot
+Renault
+Aston Martin
+McLaren
+Bugatti
+Genesis
+Rivian
+Lucid
+Polestar
+Citroen
+Skoda
+Seat
+Lotus
+Koenigsegg
+Pagani
+Saab
+Pontiac
+Oldsmobile
+Saturn
+Plymouth
+Lada
+Tata
+BYD
+Dacia
+Opel
+Vauxhall
+Suzuki
+Daihatsu
+DeLorean
+-- more
+Mercedes-AMG|AMG
+Maybach
+Smart
+Mini cooper
+Range rover
+Jaguar land rover
+Lotus
+Morgan
+TVR
+Caterham
+Ariel
+Noble
+Ginetta
+MG
+Rover
+Austin
+Morris
+Triumph
+Sunbeam
+Hillman
+Humber
+Riley
+Wolseley
+Vauxhall
+Jensen
+Bristol
+AC Cars|AC
+De Tomaso
+Lancia
+Abarth
+Autobianchi
+Iso
+Bizzarrini
+Pagani
+Bugatti
+Ferrari
+Lamborghini
+Maserati
+Alfa romeo
+Fiat
+Innocenti
+Cupra
+Seat
+Hispano-Suiza
+Pegaso
+Opel
+Borgward
+Wartburg
+Trabant
+Horch
+DKW
+Auto Union
+Wanderer
+NSU
+Gumpert|Apollo
+Wiesmann
+Brabus
+Alpina
+Ruf
+Gemballa
+Mansory
+Isdera
+Artega
+Melkus
+Peugeot
+Citroen
+DS|DS Automobiles
+Renault
+Alpine
+Bugatti
+Venturi
+Matra
+Simca
+Talbot
+Panhard
+Facel vega
+Delahaye
+Delage
+Hotchkiss
+Aixam
+Ligier
+Microcar
+Volvo
+Saab
+Polestar
+Koenigsegg
+Scania
+Spyker
+DAF
+Donkervoort
+Skoda
+Tatra
+Praga
+Lada
+GAZ|Volga
+UAZ
+ZiL
+Moskvitch
+Aurus
+Kamaz
+Zastava
+Yugo
+Dacia
+Aro
+FSO
+Polonez
+Toyota
+Lexus
+Scion
+Daihatsu
+Hino
+Honda
+Acura
+Nissan
+Infiniti
+Datsun
+Mazda
+Mitsubishi
+Subaru
+Suzuki
+Isuzu
+Mitsuoka
+Hyundai
+Kia
+Genesis
+Daewoo
+SsangYong|KG Mobility
+Samsung motors
+Renault samsung
+BYD
+Geely
+Great wall|Great wall motors|GWM
+Haval
+Chery
+Changan
+SAIC
+Roewe
+MG motor
+Hongqi
+FAW
+Dongfeng
+GAC
+Aion
+Nio
+XPeng
+Li Auto|Li
+Zeekr
+Lynk & Co|Lynk and Co
+Wuling
+Baojun
+JAC
+BAIC
+Jetour
+Ora
+Tank
+Leapmotor
+Hozon|Neta
+Avatr
+Aito
+Xiaomi
+Seres
+Voyah
+Denza
+Yangwang
+Fangchengbao
+Tata
+Mahindra
+Maruti suzuki|Maruti
+Hindustan motors|Ambassador
+Force motors
+Ashok leyland
+Proton
+Perodua
+Vinfast
+Holden
+HSV
+Ford australia
+Toyota australia
+Tesla
+Rivian
+Lucid
+Fisker
+Faraday future
+Karma
+Canoo
+Lordstown
+Nikola
+Aptera
+Scout
+Slate
+Chevrolet
+Buick
+Cadillac
+GMC
+Pontiac
+Oldsmobile
+Saturn
+Hummer
+Geo
+Oakland
+LaSalle
+Ford
+Lincoln
+Mercury
+Edsel
+Continental
+Chrysler
+Dodge
+Ram
+Jeep
+Plymouth
+DeSoto
+Imperial
+Eagle
+AMC
+Nash
+Hudson
+Rambler
+Studebaker
+Packard
+Kaiser
+Frazer
+Willys
+Tucker
+Cord
+Auburn
+Duesenberg
+Pierce-arrow
+Stutz
+Checker
+International harvester
+Shelby
+Saleen
+SSC
+Hennessey
+Rossion
+Panoz
+Mosler
+Vector
+Callaway
+Lyons
+Czinger
+Rezvani
+Local motors
+Bollinger
+Mack
+Peterbilt
+Kenworth
+Freightliner
+Navistar
+Western star
+Volvo trucks
+KTM
+BMW
+Audi
+Volkswagen
+Porsche
+Mercedes-Benz
+Bentley
+Rolls-Royce
+Aston Martin
+McLaren
+Land Rover
+Jaguar
+Mini

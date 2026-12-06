@@ -1,0 +1,186 @@
+# Name a constellation
+fillers: constellation, the constellation
+Orion
+Big Dipper|Ursa Major|Great Bear
+Little Dipper|Ursa Minor|Little Bear
+Cassiopeia
+Scorpius|Scorpio
+Leo
+Taurus
+Gemini
+Aries
+Cancer
+Virgo
+Libra
+Sagittarius
+Capricornus|Capricorn
+Aquarius
+Pisces
+Draco
+Pegasus
+Andromeda
+Cygnus
+Southern Cross|Crux
+Perseus
+Hercules
+Lyra
+Canis Major
+Aquila
+Ophiuchus
+Centaurus
+Bootes
+Cepheus
+Canis Minor
+Auriga
+Corona Borealis
+Hydra
+Lepus
+Monoceros
+Phoenix
+Carina
+Vela
+Puppis
+Delphinus
+Sagitta
+Vulpecula
+Lacerta
+Camelopardalis
+Chamaeleon
+Fornax
+Pyxis
+Microscopium
+Sculptor
+Telescopium
+Antlia
+Mensa
+Norma
+Circinus
+Horologium
+-- more
+Andromeda
+Antlia
+Apus
+Aquarius
+Aquila
+Ara
+Aries
+Auriga
+Bootes
+Caelum
+Camelopardalis
+Cancer
+Canes Venatici
+Canis Major
+Canis Minor
+Capricornus
+Carina
+Cassiopeia
+Centaurus
+Cepheus
+Cetus
+Chamaeleon
+Circinus
+Columba
+Coma Berenices
+Corona Australis
+Corona Borealis
+Corvus
+Crater
+Crux
+Cygnus
+Delphinus
+Dorado
+Draco
+Equuleus
+Eridanus
+Fornax
+Gemini
+Grus
+Hercules
+Horologium
+Hydra
+Hydrus
+Indus
+Lacerta
+Leo
+Leo Minor
+Lepus
+Libra
+Lupus
+Lynx
+Lyra
+Mensa
+Microscopium
+Monoceros
+Musca
+Norma
+Octans
+Ophiuchus
+Orion
+Pavo
+Pegasus
+Perseus
+Phoenix
+Pictor
+Pisces
+Piscis Austrinus
+Puppis
+Pyxis
+Reticulum
+Sagitta
+Sagittarius
+Scorpius
+Sculptor
+Scutum
+Serpens
+Sextans
+Taurus
+Telescopium
+Triangulum
+Triangulum Australe
+Tucana
+Ursa Major
+Ursa Minor
+Vela
+Virgo
+Volans
+Vulpecula
+Argo Navis
+Orion's belt
+Pleiades|Seven sisters
+Summer triangle
+Winter triangle
+Hyades
+Plough|The plough
+Sickle
+Teapot
+Northern cross
+Great square of pegasus
+Keystone
+Spring triangle
+Winter hexagon
+False cross
+Diamond cross
+Coalsack
+Emu in the sky
+Big bear
+Little bear
+Scorpion
+Hunter
+Swan
+Lion
+Bull
+Twins
+Ram
+Crab
+Scales
+Archer
+Water bearer
+Fish
+Goat
+Maiden
+Eagle
+Dolphin
+Dragon
+Lyre
+Crown

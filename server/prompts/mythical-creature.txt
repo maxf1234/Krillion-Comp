@@ -1,0 +1,301 @@
+# Name a mythical creature
+fillers: mythical creature, creature, mythical, monster
+-- more
+Dragon
+Unicorn
+Mermaid
+Phoenix
+Vampire
+Werewolf
+Bigfoot|Sasquatch
+Fairy
+Griffin|Gryphon
+Centaur
+Pegasus
+Loch ness monster|Nessie
+Yeti|Abominable snowman
+Minotaur
+Medusa
+Kraken
+Troll
+Goblin
+Elf
+Dwarf
+Gnome
+Leprechaun
+Ghost
+Zombie
+Mummy
+Sphinx
+Cyclops
+Hydra
+Chimera
+Basilisk
+Banshee
+Siren
+Harpy
+Gorgon
+Cerberus
+Chupacabra
+Mothman
+Jersey devil
+Thunderbird
+Wendigo
+Skinwalker
+Kitsune
+Tanuki
+Kappa
+Oni
+Tengu
+Yokai
+Baku
+Kirin|Qilin
+Chinese dragon
+Fenghuang
+Nian
+Pixiu
+Shisa
+Naga
+Garuda
+Rakshasa
+Vetala
+Makara
+Airavata
+Kamadhenu
+Djinn|Genie|Jinn
+Ifrit
+Ghoul
+Roc
+Simurgh
+Huma
+Lamassu
+Manticore
+Cockatrice
+Wyvern
+Wyrm
+Lindworm
+Amphisbaena
+Hippogriff
+Hippocampus
+Satyr
+Faun
+Nymph
+Dryad
+Naiad
+Nereid
+Selkie
+Kelpie
+Each-uisge
+Merrow
+Kobold
+Brownie
+Pixie
+Sprite
+Imp
+Changeling
+Boggart
+Bogeyman|Boogeyman
+Black dog
+Barghest
+Grim
+Hellhound
+Fenrir
+Jormungandr|Midgard serpent
+Sleipnir
+Ratatoskr
+Nidhogg
+Valkyrie
+Draugr
+Jotunn|Frost giant
+Giant
+Ogre
+Orc
+Titan
+Golem
+Homunculus
+Gargoyle
+Grotesque
+Succubus
+Incubus
+Demon
+Devil
+Angel
+Cherub
+Seraph
+Behemoth
+Leviathan
+Ziz
+Dybbuk
+Lilith
+Lamia
+Empusa
+Echidna
+Typhon
+Scylla
+Charybdis
+Ladon
+Python
+Argus
+Talos
+Arachne
+Furies|Erinyes
+Fates
+Graeae
+Stymphalian birds
+Nemean lion
+Calydonian boar
+Erymanthian boar
+Ceryneian hind
+Geryon
+Orthrus
+Cetus
+Polyphemus
+Pan
+Puck
+Will-o'-the-wisp
+Jack-o'-lantern
+Headless horseman
+Dullahan
+Pooka|Puca
+Bunyip
+Yowie
+Drop bear
+Taniwha
+Patupaiarehe
+Menehune
+Nightmarchers
+Aswang
+Manananggal
+Tikbalang
+Kapre
+Duwende
+Pontianak
+Penanggalan
+Toyol
+Jiangshi
+Hulijing
+Gumiho
+Dokkaebi
+Bakeneko
+Nekomata
+Jorogumo
+Yuki-onna
+Rokurokubi
+Nue
+Raiju
+Tsuchinoko
+Ningen
+Cadborosaurus
+Ogopogo
+Champ
+Mokele-mbembe
+Grootslang
+Tokoloshe
+Adze
+Anansi
+Mami wata
+Impundulu
+Ninki nanka
+Kongamato
+Ahool
+Orang pendek
+Almas
+Mapinguari
+Curupira
+Boitata
+Saci
+El cuco
+La llorona
+Nahual
+Quetzalcoatl
+Ahuizotl
+Cipactli
+Camazotz
+Alicanto
+Trauco
+Encantado|Boto
+Pishtaco
+Tlaloc
+Jackalope
+Snallygaster
+Hodag
+Fresno nightcrawler
+Dover demon
+Flatwoods monster
+Lizard man
+Goatman
+Pope lick monster
+Beast of bray road
+Skunk ape
+Grassman
+Wampus cat
+Slender man
+Rake
+Krampus
+Befana
+Tooth fairy
+Easter bunny
+Santa claus
+Sandman
+Jack frost
+Baba yaga
+Koschei
+Firebird
+Zmey
+Rusalka
+Vila
+Domovoi
+Leshy
+Vodyanoy
+Kikimora
+Bannik
+Strigoi
+Moroi
+Upir
+Nosferatu
+Dhampir
+Lich
+Wraith
+Specter|Spectre
+Poltergeist
+Revenant
+Shade
+Phantom
+Wight
+Shapeshifter
+Doppelganger
+Fetch
+Tulpa
+Elemental
+Salamander
+Sylph
+Undine
+Thunderbird
+Wolpertinger
+Tatzelwurm
+Nixie
+Lorelei
+Erlking
+Rubezahl
+Krampus
+Ent
+Hobbit
+Balrog
+Nazgul
+Dementor
+Thestral
+Hippogriff
+Basilisk
+Niffler
+Bowtruckle
+Demogorgon
+Godzilla
+King kong
+Mothra
+Pokemon
+Smurf
+Ewok
+Wookiee
+Gremlin
+Cthulhu
+Shoggoth

@@ -10,17 +10,24 @@
     me: null,
     room: null,
     retry: 0,
-    queued: false,
     roundEnd: 0,
-    roundMs: 25000,
+    roundTotal: 25000,
     raf: 0,
     lastTyping: 0,
     locked: false,
+    playing: false, // taking part in the current round
+    statuses: new Map(), // playerId -> 'typing' | 'locked'
+    idleTimers: new Map(),
     autoTimer: 0,
+    lobbyTimer: 0,
+    clockSkew: 0,
+    gameOverSeen: false,
   };
 
   // ---------- screens ----------
+  let current = 'home';
   function show(name) {
+    current = name;
     document.querySelectorAll('.screen').forEach((s) => s.classList.toggle('active', s.id === 'screen-' + name));
     if (name !== 'round') cancelAnimationFrame(state.raf);
   }
@@ -49,7 +56,6 @@
     ws.onmessage = (e) => onMessage(JSON.parse(e.data));
     ws.onclose = () => {
       $('conn').classList.remove('hidden');
-      state.queued = false;
       const delay = Math.min(8000, 500 * 2 ** state.retry++);
       setTimeout(connect, delay);
     };
@@ -66,26 +72,35 @@
     return n || 'Stargazer';
   }
 
+  const nameOf = (id) => state.room?.players.find((p) => p.id === id)?.name || 'Someone';
+
   // ---------- message handling ----------
   function onMessage(m) {
     switch (m.t) {
       case 'joined':
         state.me = m.you;
+        state.gameOverSeen = false;
         sessionStorage.setItem('nebulous-seat', JSON.stringify({ code: m.code, token: m.token }));
-        history.replaceState(null, '', '/r/' + m.code);
+        history.replaceState(null, '', m.quick ? '/' : '/r/' + m.code);
         break;
       case 'room':
         state.room = m;
-        if (m.state === 'lobby') renderLobby();
+        state.clockSkew = m.serverNow - Date.now();
+        if (m.state === 'lobby' || (m.state === 'finished' && !state.gameOverSeen)) renderLobby();
+        if (current === 'over') renderOverVotes();
         renderScores();
+        renderCrewFeed();
         break;
-      case 'queued':
-        state.queued = true;
-        show('queue');
-        break;
-      case 'unqueued':
-        state.queued = false;
-        show('home');
+      case 'spectate':
+        state.playing = false;
+        show('round');
+        $('screen-round').classList.add('watching');
+        $('spectate-msg').classList.remove('hidden');
+        $('rd-label').textContent = `Round ${m.n} of ${m.total}`;
+        $('rd-prompt').textContent = 'Match in progress…';
+        $('answer-form').classList.add('hidden');
+        $('feedback').classList.add('hidden');
+        $('locked-msg').classList.add('hidden');
         break;
       case 'countdown':
         startCountdown(m);
@@ -94,38 +109,42 @@
         startRound(m);
         break;
       case 'locked':
-        lockIn(m.text);
+        lockIn(m);
         break;
-      case 'opp':
-        setOpp(m.status);
+      case 'invalid':
+        showInvalid(m);
+        break;
+      case 'status':
+        setStatus(m.id, m.status);
         break;
       case 'reveal':
         // Let the supernova finish exploding before flipping the cards.
-        if ($('nova').classList.contains('exploded') && $('screen-round').classList.contains('active')) {
-          setTimeout(() => renderReveal(m), 1100);
-        } else renderReveal(m);
+        if ($('nova').classList.contains('exploded') && current === 'round') setTimeout(() => renderReveal(m), 1100);
+        else renderReveal(m);
         break;
       case 'ready':
-        if (m.id !== state.me) $('rv-auto').textContent = 'Opponent is ready for the next round.';
+        if (m.id !== state.me && $('btn-next').disabled) {
+          $('rv-auto').textContent = m.waiting ? `Waiting for ${m.waiting} more player${m.waiting > 1 ? 's' : ''}…` : '';
+        }
         break;
       case 'gameOver':
         renderGameOver(m);
         break;
-      case 'rematchVote':
-        $('ov-rematch').textContent = m.id === state.me ? 'Waiting for your opponent to accept…' : 'Your opponent wants a rematch!';
+      case 'dropped':
+        toast(`${m.name} lost signal. Holding their seat…`);
         break;
-      case 'oppDropped':
-        if (m.id !== state.me) toast('Opponent lost signal. Holding their seat…');
+      case 'back':
+        toast(`${m.name} is back!`);
         break;
-      case 'oppBack':
-        if (m.id !== state.me) toast('Opponent is back!');
+      case 'left':
+        if (m.id !== state.me) toast(`${m.name} left.`);
         break;
-      case 'oppLeft':
-        toast('Your opponent left the game.');
+      case 'notice':
+        toast(m.msg);
         break;
       case 'error':
         toast(m.msg);
-        if (/No room|full|already started/.test(m.msg)) {
+        if (/No room|full/.test(m.msg)) {
           sessionStorage.removeItem('nebulous-seat');
           if (location.pathname !== '/') history.replaceState(null, '', '/');
           show('home');
@@ -152,7 +171,7 @@
     };
     $('btn-join').onclick = join;
     $('join-code').addEventListener('keydown', (e) => e.key === 'Enter' && join());
-    $('btn-cancel-queue').onclick = () => send({ t: 'cancelQuick' });
+    $('btn-cancel-queue').onclick = leave;
 
     fetch('/api/daily').then((r) => r.json()).then((d) => ($('daily-prompt').textContent = `“${d.prompt}”`)).catch(() => {});
   }
@@ -160,21 +179,31 @@
   // ---------- lobby ----------
   function renderLobby() {
     const r = state.room;
-    show('lobby');
     const isHost = r.host === state.me;
-    $('lobby-code').textContent = r.code;
-    $('share-link').value = `${location.origin}/r/${r.code}`;
-    for (let i = 0; i < 2; i++) {
-      const p = r.players[i];
-      const el = $('slot-' + i);
-      if (p) {
-        el.className = 'slot filled';
-        el.innerHTML = `<span class="nm">${esc(p.name)}</span><span class="tag">${p.id === state.me ? 'You' : 'Opponent'}${p.id === r.host ? ' · Host' : ''}</span>`;
-      } else {
-        el.className = 'slot empty';
-        el.innerHTML = '<span>Waiting for signal…</span>';
-      }
+    const connected = r.players.filter((p) => p.connected);
+
+    // Quick match rooms with nobody else yet look like a search screen.
+    if (r.quick && connected.length < r.minPlayers && r.state === 'lobby') {
+      show('queue');
+      return;
     }
+    show('lobby');
+    $('lobby-title').innerHTML = r.quick ? 'Quick match' : `Room <span class="code">${esc(r.code)}</span>`;
+    $('share-box').classList.toggle('hidden', r.quick);
+    $('share-link').value = `${location.origin}/r/${r.code}`;
+
+    const cap = r.maxPlayers ? ` / ${r.maxPlayers}` : '';
+    $('crew-count').textContent = `${r.players.length}${cap} player${r.players.length === 1 ? '' : 's'} aboard`;
+    $('crew').innerHTML =
+      r.players
+        .map((p) => {
+          const tags = [p.id === state.me ? 'You' : '', p.id === r.host && !r.quick ? 'Host' : '', r.state === 'finished' && p.rematch ? 'Ready' : '']
+            .filter(Boolean)
+            .join(' · ');
+          return `<div class="member ${p.id === state.me ? 'me' : ''} ${p.connected ? '' : 'off'}"><span class="avatar" style="--h:${hue(p.id)}">${esc(p.name[0] || '?').toUpperCase()}</span><span class="nm">${esc(p.name)}</span><span class="tag">${tags}</span></div>`;
+        })
+        .join('') + (r.quick ? '' : '<div class="member empty"><span class="avatar">+</span><span class="nm">Invite more</span><span class="tag">No player limit</span></div>');
+
     const seg = $('seg-rounds');
     seg.innerHTML = '';
     for (const n of r.roundChoices) {
@@ -185,16 +214,43 @@
       seg.appendChild(b);
     }
     $('opt-daily').checked = r.settings.daily;
+    $('settings').classList.toggle('hidden', r.quick);
     $('settings').classList.toggle('readonly', !isHost);
-    $('btn-start').classList.toggle('hidden', !isHost);
-    $('btn-start').disabled = r.players.length < 2;
-    $('lobby-wait').textContent =
-      r.players.length < 2 ? 'Share the code or link with a friend.' : isHost ? '' : 'Waiting for the host to launch…';
+
+    const finished = r.state === 'finished';
+    const me = r.players.find((p) => p.id === state.me);
+    $('btn-start').classList.toggle('hidden', !isHost || r.quick);
+    $('btn-start').disabled = connected.length < r.minPlayers;
+    $('btn-ready-next').classList.toggle('hidden', !finished || !me || me.rematch);
+
+    clearInterval(state.lobbyTimer);
+    const wait = $('lobby-wait');
+    if (r.autoStartAt) {
+      const tick = () => {
+        const s = Math.max(0, Math.ceil((r.autoStartAt - (Date.now() + state.clockSkew)) / 1000));
+        wait.textContent = `Launching in ${s}s… more players can still join!`;
+      };
+      tick();
+      state.lobbyTimer = setInterval(tick, 250);
+    } else if (connected.length < r.minPlayers) {
+      wait.textContent = r.quick ? 'Waiting for players…' : 'Share the code or link. You need at least 2 players, and any number more can join.';
+    } else if (finished) {
+      wait.textContent = 'The next game launches when everyone is ready.';
+    } else {
+      wait.textContent = isHost ? '' : 'Waiting for the host to launch…';
+    }
+  }
+
+  function hue(id) {
+    let h = 0;
+    for (const c of String(id)) h = (h * 31 + c.charCodeAt(0)) % 360;
+    return h;
   }
 
   function initLobby() {
     $('opt-daily').onchange = (e) => send({ t: 'settings', daily: e.target.checked });
     $('btn-start').onclick = () => send({ t: 'start' });
+    $('btn-ready-next').onclick = () => send({ t: 'rematch' });
     $('btn-copy').onclick = async () => {
       try {
         await navigator.clipboard.writeText($('share-link').value);
@@ -210,6 +266,7 @@
   function leave() {
     send({ t: 'leave' });
     sessionStorage.removeItem('nebulous-seat');
+    clearInterval(state.lobbyTimer);
     state.room = null;
     history.replaceState(null, '', '/');
     show('home');
@@ -219,14 +276,16 @@
   function renderScores() {
     const r = state.room;
     if (!r) return;
-    const me = r.players.find((p) => p.id === state.me);
-    const opp = r.players.find((p) => p.id !== state.me);
-    const html = [me, opp]
-      .map((p, i) =>
-        p
-          ? `<div class="sc ${i === 0 ? 'me' : ''}"><span class="nm">${esc(p.name)}${p.connected ? '' : ' (offline)'}</span><span class="pts">${p.score}</span></div>`
-          : '<div class="sc"><span class="nm">—</span><span class="pts">0</span></div>'
-      )
+    const sorted = [...r.players].sort((a, b) => b.score - a.score);
+    const myRank = sorted.findIndex((p) => p.id === state.me);
+    // Show the top 3, plus you if you're further down.
+    const shown = sorted.slice(0, 3);
+    if (myRank >= 3) shown.push(sorted[myRank]);
+    const html = shown
+      .map((p) => {
+        const rank = sorted.indexOf(p) + 1;
+        return `<div class="sc ${p.id === state.me ? 'me' : ''}"><span class="nm">#${rank} ${esc(p.name)}${p.connected ? '' : ' (offline)'}</span><span class="pts">${p.score}</span></div>`;
+      })
       .join('');
     $('scorebar').innerHTML = html;
     $('scorebar-r').innerHTML = html;
@@ -236,6 +295,8 @@
   function startCountdown(m) {
     show('countdown');
     clearInterval(state.autoTimer);
+    clearInterval(state.lobbyTimer);
+    state.gameOverSeen = false;
     $('cd-round').textContent = `Round ${m.n} of ${m.total}`;
     let left = Math.round(m.ms / 1000);
     const num = $('cd-num');
@@ -298,21 +359,24 @@
   function startRound(m) {
     show('round');
     state.locked = false;
-    state.roundMs = m.durationMs;
+    state.playing = true;
     state.roundEnd = performance.now() + m.durationMs;
-    // On a resumed round, the star starts part-way through its life.
-    state.roundTotal = m.resumed ? 25000 : m.durationMs;
+    state.roundTotal = m.fullMs || m.durationMs;
+    state.statuses = new Map((m.locked || []).map((id) => [id, 'locked']));
+    $('spectate-msg').classList.add('hidden');
+    $('screen-round').classList.remove('watching');
     $('rd-label').textContent = `Round ${m.n} of ${m.total}`;
     $('rd-daily').classList.toggle('hidden', !m.daily);
     $('rd-prompt').textContent = m.prompt;
     $('answer-form').classList.remove('hidden');
+    $('feedback').classList.add('hidden');
     $('locked-msg').classList.add('hidden');
     $('locked-msg').classList.remove('missed');
     $('answer').value = '';
     $('answer').disabled = false;
     $('btn-answer').disabled = false;
     $('nova').classList.remove('exploded', 'critical');
-    setOpp('idle');
+    renderCrewFeed();
     setTimeout(() => $('answer').focus(), 30);
 
     cancelAnimationFrame(state.raf);
@@ -322,10 +386,7 @@
       drawNova(Math.min(1, frac), now);
       $('nova-time').textContent = Math.ceil(left / 1000);
       $('nova').classList.toggle('critical', left < 5000 && left > 0);
-      if (left <= 0) {
-        explode();
-        return;
-      }
+      if (left <= 0) return explode();
       state.raf = requestAnimationFrame(loop);
     };
     state.raf = requestAnimationFrame(loop);
@@ -341,7 +402,8 @@
     document.body.classList.add('flash');
     $('answer').disabled = true;
     $('btn-answer').disabled = true;
-    if (!state.locked) {
+    if (!state.locked && state.playing) {
+      $('feedback').classList.add('hidden');
       $('locked-msg').textContent = 'Supernova! Time is up.';
       $('locked-msg').classList.add('missed');
       $('locked-msg').classList.remove('hidden');
@@ -349,24 +411,64 @@
     }
   }
 
-  function lockIn(text) {
+  function lockIn(m) {
     state.locked = true;
     $('answer-form').classList.add('hidden');
-    $('locked-msg').textContent = `🔒 Locked in: “${text}”`;
+    $('feedback').classList.add('hidden');
+    const corrected = m.corrected ? `<span class="fix">autocorrected from “${esc(m.text)}”</span>` : '';
+    $('locked-msg').innerHTML = `🔒 Locked in: <strong>${esc(m.answer)}</strong>${corrected}`;
     $('locked-msg').classList.remove('hidden');
   }
 
-  function setOpp(status) {
-    const star = $('opp-star');
-    star.className = 'opp-star' + (status === 'typing' ? ' typing' : status === 'locked' ? ' locked' : '');
-    const opp = state.room?.players.find((p) => p.id !== state.me);
-    const nm = opp ? esc(opp.name) : 'Opponent';
-    $('opp-status').innerHTML =
-      status === 'typing' ? `${nm} is transmitting…` : status === 'locked' ? `${nm} has locked in! ⭐` : `${nm} is scanning…`;
-    if (status === 'typing') {
-      clearTimeout(state.oppIdle);
-      state.oppIdle = setTimeout(() => star.classList.contains('typing') && setOpp('idle'), 2500);
+  function showInvalid(m) {
+    const fb = $('feedback');
+    let html;
+    if (m.reason) {
+      html = esc(m.reason);
+    } else if (m.suggestions?.length) {
+      html = `“${esc(m.text)}” isn't on our star charts. Did you mean ` +
+        m.suggestions.map((s) => `<button type="button" class="chip" data-s="${esc(s)}">${esc(s)}</button>`).join(' ') + '?';
+    } else {
+      html = `❌ “${esc(m.text)}” isn't a valid answer. Try again!`;
     }
+    fb.innerHTML = html;
+    fb.classList.remove('hidden');
+    const input = $('answer');
+    input.classList.remove('shake');
+    void input.offsetWidth;
+    input.classList.add('shake');
+    input.select();
+  }
+
+  function setStatus(id, status) {
+    state.statuses.set(id, status);
+    clearTimeout(state.idleTimers.get(id));
+    if (status === 'typing') {
+      state.idleTimers.set(id, setTimeout(() => {
+        if (state.statuses.get(id) === 'typing') {
+          state.statuses.delete(id);
+          renderCrewFeed();
+        }
+      }, 2500));
+    }
+    renderCrewFeed();
+  }
+
+  // Everyone else's live status: a star per player that lights up.
+  function renderCrewFeed() {
+    const r = state.room;
+    if (!r) return;
+    const others = r.players.filter((p) => p.id !== state.me && p.playing);
+    const lockedCount = others.filter((p) => state.statuses.get(p.id) === 'locked').length;
+    $('crew-feed').innerHTML =
+      `<div class="feed-sum">${lockedCount} of ${others.length} locked in</div>` +
+      others
+        .map((p) => {
+          const st = p.connected ? state.statuses.get(p.id) || 'idle' : 'off';
+          const label = { typing: 'transmitting…', locked: 'locked in ⭐', idle: 'scanning…', off: 'lost signal' }[st];
+          return `<span class="pill ${st}"><span class="opp-star ${st}"></span>${esc(p.name)} <em>${label}</em></span>`;
+        })
+        .join('');
   }
 
   function initRound() {
@@ -377,6 +479,10 @@
       if (!text || state.locked) return;
       send({ t: 'answer', text });
     };
+    $('feedback').addEventListener('click', (e) => {
+      const chip = e.target.closest('.chip');
+      if (chip && !state.locked) send({ t: 'answer', text: chip.dataset.s });
+    });
     $('answer').addEventListener('input', () => {
       const now = Date.now();
       if (now - state.lastTyping > 1200) {
@@ -399,28 +505,23 @@
     show('reveal');
     $('rv-label').textContent = `Round ${m.n} of ${m.total}` + (m.daily ? ' · 📡 Daily Transmission' : '');
     $('rv-prompt').textContent = m.prompt;
-    const ordered = [...m.results].sort((a, b) => (a.id === state.me ? -1 : b.id === state.me ? 1 : 0));
-    $('rv-cards').innerHTML = ordered
-      .map((r) => {
+    $('rv-results').innerHTML = m.results
+      .map((r, i) => {
         const mine = r.id === state.me;
         const who = mine ? 'You' : esc(r.name);
-        if (!r.text) {
-          return `<div class="card invalid ${mine ? 'me' : ''}"><span class="who">${who}</span><span class="ans">No answer</span><span class="typed">Lost in the void</span><span class="tot">0</span></div>`;
-        }
+        const medal = r.points > 0 ? ['🥇', '🥈', '🥉'][i] || `#${i + 1}` : '–';
         if (!r.valid) {
-          return `<div class="card invalid ${mine ? 'me' : ''}"><span class="who">${who}</span><span class="ans">${esc(r.text)}</span><span class="typed">Not a valid answer</span><span class="tot">0</span></div>`;
+          return `<div class="res invalid ${mine ? 'me' : ''}" style="--d:${i * 0.07}s"><span class="rk">${medal}</span>
+            <div class="mid"><span class="who">${who}</span><span class="ans">No answer</span><span class="sub">Lost in the void</span></div>
+            <span class="tot">0</span></div>`;
         }
         const [label, color] = tier(r.oneIn);
-        const typed = r.text.toLowerCase() !== r.answer.toLowerCase() ? `<span class="typed">typed “${esc(r.text)}”</span>` : '';
-        return `<div class="card ${mine ? 'me' : ''}">
-          <span class="who">${who} · ${(r.timeMs / 1000).toFixed(1)}s</span>
+        const typed = r.corrected ? `<span class="sub">typed “${esc(r.text)}”</span>` : '';
+        return `<div class="res ${mine ? 'me' : ''}" style="--d:${i * 0.07}s"><span class="rk">${medal}</span>
+          <div class="mid"><span class="who">${who} · ${(r.timeMs / 1000).toFixed(1)}s</span>
           <span class="ans">${esc(r.answer)}</span>${typed}
-          <span class="tier" style="color:${color}">✦ ${label}</span>
-          <span class="rar">About 1 in ${r.oneIn} would say this</span>
-          <span class="brk"><span>Rarity</span><span>+${r.rarityPts}</span></span>
-          <span class="brk"><span>Speed</span><span>+${r.speedPts}</span></span>
-          <span class="tot">+${r.points}</span>
-        </div>`;
+          <span class="sub"><span style="color:${color}">✦ ${label}</span> · about 1 in ${r.oneIn} · rarity +${r.rarityPts} · speed +${r.speedPts}</span></div>
+          <span class="tot">+${r.points}</span></div>`;
       })
       .join('');
     $('rv-common').innerHTML = m.common.map((c) => `<li>${esc(c.name)} <span>${c.pct}%</span></li>`).join('');
@@ -443,34 +544,57 @@
   function initReveal() {
     $('btn-next').onclick = () => {
       $('btn-next').disabled = true;
-      $('rv-auto').textContent = 'Waiting for your opponent…';
+      $('rv-auto').textContent = 'Waiting for the others…';
       send({ t: 'next' });
     };
   }
 
   // ---------- game over ----------
   function renderGameOver(m) {
+    state.gameOverSeen = true;
     show('over');
     clearInterval(state.autoTimer);
-    const me = m.players.find((p) => p.id === state.me);
-    const opp = m.players.find((p) => p.id !== state.me);
-    $('ov-title').textContent = !m.winner ? '🌗 A cosmic tie!' : m.winner === state.me ? '🌟 You win the galaxy!' : '🌑 Defeated… this time.';
-    $('ov-final').innerHTML = [me, opp]
-      .filter(Boolean)
-      .map((p) => `<div class="f ${m.winner === p.id ? 'win' : ''}"><div class="nm">${p.id === state.me ? 'You' : esc(p.name)}</div><div class="pts">${p.score}</div></div>`)
+    const won = m.winners.includes(state.me);
+    $('ov-title').textContent = !m.winners.length
+      ? '🌑 Nobody scored… the void wins.'
+      : won
+        ? m.winners.length > 1 ? '🌗 You tied for the galaxy!' : '🌟 You win the galaxy!'
+        : `🏆 ${m.winners.map(nameOfStanding(m)).join(' & ')} wins!`;
+    let rank = 0;
+    let prev = null;
+    $('ov-standings').innerHTML = m.players
+      .map((p, i) => {
+        if (p.score !== prev) rank = i + 1;
+        prev = p.score;
+        const medal = ['🥇', '🥈', '🥉'][rank - 1] || `#${rank}`;
+        return `<li class="${p.id === state.me ? 'me' : ''} ${m.winners.includes(p.id) ? 'win' : ''}"><span class="rk">${medal}</span><span class="nm">${p.id === state.me ? 'You' : esc(p.name)}</span><span class="pts">${p.score}</span></li>`;
+      })
       .join('');
-    const cell = (r) => (r && r.valid ? `${esc(r.answer)}` : `<span class="bad">${esc(r?.text || '—')}</span>`);
     $('ov-recap').innerHTML =
-      `<tr><th>Prompt</th><th>You</th><th></th><th>${esc(opp?.name || 'Opponent')}</th><th></th></tr>` +
+      '<tr><th>Prompt</th><th>Your answer</th><th></th><th>Best answer</th></tr>' +
       m.history
         .map((h) => {
           const a = h.results.find((r) => r.id === state.me);
-          const b = h.results.find((r) => r.id !== state.me);
-          return `<tr><td>${esc(h.prompt)}</td><td>${cell(a)}</td><td class="n">${a?.points ?? 0}</td><td>${cell(b)}</td><td class="n">${b?.points ?? 0}</td></tr>`;
+          const best = h.results[0];
+          const mine = a ? (a.valid ? esc(a.answer) : '<span class="bad">—</span>') : '<span class="bad">(joined later)</span>';
+          const top = best && best.valid ? `${esc(best.answer)} <span class="muted">(${best.id === state.me ? 'you' : esc(best.name)})</span>` : '—';
+          return `<tr><td>${esc(h.prompt)}</td><td>${mine}</td><td class="n">${a?.points ?? 0}</td><td>${top}</td></tr>`;
         })
         .join('');
-    $('ov-rematch').textContent = '';
     $('btn-rematch').disabled = false;
+    renderOverVotes();
+  }
+
+  const nameOfStanding = (m) => (id) => esc(m.players.find((p) => p.id === id)?.name || nameOf(id));
+
+  function renderOverVotes() {
+    const r = state.room;
+    if (!r || r.state !== 'finished') return;
+    const connected = r.players.filter((p) => p.connected);
+    const ready = connected.filter((p) => p.rematch).length;
+    const me = r.players.find((p) => p.id === state.me);
+    $('btn-rematch').disabled = !!me?.rematch;
+    $('ov-rematch').textContent = ready ? `${ready} of ${connected.length} ready to play again` : '';
   }
 
   function initOver() {

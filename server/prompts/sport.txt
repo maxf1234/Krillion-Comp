@@ -1,0 +1,379 @@
+# Name a sport
+fillers: sport, sports, playing
+Soccer|Football
+Basketball
+Baseball
+Tennis
+Hockey|Ice hockey
+Golf
+Volleyball
+American football
+Swimming
+Cricket
+Rugby
+Boxing
+Badminton
+Lacrosse
+Table tennis|Ping pong
+Wrestling
+Track|Track and field|Athletics
+Skiing
+Gymnastics
+Cycling
+Softball
+Surfing
+Snowboarding
+Skateboarding
+Bowling
+Fencing
+Archery
+Rowing
+Water polo
+Field hockey
+Handball
+Polo
+Squash
+Curling
+Judo
+Karate
+Taekwondo
+Bobsled|Bobsleigh
+Luge
+Skeleton
+Triathlon
+Pickleball
+Ultimate frisbee|Ultimate
+Darts
+Snooker
+Billiards|Pool
+Sumo
+Kabaddi
+Hurling
+Sepak takraw
+Jai alai
+Korfball
+Bandy
+Netball
+Biathlon
+Canoeing|Kayaking
+Croquet
+Racquetball
+Dodgeball
+Quidditch|Quadball
+-- more
+Flag football
+Touch football
+Australian rules football|Aussie rules|AFL
+Gaelic football
+Canadian football
+Futsal
+Beach volleyball
+Beach soccer
+Sitting volleyball
+Wheelchair basketball
+Wheelchair rugby
+Goalball
+Boccia
+Bocce
+Petanque
+Lawn bowls
+Shuffleboard
+Cornhole
+Horseshoes
+Disc golf
+Frisbee
+Footgolf
+Mini golf|Miniature golf|Putt putt
+Ten-pin bowling
+Candlepin bowling
+Duckpin bowling
+Skee-ball
+Air hockey
+Foosball
+Table football
+Beer pong
+Kickball
+Wiffle ball
+Stickball
+Rounders
+Pesapallo
+Paddle tennis
+Padel
+Platform tennis
+Real tennis
+Fives
+Rackets
+Speedminton
+Spikeball|Roundnet
+Teqball
+Sepak takraw
+Footvolley
+Kin-ball
+Tchoukball
+Floorball
+Unihockey
+Ringette
+Broomball
+Roller hockey
+Inline hockey
+Underwater hockey
+Underwater rugby
+Sledge hockey
+Bandy
+Shinty
+Camogie
+Hurling
+Lacrosse
+Box lacrosse
+Water skiing
+Wakeboarding
+Kitesurfing
+Windsurfing
+Bodyboarding
+Paddleboarding|Stand up paddleboarding|SUP
+Kayaking
+Canoe slalom
+Dragon boat racing
+Sailing
+Yachting
+Rowing
+Sculling
+Swimming
+Open water swimming
+Synchronized swimming|Artistic swimming
+Diving
+Cliff diving
+Freediving
+Scuba diving
+Snorkeling
+Spearfishing
+Fishing
+Fly fishing
+Ice fishing
+Hunting
+Shooting
+Clay pigeon shooting|Trap shooting|Skeet shooting
+Biathlon
+Modern pentathlon
+Decathlon
+Heptathlon
+Marathon
+Ultramarathon
+Running
+Sprinting
+Hurdles
+Steeplechase
+Long jump
+High jump
+Triple jump
+Pole vault
+Shot put
+Discus
+Javelin
+Hammer throw
+Race walking
+Cross country
+Orienteering
+Rogaining
+Trail running
+Fell running
+Obstacle course racing
+Parkour
+Free running
+Rock climbing
+Bouldering
+Sport climbing
+Ice climbing
+Mountaineering
+Hiking
+Caving|Spelunking
+Canyoning
+Abseiling|Rappelling
+Zip lining
+Skydiving
+BASE jumping
+Wingsuit flying
+Hang gliding
+Paragliding
+Ballooning
+Gliding
+Air racing
+Drone racing
+Motocross
+Supercross
+Enduro
+Trials
+Speedway
+Motorcycle racing|MotoGP
+Formula 1|F1
+NASCAR
+IndyCar
+Rally|Rallying
+Drag racing
+Karting|Go-karting
+Drifting
+Monster trucks
+Demolition derby
+Truck racing
+Powerboat racing
+Jet skiing
+Horse racing
+Harness racing
+Show jumping
+Dressage
+Eventing
+Equestrian
+Rodeo
+Bull riding
+Barrel racing
+Calf roping
+Steer wrestling
+Polo
+Polocrosse
+Buzkashi
+Camel racing
+Greyhound racing
+Dog sledding|Mushing
+Skijoring
+Alpine skiing
+Downhill skiing
+Slalom
+Giant slalom
+Super-G
+Cross-country skiing
+Ski jumping
+Nordic combined
+Freestyle skiing
+Moguls
+Aerials
+Ski cross
+Snowboard cross
+Halfpipe
+Slopestyle
+Big air
+Figure skating
+Ice dancing
+Speed skating
+Short track
+Ice skating
+Roller skating
+Roller derby
+Inline skating
+BMX
+Mountain biking
+Road cycling
+Track cycling
+Cyclocross
+Unicycling
+Scootering
+Longboarding
+Sandboarding
+Snowkiting
+Kickboxing
+Muay thai
+MMA|Mixed martial arts
+Jiu-jitsu|Brazilian jiu-jitsu|BJJ
+Kung fu
+Wushu
+Aikido
+Kendo
+Krav maga
+Capoeira
+Savate
+Sambo
+Hapkido
+Silat
+Kalaripayattu
+Arm wrestling
+Thumb wrestling
+Greco-roman wrestling
+Freestyle wrestling
+Sumo wrestling
+Pro wrestling
+Weightlifting
+Powerlifting
+Bodybuilding
+Strongman
+CrossFit
+Calisthenics
+Tug of war
+Caber toss
+Highland games
+Hammer throwing
+Cheerleading
+Rhythmic gymnastics
+Trampoline
+Tumbling
+Acrobatics
+Pole sports
+Jump rope|Skipping
+Double dutch
+Hula hooping
+Esports
+Chess
+Poker
+Bridge
+Darts
+Snooker
+Pool
+Billiards
+Carom billiards
+Bowls
+Croquet
+Golf
+Hurling
+Cricket
+T20
+Baseball
+Softball
+Basketball
+3x3 basketball
+Volleyball
+Handball
+Water polo
+Netball
+Korfball
+Dodgeball
+Paintball
+Airsoft
+Laser tag
+Fencing
+Archery
+Kyudo
+Crossbow
+Axe throwing
+Knife throwing
+Bowling
+Racquetball
+Squash
+Badminton
+Table tennis
+Pickleball
+Tennis
+Rugby league
+Rugby union
+Rugby sevens
+Touch rugby
+Tag rugby
+Quidditch
+Bossaball
+Chessboxing
+Extreme ironing
+Underwater basketball
+Wife carrying
+Bog snorkelling
+Cheese rolling
+Toe wrestling
+Shin kicking
+Octopush
+Elephant polo
+Segway polo
+Bike polo
+Canoe polo
+Cycle ball
+Bandy
+Pato
+Kabaddi
+Kho kho
+Gilli danda
+Lagori

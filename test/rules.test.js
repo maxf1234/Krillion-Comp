@@ -1,6 +1,6 @@
 const test = require('node:test');
 const assert = require('node:assert');
-const { buildIndex, match, key } = require('../server/matcher');
+const { buildIndex, match, check, key } = require('../server/matcher');
 const { answerShare, rarityPoints, speedPoints } = require('../server/scoring');
 const { CATEGORIES } = require('../server/categories');
 const { INDEXES, dailyCategoryId } = require('../server/game');
@@ -60,10 +60,10 @@ test('speed bonus: faster is more, clamped', () => {
 });
 
 test('every category has a prompt and enough answers; no key collisions across forms', () => {
-  assert.ok(INDEXES.length >= 30, 'at least 30 categories');
+  assert.ok(INDEXES.length >= 40, 'at least 40 categories');
   for (const ix of INDEXES) {
     assert.ok(ix.prompt.length > 0);
-    assert.ok(ix.answers.length >= 30, `${ix.id} has ${ix.answers.length}`);
+    assert.ok(ix.answers.length >= 80, `${ix.id} has ${ix.answers.length}`);
     for (const a of ix.answers) assert.equal(match(ix, a.name), a.name, `${ix.id}: ${a.name} matches itself`);
   }
   assert.ok(key('Spider-Man') === key('spiderman'));
@@ -79,8 +79,39 @@ test('daily prompt is stable for a day and varies across days', () => {
 
 test('junk never fuzzy-matches in any category', () => {
   for (const ix of INDEXES) {
-    for (const junk of ['zzzz not real', 'another', 'asdfgh', 'qwertyuiop']) {
+    for (const junk of ['zzzz not real', 'asdfgh', 'qwertyuiop', 'xkcd', 'blorptastic']) {
       assert.equal(match(ix, junk), null, `${ix.id} matched "${junk}"`);
     }
   }
+});
+
+const ixOf = (id) => INDEXES.find((i) => i.id === id);
+
+test('flexible: fillers, word order, partial names, swapped letters', () => {
+  assert.deepEqual(check(ixOf('dog-breed'), 'beagle dog'), { status: 'exact', answer: 'Beagle' });
+  assert.deepEqual(check(ixOf('cheese'), 'gouda cheese'), { status: 'exact', answer: 'Gouda' });
+  assert.equal(check(ixOf('dog-breed'), 'retriever golden').answer, 'Golden retriever');
+  assert.deepEqual(check(ixOf('dog-breed'), 'bedlington'), { status: 'corrected', answer: 'Bedlington terrier' });
+  assert.equal(check(ixOf('planet-moon'), 'Jupietr').answer, 'Jupiter');
+  assert.equal(check(ixOf('harry-potter'), 'professor snape').answer, 'Snape');
+  assert.equal(check(ixOf('dinosaur'), 't rex').answer, 'Tyrannosaurus rex');
+  assert.equal(check(ixOf('country'), 'untied states').answer, 'United States');
+});
+
+test('autocorrect reports corrections; near misses and ambiguous partials get suggestions', () => {
+  assert.equal(check(ixOf('fruit'), 'bananna').status, 'corrected');
+  assert.equal(check(ixOf('fruit'), 'banana').status, 'exact');
+  const weasley = check(ixOf('harry-potter'), 'weasley');
+  assert.equal(weasley.status, 'suggest');
+  assert.ok(weasley.suggestions.includes('Ron Weasley'));
+  // A typo that changes the first letter isn't auto-accepted.
+  assert.notEqual(check(ixOf('body-part'), 'river').status, 'corrected');
+  // Partial words that are a small part of a long answer aren't auto-accepted.
+  assert.notEqual(check(ixOf('board-game'), 'house').status, 'corrected');
+});
+
+test('answer lists are big', () => {
+  const total = INDEXES.reduce((n, ix) => n + ix.answers.length, 0);
+  assert.ok(INDEXES.length >= 40, `${INDEXES.length} categories`);
+  assert.ok(total >= 10000, `${total} answers`);
 });

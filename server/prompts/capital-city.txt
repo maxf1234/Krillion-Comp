@@ -1,0 +1,323 @@
+# Name a capital city
+fillers: city, capital, the city of
+-- more
+Washington DC|Washington|DC
+London
+Paris
+Tokyo
+Rome
+Berlin
+Madrid
+Moscow
+Beijing
+Ottawa
+Mexico City
+Canberra
+Cairo
+Athens
+Dublin
+Lisbon
+Amsterdam
+Brussels
+Vienna
+Stockholm
+Oslo
+Copenhagen
+Helsinki
+Reykjavik
+Bern
+Warsaw
+Prague
+Budapest
+Bucharest
+Sofia
+Belgrade
+Zagreb
+Ljubljana
+Sarajevo
+Podgorica
+Skopje
+Tirana
+Pristina
+Bratislava
+Kyiv|Kiev
+Minsk
+Vilnius
+Riga
+Tallinn
+Chisinau
+Luxembourg
+Vaduz
+Monaco
+Andorra la Vella
+San Marino
+Vatican City
+Valletta
+Nicosia
+Ankara
+Edinburgh
+Cardiff
+Belfast
+New Delhi|Delhi
+Seoul
+Pyongyang
+Bangkok
+Hanoi
+Manila
+Jakarta
+Kuala Lumpur
+Singapore
+Phnom Penh
+Vientiane
+Naypyidaw
+Yangon|Rangoon
+Dhaka
+Kathmandu
+Thimphu
+Colombo
+Sri Jayawardenepura Kotte
+Male
+Islamabad
+Kabul
+Tehran
+Baghdad
+Damascus
+Beirut
+Amman
+Jerusalem
+Riyadh
+Kuwait City
+Doha
+Manama
+Abu Dhabi
+Muscat
+Sanaa
+Tashkent
+Astana|Nur-Sultan
+Bishkek
+Dushanbe
+Ashgabat
+Baku
+Yerevan
+Tbilisi
+Ulaanbaatar|Ulan Bator
+Taipei
+Dili
+Bandar Seri Begawan
+Port Moresby
+Wellington
+Suva
+Apia
+Nuku'alofa
+Port Vila
+Honiara
+Tarawa
+Funafuti
+Majuro
+Palikir
+Ngerulmud
+Yaren
+Brasilia
+Buenos Aires
+Santiago
+Lima
+Bogota
+Caracas
+Quito
+La Paz
+Sucre
+Asuncion
+Montevideo
+Georgetown
+Paramaribo
+Cayenne
+Havana
+Kingston
+Port-au-Prince
+Santo Domingo
+San Juan
+Nassau
+Bridgetown
+Port of Spain
+St. George's
+Castries
+Kingstown
+Basseterre
+St. John's
+Roseau
+Belmopan
+Guatemala City
+San Salvador
+Tegucigalpa
+Managua
+San Jose
+Panama City
+Nairobi
+Addis Ababa
+Abuja
+Lagos
+Accra
+Dakar
+Rabat
+Algiers
+Tunis
+Tripoli
+Khartoum
+Juba
+Asmara
+Djibouti
+Mogadishu
+Kampala
+Kigali
+Gitega
+Bujumbura
+Dodoma
+Dar es Salaam
+Kinshasa
+Brazzaville
+Libreville
+Malabo
+Yaounde
+Bangui
+N'Djamena
+Niamey
+Bamako
+Nouakchott
+Banjul
+Conakry
+Bissau
+Freetown
+Monrovia
+Yamoussoukro
+Abidjan
+Lome
+Porto-Novo
+Ouagadougou
+Praia
+Sao Tome
+Luanda
+Lusaka
+Harare
+Lilongwe
+Maputo
+Gaborone
+Windhoek
+Pretoria
+Cape Town
+Bloemfontein
+Maseru
+Mbabane
+Lobamba
+Antananarivo
+Port Louis
+Victoria
+Moroni
+Laayoune
+Hargeisa
+Nuuk
+Torshavn
+Douglas
+St. Helier
+St. Peter Port
+Gibraltar
+Hamilton
+George Town
+Road Town
+Charlotte Amalie
+Oranjestad
+Willemstad
+Philipsburg
+Papeete
+Noumea
+Hagatha|Hagatna
+Pago Pago
+Avarua
+Alofi
+Stanley
+Jamestown
+Hong Kong
+Constantinople
+Byzantium
+Edo
+Kyoto
+Saint Petersburg|Petrograd|Leningrad
+Rio de Janeiro
+Calcutta|Kolkata
+Philadelphia
+New York City
+Karachi
+Lagos
+Almaty
+Dar es Salaam
+Bonn
+Istanbul
+Sacramento
+Albany
+Austin
+Boston
+Atlanta
+Denver
+Phoenix
+Honolulu
+Juneau
+Tallahassee
+Springfield
+Lansing
+Columbus
+Nashville
+Raleigh
+Richmond
+Annapolis
+Harrisburg
+Trenton
+Hartford
+Providence
+Montpelier
+Concord
+Augusta
+Dover
+Columbia
+Montgomery
+Jackson
+Baton Rouge
+Little Rock
+Oklahoma City
+Topeka
+Lincoln
+Pierre
+Bismarck
+Helena
+Boise
+Cheyenne
+Salt Lake City
+Carson City
+Santa Fe
+Olympia
+Salem
+Saint Paul
+Madison
+Indianapolis
+Frankfort
+Charleston
+Jefferson City
+Des Moines
+Toronto
+Quebec City
+Victoria BC
+Edmonton
+Regina
+Winnipeg
+Halifax
+Fredericton
+Charlottetown
+St. John's NL
+Whitehorse
+Yellowknife
+Iqaluit
+Sydney
+Melbourne
+Brisbane
+Perth
+Adelaide
+Hobart
+Darwin

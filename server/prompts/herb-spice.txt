@@ -1,0 +1,190 @@
+# Name a herb or spice
+fillers: herb, spice, spices, herbs, ground, dried, fresh, powder, seed, seeds
+-- more
+Salt
+Pepper|Black pepper
+Basil
+Oregano
+Cinnamon
+Garlic
+Parsley
+Rosemary
+Thyme
+Paprika
+Cumin
+Ginger
+Mint
+Cilantro|Coriander
+Dill
+Sage
+Nutmeg
+Turmeric
+Chili powder
+Cayenne
+Bay leaf
+Chives
+Cloves
+Curry powder
+Garlic powder
+Onion powder
+Red pepper flakes|Crushed red pepper
+Vanilla
+Saffron
+Cardamom
+Allspice
+Fennel
+Tarragon
+Lavender
+Lemongrass
+Marjoram
+Star anise
+Anise
+Mustard seed
+Mustard
+Celery seed
+Caraway
+Poppy seed
+Sesame seed
+Smoked paprika
+Sweet paprika
+Hot paprika
+White pepper
+Pink peppercorn
+Green peppercorn
+Szechuan pepper|Sichuan pepper
+Long pepper
+Grains of paradise
+Cubeb
+Garam masala
+Five spice|Chinese five spice
+Za'atar
+Sumac
+Ras el hanout
+Baharat
+Berbere
+Harissa
+Dukkah
+Herbes de provence
+Italian seasoning
+Old bay
+Cajun seasoning
+Creole seasoning
+Jerk seasoning
+Adobo
+Sazon
+Chili flakes
+Chipotle
+Ancho
+Guajillo
+Pasilla
+Aleppo pepper
+Urfa biber
+Gochugaru
+Shichimi togarashi|Togarashi
+Furikake
+Nori flakes
+Wasabi
+Horseradish
+Fenugreek
+Asafoetida|Hing
+Nigella seed|Kalonji
+Ajwain|Carom seeds
+Amchur|Mango powder
+Kasuri methi
+Black salt|Kala namak
+Curry leaves
+Kaffir lime leaves|Makrut lime leaves
+Galangal
+Pandan
+Holy basil|Tulsi
+Thai basil
+Lemon basil
+Purple basil
+Shiso
+Perilla
+Vietnamese coriander
+Culantro
+Epazote
+Mexican oregano
+Hoja santa
+Annatto|Achiote
+Juniper berries
+Mace
+Nutmeg
+Licorice root
+Orris root
+Angelica
+Lovage
+Chervil
+Sorrel
+Borage
+Hyssop
+Savory
+Summer savory
+Winter savory
+Lemon balm
+Lemon verbena
+Bergamot
+Catnip
+Chamomile
+Peppermint
+Spearmint
+Pennyroyal
+Rue
+Tansy
+Wormwood
+Mugwort
+Yarrow
+Stevia
+Sweet cicely
+Woodruff
+Fennel pollen
+Dill seed
+Coriander seed
+Cumin seed
+Black cumin
+Celery salt
+Garlic salt
+Seasoned salt
+Sea salt
+Kosher salt
+Himalayan salt|Pink salt
+Smoked salt
+MSG
+Everything bagel seasoning
+Lemon pepper
+Taco seasoning
+Pumpkin spice
+Apple pie spice
+Mulling spices
+Pickling spice
+Poultry seasoning
+Steak seasoning
+Montreal steak seasoning
+Chaat masala
+Tandoori masala
+Panch phoron
+Sambar powder
+Rasam powder
+Vadouvan
+Mixed spice
+Quatre epices
+Bouquet garni
+Fines herbes
+Wattleseed
+Lemon myrtle
+Mountain pepper
+Bush tomato
+Sassafras
+File powder
+Cocoa
+Rose petals
+Hibiscus
+Saffron threads
+Truffle salt
+Tamarind
+Kokum
+Dried lime|Loomi
+Mahlab
+Mastic
+Sumac

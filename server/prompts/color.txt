@@ -1,0 +1,387 @@
+# Name a color
+fillers: color, colour, colored, coloured, shade of
+Blue
+Red
+Green
+Yellow
+Purple
+Orange
+Pink
+Black
+White
+Brown
+Gray|Grey
+Teal
+Turquoise
+Violet
+Magenta
+Cyan
+Indigo
+Maroon
+Navy|Navy blue
+Gold
+Silver
+Beige
+Lavender
+Burgundy
+Coral
+Crimson
+Lime|Lime green
+Olive
+Peach
+Tan
+Mint
+Aqua
+Fuchsia
+Scarlet
+Lilac
+Mauve
+Ivory
+Cream
+Khaki
+Salmon
+Periwinkle
+Chartreuse
+Ochre
+Sienna
+Umber
+Vermilion
+Cerulean
+Taupe
+Puce
+Mahogany
+Amber
+Emerald
+Sapphire
+Ruby
+Cobalt
+Plum
+Chestnut
+Sepia
+Celadon
+Viridian
+Aquamarine
+Eggplant
+Ecru
+Heliotrope
+Wenge
+-- more
+Light blue
+Dark blue
+Sky blue
+Baby blue
+Royal blue
+Light green
+Dark green
+Forest green
+Hot pink
+Light pink
+Baby pink
+Neon green
+Neon pink
+Dark red
+Blood red
+Cherry red
+Brick red
+Off white
+Charcoal
+Slate gray
+Light gray
+Dark gray
+Jet black
+Rose
+Rose gold
+Blush
+Champagne
+Bronze
+Copper
+Brass
+Platinum
+Pearl
+Jade
+Seafoam
+Sage
+Moss green
+Hunter green
+Kelly green
+Army green
+Pine green
+Spring green
+Pistachio
+Avocado
+Pear
+Lime
+Mustard
+Lemon
+Canary yellow
+Butter
+Banana
+Saffron
+Marigold
+Goldenrod
+Tangerine
+Pumpkin
+Burnt orange
+Rust
+Terracotta
+Apricot
+Cantaloupe
+Melon
+Persimmon
+Tomato
+Cardinal
+Cherry
+Raspberry
+Strawberry
+Watermelon
+Wine
+Merlot
+Oxblood
+Garnet
+Claret
+Carmine
+Cerise
+Raspberry rose
+Magenta
+Orchid
+Thistle
+Wisteria
+Amethyst
+Grape
+Aubergine
+Byzantium
+Tyrian purple
+Royal purple
+Mulberry
+Boysenberry
+Iris
+Ultramarine
+Prussian blue
+Azure
+Cornflower blue
+Powder blue
+Steel blue
+Denim
+Midnight blue
+Ice blue
+Electric blue
+Egyptian blue
+Tiffany blue
+Robin egg blue
+Peacock blue
+Petrol
+Teal blue
+Duck egg blue
+Glaucous
+Turquoise blue
+Cyan
+Aqua
+Lapis lazuli
+Navy
+Space gray
+Gunmetal
+Ash gray
+Smoke
+Pewter
+Silver gray
+Dove gray
+Ivory
+Bone
+Alabaster
+Eggshell
+Linen
+Snow
+Vanilla
+Almond
+Wheat
+Sand
+Buff
+Fawn
+Camel
+Khaki
+Caramel
+Toffee
+Coffee
+Mocha
+Espresso
+Chocolate
+Cocoa
+Cinnamon
+Hazel
+Walnut
+Bronze
+Auburn
+Copper red
+Russet
+Burnt sienna
+Raw umber
+Burnt umber
+Raw sienna
+Van dyke brown
+Payne's gray
+Ivory black
+Lamp black
+Titanium white
+Zinc white
+Cadmium red
+Cadmium yellow
+Cadmium orange
+Alizarin crimson
+Phthalo blue
+Phthalo green
+Hooker's green
+Sap green
+Naples yellow
+Indian yellow
+Gamboge
+Lemon chiffon
+Papaya whip
+Blanched almond
+Bisque
+Moccasin
+Navajo white
+Peach puff
+Misty rose
+Lavender blush
+Seashell
+Old lace
+Floral white
+Ghost white
+White smoke
+Gainsboro
+Honeydew
+Mint cream
+Alice blue
+Antique white
+Cornsilk
+Light goldenrod
+Pale goldenrod
+Dark khaki
+Olive drab
+Dark olive green
+Yellow green
+Lawn green
+Chartreuse
+Medium spring green
+Pale green
+Dark sea green
+Medium aquamarine
+Light sea green
+Dark cyan
+Dark turquoise
+Cadet blue
+Dodger blue
+Deep sky blue
+Light steel blue
+Medium slate blue
+Dark slate blue
+Rebecca purple
+Medium purple
+Blue violet
+Dark violet
+Dark orchid
+Medium orchid
+Plum
+Deep pink
+Pale violet red
+Medium violet red
+Indian red
+Light coral
+Dark salmon
+Light salmon
+Fire brick
+Dark orange
+Orange red
+Rosy brown
+Sandy brown
+Saddle brown
+Peru
+Sienna
+Burlywood
+Dark goldenrod
+Lilac
+Heather
+Mauve
+Periwinkle
+Cobalt blue
+Sapphire
+Emerald
+Ruby
+Topaz
+Citrine
+Onyx
+Obsidian
+Ebony
+Sable
+Jet
+Raven
+Coal
+Ink
+Indigo
+Vermilion
+Scarlet
+Crimson
+Maroon
+Burgundy
+Puce
+Chartreuse
+Celadon
+Viridian
+Verdigris
+Malachite
+Nile green
+Celeste
+Fluorescent yellow
+Highlighter yellow
+Safety orange
+Blaze orange
+International orange
+Hunter orange
+Neon orange
+Electric purple
+Ultraviolet
+Infrared
+Octarine
+Razzmatazz
+Mango tango
+Atomic tangerine
+Screamin green
+Macaroni and cheese
+Jazzberry jam
+Tickle me pink
+Purple mountains majesty
+Wild blue yonder
+Inchworm
+Unmellow yellow
+Laser lemon
+Outrageous orange
+Fuzzy wuzzy
+Manatee
+Timberwolf
+Burnt sienna
+Cerulean frost
+Blue bell
+Denim blue
+Bittersweet
+Brink pink
+Carnation pink
+Cotton candy
+Bubblegum
+Flamingo pink
+Fuchsia
+Shocking pink
+Coral pink
+Salmon pink
+Peach
+Nude
+Taupe
+Greige
+Mushroom
+Putty
+Stone
+Ecru
+Oatmeal
+Biscuit
+Tan
+Beige
+Cream

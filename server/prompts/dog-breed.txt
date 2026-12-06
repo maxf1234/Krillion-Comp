@@ -1,0 +1,344 @@
+# Name a dog breed
+fillers: dog, dogs, breed, puppy, pup
+Labrador|Labrador retriever|Lab
+Golden retriever
+German shepherd
+Poodle
+Bulldog
+Beagle
+Chihuahua
+Husky|Siberian husky
+Pug
+Dachshund|Wiener dog
+Rottweiler
+Boxer
+Corgi
+Pit bull|Pitbull
+Great dane
+Shih tzu
+Yorkshire terrier|Yorkie
+Dalmatian
+Border collie
+Doberman|Doberman pinscher
+French bulldog|Frenchie
+Pomeranian
+Maltese
+Australian shepherd|Aussie
+Collie
+Greyhound
+Bernese mountain dog
+Saint bernard
+Cocker spaniel
+Jack russell|Jack russell terrier
+Shiba inu
+Akita
+Bloodhound
+Basset hound
+Mastiff
+Schnauzer
+Newfoundland
+Samoyed
+Whippet
+Bichon frise
+Weimaraner
+Vizsla
+Malamute|Alaskan malamute
+Cavalier king charles spaniel|Cavalier
+Papillon
+Chow chow
+Shar pei
+Basenji
+Irish wolfhound
+Afghan hound
+Borzoi
+Saluki
+Pharaoh hound
+Xoloitzcuintli|Xolo
+Komondor
+Puli
+Leonberger
+Otterhound
+Lagotto romagnolo
+Bedlington terrier
+Norwegian lundehund
+Catahoula
+-- more
+Golden doodle|Goldendoodle
+Labradoodle
+Cockapoo
+Maltipoo
+Cavapoo
+Bernedoodle
+Sheepadoodle
+Aussiedoodle
+Schnoodle
+Yorkipoo
+Puggle
+Pomsky
+Chiweenie
+Morkie
+Shorkie
+Peekapoo
+Pekingese
+Lhasa apso
+Havanese
+Coton de tulear
+Bolognese
+Lowchen
+Japanese chin
+Chinese crested
+Toy poodle
+Miniature poodle
+Standard poodle
+Miniature schnauzer
+Giant schnauzer
+Standard schnauzer
+Miniature pinscher|Min pin
+Affenpinscher
+Brussels griffon
+Italian greyhound
+English bulldog
+American bulldog
+Olde english bulldogge
+Boston terrier
+Bull terrier
+Miniature bull terrier
+Staffordshire bull terrier|Staffy
+American staffordshire terrier
+American pit bull terrier
+American bully
+Cane corso
+Bullmastiff
+English mastiff
+Neapolitan mastiff
+Tibetan mastiff
+Dogue de bordeaux|French mastiff
+Presa canario
+Dogo argentino
+Boerboel
+Fila brasileiro
+Kangal
+Anatolian shepherd
+Great pyrenees
+Pyrenean mastiff
+Kuvasz
+Maremma sheepdog
+Polish tatra sheepdog
+Caucasian shepherd
+Central asian shepherd
+Belgian malinois|Malinois
+Belgian tervuren
+Belgian sheepdog|Groenendael
+Laekenois
+Dutch shepherd
+King shepherd
+White shepherd
+Shiloh shepherd
+Old english sheepdog
+Shetland sheepdog|Sheltie
+Bearded collie
+Rough collie
+Smooth collie
+Australian cattle dog|Blue heeler|Heeler
+Red heeler
+Australian kelpie|Kelpie
+Australian terrier
+Silky terrier
+Cardigan welsh corgi
+Pembroke welsh corgi
+Swedish vallhund
+Lancashire heeler
+Entlebucher
+Appenzeller
+Greater swiss mountain dog
+Rottweiler
+Hovawart
+Briard
+Beauceron
+Bouvier des flandres
+Puli
+Pumi
+Mudi
+Bergamasco
+Catalan sheepdog
+Icelandic sheepdog
+Norwegian elkhound
+Norwegian buhund
+Finnish spitz
+Finnish lapphund
+Swedish lapphund
+Karelian bear dog
+Keeshond
+German spitz
+Japanese spitz
+American eskimo dog
+Volpino italiano
+Spitz
+Alaskan klee kai
+Akita inu
+American akita
+Kishu
+Kai ken
+Shikoku
+Hokkaido
+Tosa
+Jindo|Korean jindo
+Sapsali
+Chinook
+Canadian eskimo dog
+Greenland dog
+Yakutian laika
+West siberian laika
+Seppala siberian sled dog
+Golden retriever
+Flat-coated retriever
+Curly-coated retriever
+Chesapeake bay retriever
+Nova scotia duck tolling retriever|Toller
+English springer spaniel
+Welsh springer spaniel
+English cocker spaniel
+American cocker spaniel
+Clumber spaniel
+Sussex spaniel
+Field spaniel
+Boykin spaniel
+Irish water spaniel
+American water spaniel
+Brittany|Brittany spaniel
+King charles spaniel
+Tibetan spaniel
+Tibetan terrier
+Irish setter|Red setter
+English setter
+Gordon setter
+Irish red and white setter
+German shorthaired pointer
+German wirehaired pointer
+English pointer|Pointer
+Spinone italiano
+Wirehaired pointing griffon
+Bracco italiano
+Large munsterlander
+Small munsterlander
+Stabyhoun
+Drentsche patrijshond
+Weimaraner
+Wirehaired vizsla
+Cesky terrier
+Coonhound
+Black and tan coonhound
+Redbone coonhound
+Bluetick coonhound
+Treeing walker coonhound
+English coonhound
+Plott hound
+American foxhound
+English foxhound
+Harrier
+Beagle harrier
+Petit basset griffon vendeen
+Grand basset griffon vendeen
+Basset fauve de bretagne
+Bavarian mountain hound
+Hanoverian scenthound
+Rhodesian ridgeback
+Thai ridgeback
+Azawakh
+Sloughi
+Ibizan hound
+Cirneco dell'etna
+Portuguese podengo
+Scottish deerhound
+Irish terrier
+Kerry blue terrier
+Soft coated wheaten terrier|Wheaten terrier
+Glen of imaal terrier
+Airedale terrier|Airedale
+Welsh terrier
+Lakeland terrier
+Border terrier
+Norfolk terrier
+Norwich terrier
+Cairn terrier
+Scottish terrier|Scottie
+West highland white terrier|Westie
+Skye terrier
+Dandie dinmont terrier
+Sealyham terrier
+Manchester terrier
+English toy terrier
+Toy fox terrier
+Wire fox terrier
+Smooth fox terrier
+Parson russell terrier
+Rat terrier
+Patterdale terrier
+Russian toy
+Russian black terrier
+Rat terrier
+Teddy roosevelt terrier
+American hairless terrier
+Peruvian inca orchid
+Chinese shar pei
+Chow chow
+Shih poo
+Pug
+Dachshund
+Miniature dachshund
+Silky windhound
+Longdog
+Lurcher
+Whippet
+Sighthound
+Mutt|Mixed breed
+Heinz 57
+Carolina dog
+Dingo
+New guinea singing dog
+Bully kutta
+Rajapalayam
+Mudhol hound
+Indian pariah dog
+Kombai
+Chippiparai
+Taigan
+Tazy
+Chortai
+Hortaya borzaya
+Pharaoh hound
+Leonberger
+Newfoundland
+Landseer
+Saint bernard
+Bernese mountain dog
+Estrela mountain dog
+Portuguese water dog
+Spanish water dog
+Lagotto romagnolo
+Barbet
+Poodle
+Bichon frise
+Maltese
+Shih tzu
+Yorkshire terrier
+Chihuahua
+Pomeranian
+Papillon
+Phalene
+Xoloitzcuintli
+Basenji
+Otterhound
+Bloodhound
+Basset hound
+Komondor
+Mastiff
+Great dane
+Dalmatian
+Boxer
+Doberman
+Husky
+Malamute
+Samoyed
+Shiba inu
+Akita

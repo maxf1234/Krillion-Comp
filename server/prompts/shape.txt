@@ -1,0 +1,249 @@
+# Name a shape
+fillers: shape, shapes
+Circle
+Square
+Triangle
+Rectangle
+Star
+Heart
+Oval
+Pentagon
+Hexagon
+Octagon
+Diamond
+Rhombus
+Trapezoid|Trapezium
+Cube
+Sphere
+Pyramid
+Cylinder
+Cone
+Parallelogram
+Crescent
+Ellipse
+Heptagon
+Kite
+Arrow
+Cross
+Prism
+Decagon
+Nonagon
+Semicircle
+Spiral
+Torus|Donut
+Dodecahedron
+Icosahedron
+Octahedron
+Tetrahedron
+Hendecagon
+Lune
+Annulus
+Deltoid
+Rhombicosidodecahedron
+Mobius strip
+Trefoil
+Reuleaux triangle
+-- more
+Rounded rectangle
+Square pyramid
+Triangular prism
+Rectangular prism|Cuboid
+Hexagonal prism
+Pentagonal prism
+Triangular pyramid
+Pentagonal pyramid
+Hexagonal pyramid
+Frustum
+Hemisphere
+Ellipsoid
+Spheroid
+Ovoid
+Egg
+Teardrop
+Paraboloid
+Hyperboloid
+Hyperbola
+Parabola
+Catenary
+Helix
+Double helix
+Spiral
+Archimedean spiral
+Golden spiral
+Fibonacci spiral
+Cardioid
+Lemniscate|Infinity
+Astroid
+Rose curve
+Limacon
+Cycloid
+Sine wave
+Zigzag
+Wave
+Squiggle
+Line
+Ray
+Line segment
+Point
+Dot
+Angle
+Right angle
+Acute triangle
+Obtuse triangle
+Right triangle
+Equilateral triangle
+Isosceles triangle
+Scalene triangle
+Golden triangle
+Penrose triangle
+Sierpinski triangle
+Koch snowflake
+Fractal
+Mandelbrot set
+Square
+Oblong
+Quadrilateral
+Polygon
+Regular polygon
+Irregular polygon
+Concave polygon
+Convex polygon
+Star polygon
+Pentagram
+Hexagram|Star of David
+Octagram
+Heptagram
+Enneagram
+Decagram
+Undecagon
+Dodecagon
+Tridecagon
+Tetradecagon
+Pentadecagon
+Hexadecagon
+Icosagon
+Triacontagon
+Hectogon
+Chiliagon
+Myriagon
+Apeirogon
+Triquetra
+Celtic knot
+Pretzel
+Crescent moon
+Half moon
+Quarter circle
+Sector|Pie slice
+Segment
+Arc
+Chord
+Circle sector
+Ring
+Donut
+Annulus
+Lens
+Vesica piscis
+Rhomboid
+Lozenge
+Arrowhead
+Dart
+Chevron
+Kite
+Trapezoid
+Isosceles trapezoid
+Parallelogram
+Square
+Rectangle
+Cross
+Plus sign
+Ankh
+Heart
+Star
+Five-pointed star
+Six-pointed star
+Shield
+Cloud
+Lightning bolt
+Teardrop
+Bean
+Blob
+Clover
+Shamrock
+Fleur-de-lis
+Club
+Spade
+Diamond
+Moon
+Sun
+Snowflake
+Flower
+Leaf
+Bone
+Arrow
+Bowtie
+Hourglass
+Butterfly
+Tombstone
+Keyhole
+Bell curve
+Sigmoid
+Spiral
+Platonic solid
+Archimedean solid
+Johnson solid
+Cube
+Tetrahedron
+Octahedron
+Dodecahedron
+Icosahedron
+Truncated icosahedron|Soccer ball
+Cuboctahedron
+Icosidodecahedron
+Rhombic dodecahedron
+Stellated octahedron
+Small stellated dodecahedron
+Great dodecahedron
+Tesseract|Hypercube
+Klein bottle
+Mobius strip
+Torus
+Sphere
+Cone
+Cylinder
+Pyramid
+Prism
+Polyhedron
+Polytope
+Simplex
+Deltahedron
+Zonohedron
+Antiprism
+Bipyramid
+Trapezohedron
+Gyroid
+Catenoid
+Helicoid
+Saddle
+Pseudosphere
+Superellipse
+Squircle
+Reuleaux triangle
+Arbelos
+Salinon
+Lune
+Crescent
+Semicircle
+Oval
+Ellipse
+Circle
+Triangle
+Rectangle
+Pentagon
+Hexagon
+Heptagon
+Octagon
+Nonagon
+Decagon
+Rhombus
+Trapezium
+Star

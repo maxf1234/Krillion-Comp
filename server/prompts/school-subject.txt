@@ -1,0 +1,287 @@
+# Name a school subject
+fillers: class, subject, course, lesson, lessons
+Math|Maths|Mathematics
+English
+Science
+History
+Art
+Music
+Gym|PE|Physical education
+Biology
+Chemistry
+Physics
+Geography
+Spanish
+French
+Algebra
+Geometry
+Reading
+Computer science
+Social studies
+Calculus
+Economics
+Health
+Psychology
+Drama|Theater|Theatre
+Literature
+Writing
+Government|Civics
+German
+Latin
+Statistics
+Philosophy
+Sociology
+Home economics|Home ec
+Woodshop|Shop
+Religious studies|Religion
+Trigonometry
+Anatomy
+Astronomy
+Environmental science
+Earth science
+Chinese|Mandarin
+Japanese
+Engineering
+Business
+Accounting
+Journalism
+Photography
+Robotics
+Debate
+Ethics
+Logic
+Anthropology
+Archaeology
+Geology
+Botany
+Zoology
+Ancient Greek|Greek
+Rhetoric
+Classics
+-- more
+Pre-algebra
+Algebra 2
+Precalculus
+AP calculus
+Discrete math
+Linear algebra
+Probability
+Number theory
+Applied math
+Business math
+Consumer math
+Life science
+Physical science
+General science
+Integrated science
+Marine biology
+Forensic science
+Biochemistry
+Organic chemistry
+Physiology
+Genetics
+Ecology
+Microbiology
+Neuroscience
+Kinesiology
+Nutrition
+Food science
+Culinary arts|Cooking
+Family and consumer science
+Sewing
+Woodworking
+Metalworking
+Auto shop
+Welding
+Drafting
+Technical drawing
+CAD
+Design and technology|DT
+Graphic design
+Digital media
+Film studies
+Media studies
+Broadcasting
+Yearbook
+Creative writing
+Composition
+Language arts
+Grammar
+Spelling
+Phonics
+Handwriting
+Penmanship
+Cursive
+Vocabulary
+Speech
+Public speaking
+Forensics
+Model UN
+World history
+US history|American history
+European history
+Ancient history
+Art history
+Military history
+World religions
+Theology
+Bible studies
+Sunday school
+Catechism
+Moral education
+Citizenship
+Personal finance
+Financial literacy
+Home economics
+Life skills
+Study skills
+Study hall
+Sex education|Sex ed
+Driver's education|Driver's ed
+First aid
+Health and wellness
+Physical education
+Dance
+Ballet
+Choir
+Band
+Orchestra
+Marching band
+Jazz band
+Music theory
+Painting
+Drawing
+Ceramics|Pottery
+Sculpture
+Photography
+Art
+Theater arts
+Stagecraft
+Improv
+Computer programming|Coding
+Computer applications
+Keyboarding|Typing
+Information technology|IT
+ICT
+Web design
+App development
+Cybersecurity
+Artificial intelligence
+Data science
+Machine learning
+Electronics
+Engineering design
+STEM
+STEAM
+Agriculture
+Horticulture
+Animal science
+Veterinary science
+Criminal justice
+Law
+Political science
+International relations
+Human geography
+Physical geography
+Cultural studies
+Gender studies
+African american studies
+Native american studies
+Latin american studies
+Asian studies
+Women's studies
+Classics
+Greek
+Hebrew
+Arabic
+Russian
+Italian
+Portuguese
+Korean
+Hindi
+Swahili
+Sign language|ASL
+Esperanto
+Welsh
+Irish
+Gaelic
+Scottish gaelic
+Mandarin chinese
+Cantonese
+Vietnamese
+Turkish
+Dutch
+Polish
+Swedish
+Norwegian
+Danish
+Finnish
+Japanese
+German
+French
+Spanish
+Latin
+Chinese
+English literature
+American literature
+British literature
+World literature
+Poetry
+Shakespeare
+Journalism
+Newspaper
+Philosophy
+Logic
+Ethics
+Psychology
+AP psychology
+Sociology
+Anthropology
+Archaeology
+Economics
+Macroeconomics
+Microeconomics
+Accounting
+Business
+Marketing
+Entrepreneurship
+Management
+Statistics
+AP statistics
+Calculus
+Trigonometry
+Geometry
+Algebra
+Arithmetic
+Math
+Science
+Biology
+Chemistry
+Physics
+Astronomy
+Geology
+Earth science
+Environmental science
+Oceanography
+Meteorology
+Botany
+Zoology
+Anatomy
+History
+Geography
+Civics
+Government
+Social studies
+English
+Reading
+Writing
+Literature
+Drama
+Music
+Gym
+Health
+Computer science
+Robotics
+Debate
+Rhetoric
+Ancient Greek

@@ -1,0 +1,181 @@
+# Name a gemstone
+fillers: gem, gemstone, stone, crystal
+-- more
+Diamond
+Ruby
+Emerald
+Sapphire
+Amethyst
+Pearl
+Opal
+Topaz
+Jade
+Turquoise
+Garnet
+Onyx
+Aquamarine
+Peridot
+Citrine
+Quartz
+Rose quartz
+Moonstone
+Tanzanite
+Tourmaline
+Lapis lazuli
+Agate
+Obsidian
+Amber
+Jasper
+Tiger's eye
+Malachite
+Bloodstone
+Coral
+Alexandrite
+Zircon
+Cubic zirconia
+Spinel
+Morganite
+Kunzite
+Iolite
+Labradorite
+Sunstone
+Carnelian
+Chalcedony
+Chrysoprase
+Aventurine
+Hematite
+Pyrite|Fool's gold
+Fluorite
+Jet
+Sodalite
+Rhodochrosite
+Rhodonite
+Smoky quartz
+Clear quartz
+Rutilated quartz
+Ametrine
+Prasiolite
+Black diamond
+Pink diamond
+Blue diamond
+Yellow diamond
+Star sapphire
+Padparadscha
+Star ruby
+Fire opal
+Black opal
+Boulder opal
+Mother of pearl
+Black pearl
+Tahitian pearl
+Akoya pearl
+Freshwater pearl
+Ammolite
+Larimar
+Charoite
+Sugilite
+Seraphinite
+Moldavite
+Benitoite
+Painite
+Taaffeite
+Red beryl|Bixbite
+Grandidierite
+Musgravite
+Jeremejevite
+Poudretteite
+Serendibite
+Tsavorite
+Demantoid
+Rhodolite
+Almandine
+Pyrope
+Spessartine
+Hessonite
+Andradite
+Uvarovite
+Heliodor
+Goshenite
+Beryl
+Chrysoberyl
+Cat's eye
+Hiddenite
+Spodumene
+Andalusite
+Kyanite
+Sillimanite
+Danburite
+Apatite
+Diopside
+Chrome diopside
+Enstatite
+Sphene|Titanite
+Scapolite
+Axinite
+Euclase
+Phenakite
+Prehnite
+Amazonite
+Howlite
+Magnesite
+Variscite
+Chrysocolla
+Azurite
+Dioptase
+Smithsonite
+Hemimorphite
+Cinnabar
+Realgar
+Sulfur
+Selenite
+Gypsum
+Calcite
+Aragonite
+Celestite
+Barite
+Desert rose
+Geode
+Thunderegg
+Septarian
+Petrified wood
+Fossil
+Meteorite
+Tektite
+Libyan desert glass
+Sea glass
+Unakite
+Ocean jasper
+Picture jasper
+Dalmatian jasper
+Red jasper
+Moss agate
+Blue lace agate
+Fire agate
+Crazy lace agate
+Dendritic agate
+Botswana agate
+Onyx marble
+Serpentine
+Nephrite
+Jadeite
+Soapstone
+Alabaster
+Ivory
+Tortoiseshell
+Lodestone|Magnetite
+Moissanite
+Kryptonite
+Infinity stone
+Philosopher's stone
+Heart of the ocean
+Hope diamond
+Koh-i-noor
+Cullinan
+Star of India
+Arkenstone
+Silmaril
+Chaos emerald
+Dilithium
+Mithril
+Adamantium
+Vibranium

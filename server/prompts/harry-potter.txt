@@ -1,0 +1,268 @@
+# Name a Harry Potter character
+fillers: professor, prof, madam, madame, mrs, mr, mister, lord, uncle, aunt, sir
+Harry Potter|Harry
+Hermione Granger|Hermione
+Ron Weasley|Ron
+Dumbledore|Albus Dumbledore
+Voldemort|Lord Voldemort|Tom Riddle
+Snape|Severus Snape
+Hagrid|Rubeus Hagrid
+Draco Malfoy|Draco
+Sirius Black|Sirius
+Dobby
+Neville Longbottom|Neville
+Ginny Weasley|Ginny
+Luna Lovegood|Luna
+McGonagall|Minerva McGonagall
+Fred Weasley|Fred
+George Weasley|George
+Bellatrix Lestrange|Bellatrix
+Lupin|Remus Lupin
+Hedwig
+Cedric Diggory|Cedric
+Lucius Malfoy|Lucius
+Dudley Dursley|Dudley
+Umbridge|Dolores Umbridge
+Mad-Eye Moody|Mad Eye Moody|Alastor Moody
+Cho Chang|Cho
+Molly Weasley
+Arthur Weasley
+Percy Weasley|Percy
+Tonks|Nymphadora Tonks
+Peter Pettigrew|Wormtail
+Kreacher
+Fleur Delacour|Fleur
+Viktor Krum|Krum
+Gilderoy Lockhart|Lockhart
+Quirrell
+Filch|Argus Filch
+Trelawney|Sybill Trelawney
+Slughorn|Horace Slughorn
+Bill Weasley
+Charlie Weasley
+Crookshanks
+Fawkes
+Buckbeak
+Nagini
+Aragog
+Hedwig
+Moaning Myrtle|Myrtle
+Peeves
+Nearly Headless Nick
+Grindelwald
+Aberforth Dumbledore|Aberforth
+Xenophilius Lovegood
+Mundungus Fletcher
+Kingsley Shacklebolt
+Oliver Wood
+Seamus Finnigan
+Dean Thomas
+Lavender Brown
+Pansy Parkinson
+Grawp
+Winky
+Griphook
+Ollivander
+Madam Pomfrey
+Madam Hooch
+Professor Sprout
+Flitwick
+Barty Crouch
+Rita Skeeter
+-- more
+Lily Potter
+James Potter
+Albus Severus Potter|Albus Potter
+James Sirius Potter
+Lily Luna Potter
+Rose Weasley
+Hugo Weasley
+Scorpius Malfoy
+Teddy Lupin
+Victoire Weasley
+Narcissa Malfoy
+Vernon Dursley
+Petunia Dursley
+Marge Dursley
+Arabella Figg|Mrs Figg
+Mundungus
+Hannah Abbott
+Ernie Macmillan
+Justin Finch-Fletchley
+Susan Bones
+Zacharias Smith
+Terry Boot
+Michael Corner
+Anthony Goldstein
+Padma Patil
+Parvati Patil
+Romilda Vane
+Cormac McLaggen
+Colin Creevey
+Dennis Creevey
+Katie Bell
+Angelina Johnson
+Alicia Spinnet
+Lee Jordan
+Marcus Flint
+Vincent Crabbe|Crabbe
+Gregory Goyle|Goyle
+Blaise Zabini
+Theodore Nott
+Millicent Bulstrode
+Marietta Edgecombe
+Roger Davies
+Penelope Clearwater
+Gabrielle Delacour
+Igor Karkaroff|Karkaroff
+Olympe Maxime|Madame Maxime
+Ludo Bagman
+Bartemius Crouch
+Barty Crouch Jr
+Bertha Jorkins
+Cornelius Fudge|Fudge
+Rufus Scrimgeour|Scrimgeour
+Pius Thicknesse
+Amelia Bones
+Percy
+Augustus Rookwood
+Antonin Dolohov|Dolohov
+Fenrir Greyback|Greyback
+Rodolphus Lestrange
+Rabastan Lestrange
+Walden Macnair
+Alecto Carrow
+Amycus Carrow
+Yaxley
+Thorfinn Rowle
+Avery
+Mulciber
+Travers
+Regulus Black|Regulus
+Walburga Black
+Phineas Nigellus Black
+Andromeda Tonks
+Ted Tonks
+Frank Longbottom
+Alice Longbottom
+Augusta Longbottom
+Gellert Grindelwald
+Ariana Dumbledore
+Kendra Dumbledore
+Bathilda Bagshot
+Gilderoy
+Quirinus Quirrell
+Remus
+Horace
+Pomona Sprout
+Filius Flitwick
+Sybill
+Rolanda Hooch
+Poppy Pomfrey
+Irma Pince|Madam Pince
+Aurora Sinistra
+Septima Vector
+Charity Burbage
+Cuthbert Binns|Professor Binns
+Wilhelmina Grubbly-Plank
+Firenze
+Bane
+Magorian
+Ronan
+Mrs Norris
+Scabbers
+Errol
+Pigwidgeon
+Trevor
+Fang
+Fluffy
+Norbert|Norberta
+Hokey
+Dobby the house elf
+Gornuk
+Ragnok
+Bogrod
+The Fat Lady
+Sir Cadogan
+Bloody Baron
+Fat Friar
+Grey Lady|Helena Ravenclaw
+Godric Gryffindor
+Helga Hufflepuff
+Rowena Ravenclaw
+Salazar Slytherin
+Nicolas Flamel
+Perenelle Flamel
+Merlin
+Morgana
+Gregorovitch
+Garrick Ollivander
+Florean Fortescue
+Madam Malkin
+Madam Rosmerta
+Aberforth
+Stan Shunpike
+Ernie Prang
+Tom the barman
+Mafalda Hopkirk
+Dirk Cresswell
+Mary Cattermole
+Reg Cattermole
+Albert Runcorn
+Elphias Doge
+Dedalus Diggle
+Hestia Jones
+Emmeline Vance
+Sturgis Podmore
+Arthur
+Molly
+Gilderoy Lockhart
+Myrtle Warren
+Celestina Warbeck
+Gwenog Jones
+Ginny Potter
+Bellatrix
+Lucius
+Draco
+Neville
+Luna
+Seamus
+Dean
+Lavender
+Cho
+Cedric
+Fleur
+Viktor
+Hagrid
+Dumbledore
+Snape
+Voldemort
+Hermione
+Ron
+Harry
+Sirius
+Remus Lupin
+Tonks
+Dobby
+Kreacher
+Winky
+Hedwig
+Crookshanks
+Buckbeak|Witherwings
+Fawkes
+Nagini
+Aragog
+Grawp
+Peeves
+Nearly Headless Nick
+Moaning Myrtle
+Delphini
+Newt Scamander
+Tina Goldstein
+Queenie Goldstein
+Jacob Kowalski
+Credence Barebone
+Leta Lestrange
+Theseus Scamander
+Yusuf Kama
+Nagini

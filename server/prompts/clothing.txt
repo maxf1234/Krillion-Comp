@@ -1,0 +1,293 @@
+# Name an item of clothing
+fillers: clothing, clothes, item of clothing, pair of, a pair of
+-- more
+Shirt|T-shirt|Tee
+Pants|Trousers
+Jeans
+Socks
+Shoes
+Hat
+Jacket
+Dress
+Skirt
+Sweater|Jumper
+Hoodie
+Shorts
+Coat
+Underwear
+Scarf
+Gloves
+Boots
+Sneakers|Trainers
+Belt
+Tie|Necktie
+Suit
+Pajamas|Pyjamas|PJs
+Bra
+Vest
+Blouse
+Leggings
+Sweatpants|Joggers
+Cardigan
+Beanie
+Baseball cap|Cap
+Sandals
+Flip flops
+Swimsuit|Bathing suit
+Bikini
+Mittens
+Overalls|Dungarees
+Polo shirt
+Tank top
+Crop top
+Camisole
+Tube top
+Halter top
+Turtleneck
+Button-down|Button-up shirt
+Dress shirt
+Flannel
+Henley
+Jersey
+Sweatshirt
+Fleece
+Windbreaker
+Raincoat
+Parka
+Puffer jacket
+Trench coat
+Peacoat
+Overcoat
+Blazer
+Sport coat
+Tuxedo
+Waistcoat
+Bow tie
+Cravat
+Ascot
+Cummerbund
+Suspenders|Braces
+Cufflinks
+Pocket square
+Briefs
+Boxers
+Boxer briefs
+Thong
+Panties
+Knickers
+Lingerie
+Slip
+Corset
+Bustier
+Girdle
+Garter
+Stockings
+Tights|Pantyhose
+Fishnets
+Knee socks
+Ankle socks
+Leg warmers
+Long johns|Thermals
+Undershirt
+Onesie
+Romper
+Jumpsuit
+Catsuit
+Bodysuit
+Leotard
+Unitard
+Tutu
+Ball gown
+Evening gown
+Cocktail dress
+Sundress
+Maxi dress
+Mini skirt
+Pencil skirt
+Pleated skirt
+Kilt
+Sarong
+Sari|Saree
+Kimono
+Yukata
+Hanbok
+Qipao|Cheongsam
+Ao dai
+Dirndl
+Lederhosen
+Poncho
+Serape
+Sombrero
+Fedora
+Trilby
+Bowler hat|Derby
+Top hat
+Cowboy hat
+Stetson
+Panama hat
+Sun hat
+Bucket hat
+Beret
+Fez
+Turban
+Hijab
+Burqa
+Niqab
+Headscarf
+Bandana
+Headband
+Balaclava
+Ski mask
+Earmuffs
+Visor
+Hard hat
+Helmet
+Crown
+Tiara
+Veil
+Wedding dress
+Robe
+Bathrobe
+Dressing gown
+Nightgown
+Nightshirt
+Negligee
+Kaftan
+Tunic
+Toga
+Cape
+Cloak
+Shawl
+Stole
+Pashmina
+Poncho
+Wrap
+Bolero
+Shrug
+Gilet
+Body warmer
+Anorak
+Cagoule
+Bomber jacket
+Leather jacket
+Denim jacket|Jean jacket
+Varsity jacket|Letterman jacket
+Track jacket
+Tracksuit
+Shell suit
+Wetsuit
+Drysuit
+Rash guard
+Swim trunks
+Board shorts
+Speedo
+Cargo pants
+Chinos
+Khakis
+Slacks
+Corduroys
+Capris
+Culottes
+Palazzo pants
+Harem pants
+Bell bottoms
+Flares
+Skinny jeans
+Yoga pants
+Bike shorts
+Hot pants
+Jorts
+Skort
+Gaucho pants
+Jodhpurs
+Breeches
+Chaps
+Loincloth
+Grass skirt
+Lab coat
+Scrubs
+Apron
+Smock
+Uniform
+School uniform
+Cassock
+Habit
+Vestments
+Graduation gown
+Mortarboard
+Jersey
+Cleats
+High heels|Heels
+Stilettos
+Pumps
+Wedges
+Platform shoes
+Flats
+Ballet flats
+Loafers
+Oxfords
+Brogues
+Derbies
+Moccasins
+Boat shoes
+Espadrilles
+Clogs
+Crocs
+Slippers
+Mules
+Slides
+Birkenstocks
+Converse
+Vans
+Jordans
+Hiking boots
+Rain boots|Wellies|Wellingtons
+Snow boots
+Uggs
+Combat boots
+Chelsea boots
+Cowboy boots
+Riding boots
+Knee-high boots
+Thigh-high boots
+Ankle boots
+Doc martens
+Timberlands
+Work boots
+Waders
+Snowshoes
+Ice skates
+Roller skates
+Tap shoes
+Ballet slippers
+Pointe shoes
+Gaiters
+Spats
+Arm warmers
+Wristband
+Sweatband
+Muff
+Collar
+Ruff
+Jabot
+Corsage
+Boutonniere
+Sash
+Epaulettes
+Petticoat
+Crinoline
+Hoop skirt
+Bloomers
+Doublet
+Codpiece
+Hose
+Tabard
+Chainmail
+Armor
+Ghillie suit
+Hazmat suit
+Spacesuit
+Costume
+Zentai suit
+Fursuit
+Kigurumi

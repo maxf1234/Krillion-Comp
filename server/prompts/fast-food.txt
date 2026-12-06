@@ -1,0 +1,299 @@
+# Name a fast food chain
+fillers: restaurant, restaurants, chain
+McDonald's|McDonalds
+Burger King
+Wendy's|Wendys
+Taco Bell
+KFC
+Subway
+Chick-fil-A|Chick fil a
+Pizza Hut
+Domino's|Dominos
+Chipotle
+Popeyes
+Arby's|Arbys
+Five Guys
+Sonic
+Jack in the Box
+In-N-Out|In n out
+Dunkin'|Dunkin|Dunkin Donuts
+Starbucks
+Panda Express
+Carl's Jr|Carls Jr
+Hardee's|Hardees
+Dairy Queen
+Shake Shack
+White Castle
+Whataburger
+Culver's|Culvers
+Panera|Panera Bread
+Papa John's|Papa Johns
+Little Caesars
+Raising Cane's|Raising Canes
+Zaxby's|Zaxbys
+Wingstop
+Del Taco
+Qdoba
+Church's|Churchs
+Checkers
+Rally's|Rallys
+Steak n Shake
+Jersey Mike's|Jersey Mikes
+Jimmy John's|Jimmy Johns
+Firehouse Subs
+El Pollo Loco
+Bojangles
+Long John Silver's|Long John Silvers
+A&W
+Krystal
+Tim Hortons
+Greggs
+Nando's|Nandos
+Jollibee
+Pret|Pret a Manger
+Wimpy
+Freddy's|Freddys
+Cook Out|Cookout
+Taco Cabana
+Wienerschnitzel
+Portillo's|Portillos
+Smashburger
+Fatburger
+-- more
+Mcdonald's
+Burger King
+Arby's
+Hardee's
+Carl's Jr
+Jack in the Box
+Sonic Drive-In
+Checkers
+Rally's
+Krystal
+White Castle
+Steak 'n Shake
+Culver's
+Freddy's frozen custard
+Whataburger
+In-N-Out Burger
+Five Guys
+Shake Shack
+Smashburger
+Fatburger
+Wayback Burgers
+BurgerFi
+Habit Burger|The Habit
+Back Yard Burgers
+Burgerville
+Good Times
+Farmer Boys
+Original Tommy's|Tommy's
+Bob's Big Boy|Big Boy
+Dairy Queen
+A&W
+Sonic
+Krispy Kreme
+Dunkin
+Tim Hortons
+Starbucks
+Dutch Bros
+Peet's Coffee
+Caribou Coffee
+Biggby
+Scooter's Coffee
+Costa Coffee
+Cinnabon
+Auntie Anne's
+Wetzel's Pretzels
+Pretzelmaker
+Hot Dog on a Stick
+Nathan's Famous|Nathan's
+Wienerschnitzel
+Portillo's
+Der Wienerschnitzel
+Orange Julius
+Jamba|Jamba Juice
+Smoothie King
+Tropical Smoothie Cafe
+Baskin-Robbins
+Cold Stone|Cold Stone Creamery
+Carvel
+Rita's
+Andy's Frozen Custard
+Pinkberry
+Menchie's
+Yogurtland
+KFC
+Popeyes
+Chick-fil-A
+Church's Chicken
+Bojangles
+Raising Cane's
+Zaxby's
+Wingstop
+Wing Street
+Slim Chickens
+Dave's Hot Chicken
+Golden Chick
+El Pollo Loco
+Pollo Tropical
+Pollo Campero
+Boston Market
+Roy Rogers
+Lee's Famous Recipe
+Hartz Chicken
+Mary Brown's
+Nando's
+Taco Bell
+Del Taco
+Taco John's
+Taco Cabana
+Taco Time
+Taco Bueno
+Chipotle
+Qdoba
+Moe's Southwest Grill|Moe's
+Baja Fresh
+Rubio's
+El Taco Loco
+Tijuana Flats
+Sweetgreen
+Cava
+Chopt
+Salad and Go
+Panera
+Corner Bakery
+Au Bon Pain
+Pret a Manger
+Potbelly
+Jimmy John's
+Jersey Mike's
+Firehouse Subs
+Quiznos
+Blimpie
+Jason's Deli
+McAlister's Deli
+Schlotzsky's
+Which Wich
+Penn Station
+Capriotti's
+Jon Smith Subs
+Charley's Philly Steaks|Charleys
+Arby's
+Subway
+Pizza Hut
+Domino's
+Papa John's
+Little Caesars
+Papa Murphy's
+Marco's Pizza
+Hungry Howie's
+Round Table Pizza
+Sbarro
+Blaze Pizza
+MOD Pizza
+Pieology
+Cici's
+Godfather's Pizza
+Jet's Pizza
+Chuck E. Cheese
+Mountain Mike's
+Donatos
+Rosati's
+Pizza Inn
+Pizza Pizza
+Panda Express
+Pick Up Stix
+Pei Wei
+Manchu Wok
+Teriyaki Madness
+Yoshinoya
+Sarku Japan
+Noodles & Company
+Long John Silver's
+Captain D's
+Arthur Treacher's
+Skipper's
+Ivar's
+IHOP
+Denny's
+Waffle House
+Huddle House
+Steak n Shake
+Sonic
+Dairy Queen
+Taco Bell
+Hardees
+Jollibee
+Mang Inasal
+Chowking
+Greenwich
+Max's
+Lotteria
+Mos Burger
+First Kitchen
+Freshness Burger
+Sukiya
+Matsuya
+Coco Ichibanya
+Ichiran
+Ippudo
+Marugame Udon
+Tenya
+Hungry Jack's
+Red Rooster
+Oporto
+Guzman y Gomez
+Grill'd
+Zambrero
+Nando's
+Chicken Treat
+Pizza Capers
+Harvey's
+Mary Brown's
+A&W Canada
+Swiss Chalet
+Mr. Sub
+Quesada
+Booster Juice
+Tim Horton's
+Wimpy
+Leon
+Itsu
+Wasabi
+Greggs
+Upper Crust
+Chicken Cottage
+Morley's
+Dixy Chicken
+Burger Fuel
+Hesburger
+Max Burgers
+Quick
+Paul
+Brioche Doree
+Nordsee
+Telepizza
+Pans & Company
+Vapiano
+Al Baik
+Kudu
+Herfy
+Hardee's Arabia
+Chicken Republic
+Debonairs
+Steers
+Wimpy SA
+Galito's
+Chicken Licken
+Bembos
+Pollos Hermanos
+Los Pollos Hermanos
+Krusty Burger
+Krusty Krab
+Bob's Burgers
+Big Kahuna Burger
+Good Burger
+Mooby's
+Paunch Burger
+Burger Barn

@@ -1,0 +1,480 @@
+# Name an animal you might see at a zoo
+fillers: animal, animals
+Lion
+Elephant
+Giraffe
+Monkey
+Tiger
+Zebra
+Penguin
+Bear
+Gorilla
+Hippo|Hippopotamus
+Panda
+Kangaroo
+Rhino|Rhinoceros
+Chimpanzee|Chimp
+Flamingo
+Polar bear
+Snake
+Crocodile
+Alligator
+Koala
+Cheetah
+Leopard
+Seal
+Orangutan
+Otter
+Sloth
+Lemur
+Red panda
+Meerkat
+Camel
+Peacock
+Wolf
+Ostrich
+Jaguar
+Sea lion
+Parrot
+Bison
+Hyena
+Tortoise
+Baboon
+Llama
+Komodo dragon
+Anteater
+Tapir
+Okapi
+Capybara
+Wombat
+Warthog
+Gibbon
+Mandrill
+Bongo
+Fennec fox
+Aardvark
+Binturong
+Pangolin
+Axolotl
+Tamarin
+Gharial
+Saiga
+Markhor
+Kinkajou
+Fossa
+Dik-dik|Dik dik
+Gerenuk
+-- more
+African elephant
+Asian elephant
+Bengal tiger
+Siberian tiger|Amur tiger
+Sumatran tiger
+White tiger
+Snow leopard
+Clouded leopard
+Amur leopard
+Black panther|Panther
+Puma|Cougar|Mountain lion
+Lynx
+Bobcat
+Caracal
+Serval
+Ocelot
+Margay
+Sand cat
+Pallas's cat|Manul
+Fishing cat
+Jaguarundi
+Brown bear
+Grizzly bear|Grizzly
+Black bear
+Sun bear
+Sloth bear
+Spectacled bear
+Kodiak bear
+Giant panda
+Gray wolf
+Red wolf
+Arctic wolf
+Maned wolf
+African wild dog|Painted dog
+Dhole
+Coyote
+Jackal
+Red fox
+Arctic fox
+Bat-eared fox
+Raccoon dog
+Raccoon
+Coati
+Ring-tailed lemur
+Aye-aye
+Sifaka
+Slow loris
+Bushbaby|Galago
+Tarsier
+Marmoset
+Capuchin
+Spider monkey
+Howler monkey
+Squirrel monkey
+Golden lion tamarin
+Emperor tamarin
+Proboscis monkey
+Snub-nosed monkey
+Japanese macaque|Snow monkey
+Macaque
+Gelada
+Colobus monkey
+Langur
+Siamang
+Bonobo
+Silverback gorilla
+Western lowland gorilla
+Mountain gorilla
+Sumatran orangutan
+Bornean orangutan
+Black rhino
+White rhino
+Indian rhino
+Sumatran rhino
+Pygmy hippo
+Reticulated giraffe
+Masai giraffe
+Grevy's zebra
+Plains zebra
+Wildebeest|Gnu
+Gazelle
+Thomson's gazelle
+Impala
+Springbok
+Kudu
+Eland
+Oryx
+Gemsbok
+Addax
+Sable antelope
+Nyala
+Waterbuck
+Topi
+Hartebeest
+Klipspringer
+Duiker
+Bushbuck
+Sitatunga
+Blackbuck
+Nilgai
+Pronghorn
+Cape buffalo
+Water buffalo
+Yak
+Musk ox
+Takin
+Anoa
+Gaur
+Banteng
+Zebu
+Watusi|Ankole cattle
+Highland cow
+Longhorn
+Moose
+Elk|Wapiti
+Reindeer|Caribou
+White-tailed deer
+Fallow deer
+Red deer
+Sika deer
+Muntjac
+Pere david's deer
+Mouse deer|Chevrotain
+Alpaca
+Vicuna
+Guanaco
+Bactrian camel
+Dromedary
+Wild horse|Przewalski's horse
+Donkey
+Mule
+Pony
+Onager
+Kiang
+Wild boar
+Babirusa
+Red river hog
+Peccary
+Pot-bellied pig
+Pig
+Goat
+Pygmy goat
+Sheep
+Mouflon
+Bighorn sheep
+Dall sheep
+Ibex
+Mountain goat
+Chamois
+Tahr
+Aoudad|Barbary sheep
+Cow
+Chicken
+Rabbit
+Guinea pig
+Chinchilla
+Hamster
+Ferret
+Hedgehog
+Porcupine
+Beaver
+Prairie dog
+Groundhog|Woodchuck
+Squirrel
+Chipmunk
+Mara|Patagonian mara
+Agouti
+Paca
+Naked mole rat
+Gerbil
+Jerboa
+Dormouse
+Armadillo
+Giant anteater
+Tamandua
+Two-toed sloth
+Three-toed sloth
+Pangolin
+Aardwolf
+Spotted hyena
+Striped hyena
+Brown hyena
+Mongoose
+Banded mongoose
+Civet
+Genet
+Binturong
+Fossa
+Red panda
+Wolverine
+Badger
+Honey badger
+Skunk
+Weasel
+Stoat
+Mink
+Marten
+Fisher
+Polecat
+Otter
+Sea otter
+Giant otter
+Asian small-clawed otter
+River otter
+Kangaroo
+Red kangaroo
+Wallaby
+Wallaroo
+Tree kangaroo
+Quokka
+Wombat
+Tasmanian devil
+Quoll
+Numbat
+Bilby
+Bandicoot
+Sugar glider
+Possum
+Opossum
+Cuscus
+Platypus
+Echidna
+Dingo
+Koala
+Emu
+Cassowary
+Rhea
+Ostrich
+Kiwi
+Penguin
+Emperor penguin
+King penguin
+Gentoo penguin
+Macaroni penguin
+Humboldt penguin
+African penguin
+Little blue penguin
+Rockhopper penguin
+Adelie penguin
+Chinstrap penguin
+Flamingo
+Pelican
+Stork
+Marabou stork
+Shoebill
+Crowned crane
+Whooping crane
+Sarus crane
+Heron
+Egret
+Spoonbill
+Ibis
+Scarlet ibis
+Hornbill
+Toucan
+Macaw
+Cockatoo
+Parrot
+Lorikeet
+Kea
+Kakapo
+Owl
+Snowy owl
+Barn owl
+Great horned owl
+Eagle
+Bald eagle
+Golden eagle
+Harpy eagle
+Vulture
+Condor
+Secretary bird
+Peacock
+Pheasant
+Turkey
+Swan
+Black swan
+Goose
+Duck
+Mandarin duck
+Wood duck
+Hummingbird
+Bird of paradise
+Lyrebird
+Kookaburra
+Weaver bird
+Starling
+Bat
+Fruit bat|Flying fox
+Vampire bat
+Seal
+Harbor seal
+Elephant seal
+Leopard seal
+Fur seal
+Sea lion
+California sea lion
+Walrus
+Manatee
+Dugong
+Dolphin
+Bottlenose dolphin
+Beluga whale
+Orca
+Shark
+Stingray
+Jellyfish
+Octopus
+Sea turtle
+Green sea turtle
+Loggerhead
+Leatherback
+Tortoise
+Galapagos tortoise
+Aldabra tortoise
+Box turtle
+Snapping turtle
+Alligator snapping turtle
+Iguana
+Green iguana
+Marine iguana
+Chameleon
+Gecko
+Leopard gecko
+Bearded dragon
+Frilled lizard
+Gila monster
+Monitor lizard
+Tuatara
+Python
+Boa constrictor
+Anaconda
+Cobra
+King cobra
+Rattlesnake
+Black mamba
+Green mamba
+Viper
+Gaboon viper
+Corn snake
+Garter snake
+Tree python
+Crocodile
+Saltwater crocodile
+Nile crocodile
+Caiman
+Gharial
+American alligator
+Chinese alligator
+Frog
+Poison dart frog
+Tree frog
+Red-eyed tree frog
+Bullfrog
+Toad
+Cane toad
+Salamander
+Hellbender
+Newt
+Giant salamander
+Axolotl
+Caecilian
+Tarantula
+Scorpion
+Millipede
+Centipede
+Butterfly
+Moth
+Stick insect
+Leaf insect
+Praying mantis
+Beetle
+Hercules beetle
+Leafcutter ant
+Ant
+Bee
+Cockroach
+Madagascar hissing cockroach
+Snail
+Giant african land snail
+Lion cub
+Tiger cub
+Liger
+Tigon
+Zorse
+Zonkey
+Saola
+Okapi
+Bongo
+Gerenuk
+Dik-dik
+Saiga
+Markhor
+Kinkajou
+Tapir
+Malayan tapir
+Capybara
+Warthog
+Aardvark
+Mandrill
+Baboon
+Gibbon
+Lemur
+Meerkat
+Sloth
+Otter
+Komodo dragon
+Llama
+Bison
+Camel
+Polar bear
+Hyena
+Ostrich

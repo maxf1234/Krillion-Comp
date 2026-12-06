@@ -1,0 +1,318 @@
+# Name something you find in a kitchen
+fillers: kitchen, a kitchen
+Fridge|Refrigerator
+Stove
+Oven
+Microwave
+Sink
+Knife
+Spoon
+Fork
+Plate
+Pot
+Pan|Frying pan
+Toaster
+Cup
+Bowl
+Dishwasher
+Spatula
+Blender
+Kettle
+Cutting board|Chopping board
+Coffee maker|Coffee machine
+Table
+Cabinet|Cupboard
+Glass
+Mug
+Whisk
+Ladle
+Colander
+Napkin
+Towel|Dish towel
+Sponge
+Trash can|Bin|Garbage can
+Oven mitt
+Grater
+Can opener
+Peeler
+Tongs
+Rolling pin
+Measuring cup
+Apron
+Food processor
+Mixer|Stand mixer
+Air fryer
+Slow cooker|Crockpot
+Wok
+Tupperware
+Salt shaker
+Pepper grinder
+Corkscrew
+Garlic press
+Mortar and pestle
+Mandoline
+Zester
+Baster
+Trivet
+Ramekin
+Sieve
+Funnel
+Pressure cooker
+Spice rack
+Bread box
+Dutch oven
+-- more
+Freezer
+Ice maker
+Ice cube tray
+Range hood
+Exhaust fan
+Gas stove
+Electric stove
+Induction cooktop
+Hot plate
+Griddle
+Grill pan
+Cast iron skillet|Skillet
+Saute pan
+Saucepan
+Stockpot
+Sheet pan|Baking sheet|Cookie sheet
+Baking dish
+Casserole dish
+Roasting pan
+Loaf pan
+Muffin tin
+Cake pan
+Bundt pan
+Springform pan
+Pie dish
+Tart pan
+Pizza stone
+Pizza cutter
+Pizza peel
+Cooling rack
+Wire rack
+Mixing bowl
+Measuring spoons
+Kitchen scale
+Thermometer|Meat thermometer
+Timer|Kitchen timer
+Oven timer
+Paring knife
+Chef's knife
+Bread knife
+Cleaver
+Steak knife
+Butter knife
+Knife block
+Knife sharpener
+Honing steel
+Kitchen shears|Scissors
+Slotted spoon
+Wooden spoon
+Serving spoon
+Rubber spatula
+Fish slice
+Skimmer
+Potato masher
+Ricer
+Salad spinner
+Strainer
+Chinois
+Cheesecloth
+Pastry brush
+Piping bag
+Cookie cutter
+Cake stand
+Mixing spoon
+Egg beater
+Egg timer
+Egg cup
+Egg slicer
+Apple corer
+Melon baller
+Cherry pitter
+Citrus juicer|Juicer
+Reamer
+Nutcracker
+Bottle opener
+Wine opener
+Wine rack
+Wine glass
+Champagne flute
+Tumbler
+Shot glass
+Pitcher|Jug
+Carafe
+Decanter
+Teapot
+Tea kettle
+Tea towel
+Tea bags
+Coffee grinder
+French press
+Espresso machine
+Moka pot
+Keurig
+Coffee filter
+Coffee pot
+Toaster oven
+Rice cooker
+Instant pot
+Waffle iron|Waffle maker
+Panini press
+Sandwich maker
+Juicer
+Bread machine|Bread maker
+Deep fryer
+Popcorn maker
+Ice cream maker
+Hand mixer
+Immersion blender|Stick blender
+Food dehydrator
+Sous vide
+Soda maker|Sodastream
+Water filter
+Water dispenser
+Garbage disposal
+Compost bin
+Recycling bin
+Trash bag
+Paper towels|Paper towel
+Paper towel holder
+Dish soap
+Dish rack|Drying rack
+Dishcloth
+Scrubber|Scrub brush
+Steel wool
+Rubber gloves
+Plastic wrap|Cling film
+Aluminum foil|Tin foil
+Parchment paper
+Wax paper
+Ziploc bag|Sandwich bag
+Food container
+Lunchbox
+Thermos
+Water bottle
+Canister
+Cookie jar
+Fruit bowl
+Bread bin
+Butter dish
+Sugar bowl
+Creamer
+Gravy boat
+Platter
+Serving tray
+Placemat
+Tablecloth
+Coaster
+Saucer
+Teacup
+Soup bowl
+Cereal bowl
+Dinner plate
+Side plate
+Chopsticks
+Straws
+Cutlery|Silverware
+Utensil holder
+Drawer
+Countertop
+Island|Kitchen island
+Backsplash
+Faucet|Tap
+Light
+Window
+Chair
+Stool|Bar stool
+Calendar
+Cookbook
+Recipe book
+Grocery list
+Magnets|Fridge magnet
+Clock
+Radio
+Fire extinguisher
+Smoke detector
+First aid kit
+Pantry
+Spice jar
+Salt
+Pepper
+Sugar
+Flour
+Olive oil
+Vinegar
+Ketchup
+Mustard
+Mayonnaise
+Butter
+Eggs
+Milk
+Bread
+Fruit
+Vegetables
+Leftovers
+Cat bowl
+Dog bowl
+Broom
+Mop
+Dustpan
+Vacuum
+Step stool
+Junk drawer
+Batteries
+Rubber bands
+Twist ties
+Matches
+Lighter
+Candle
+Oven mitt
+Pot holder
+Trivet
+Lazy susan
+Dutch oven
+Tagine
+Paella pan
+Crepe pan
+Steamer
+Bamboo steamer
+Double boiler
+Fondue pot
+Wok
+Roaster
+Crock pot
+Mandoline
+Spiralizer
+Microplane
+Box grater
+Garlic press
+Pestle
+Mortar
+Funnel
+Sieve
+Baster
+Zester
+Ramekin
+Colander
+Ladle
+Whisk
+Tongs
+Peeler
+Grater
+Rolling pin
+Can opener
+Corkscrew
+Apron
+Sink
+Oven
+Microwave
+Toaster
+Blender
+Kettle
+Dishwasher
+Fridge
+Stove

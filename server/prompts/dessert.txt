@@ -1,0 +1,369 @@
+# Name a dessert
+fillers: dessert, desserts
+Cake
+Ice cream
+Cookie|Cookies
+Pie
+Brownie|Brownies
+Cheesecake
+Cupcake
+Pudding
+Apple pie
+Donut|Doughnut
+Chocolate cake
+Tiramisu
+Cobbler
+Creme brulee
+Sundae
+Jello|Jelly
+Macaron
+Cannoli
+Mousse
+Pumpkin pie
+Key lime pie
+Banana split
+Churro|Churros
+Flan
+Fudge
+Eclair
+Baklava
+Gelato
+Strawberry shortcake|Shortcake
+Trifle
+Panna cotta
+Souffle
+Sorbet
+Pavlova
+Tart
+Crumble
+Mochi
+Rice pudding
+Bread pudding
+Carrot cake
+Red velvet cake|Red velvet
+Black forest cake
+Tres leches
+Gulab jamun
+Baked alaska
+Profiterole
+Mille-feuille|Mille feuille
+Sticky toffee pudding
+Kulfi
+Halo-halo|Halo halo
+Knafeh|Kunafa
+Clafoutis
+Semifreddo
+Zabaglione
+Lamington
+Pastel de nata
+Bingsu
+Spotted dick
+Eton mess
+Galaktoboureko
+-- more
+Chocolate chip cookies
+Oatmeal raisin cookies
+Peanut butter cookies
+Sugar cookies
+Snickerdoodles
+Shortbread
+Gingerbread
+Gingerbread man
+Biscotti
+Madeleines
+Macarons
+Macaroons
+Coconut macaroons
+Meringue
+Rugelach
+Hamantaschen
+Linzer cookies
+Black and white cookie
+Whoopie pie
+Moon pie
+Blondie
+Lemon bars
+Rice krispie treats
+Seven layer bars|Magic bars
+Nanaimo bar
+Fudge
+Toffee
+Brittle|Peanut brittle
+Caramel
+Truffle|Chocolate truffle
+Bonbon
+Praline
+Nougat
+Turron
+Marzipan
+Halva
+Turkish delight|Lokum
+Candy
+Cotton candy
+Candy apple
+Caramel apple
+Chocolate covered strawberries
+S'mores
+Rocky road
+Ice cream sandwich
+Ice cream cake
+Ice cream sundae
+Hot fudge sundae
+Milkshake
+Float|Root beer float
+Popsicle
+Frozen yogurt
+Sherbet
+Granita
+Shaved ice
+Snow cone
+Bingsu
+Kakigori
+Affogato
+Spumoni
+Cassata
+Zuccotto
+Tartufo
+Torrone
+Panforte
+Panettone
+Pandoro
+Zeppole
+Sfogliatella
+Bombolone
+Maritozzi
+Crostata
+Torta caprese
+Amaretti
+Pignoli
+Babka
+Black forest gateau
+Sachertorte
+Linzer torte
+Dobos torte
+Esterhazy torte
+Kaiserschmarrn
+Apfelstrudel|Apple strudel
+Strudel
+Bienenstich
+Stollen
+Lebkuchen
+Pfeffernusse
+Spekulatius
+Berliner
+Krapfen
+Paczki
+Kolaczki
+Kolache
+Makowiec
+Sernik
+Medovik|Honey cake
+Napoleon cake
+Ptichye moloko
+Pavlova
+Lamington
+Anzac biscuits
+Tim tam
+Fairy bread
+Peach melba
+Banoffee pie
+Sticky toffee pudding
+Spotted dick
+Christmas pudding|Figgy pudding
+Treacle tart
+Bakewell tart
+Jam roly-poly
+Victoria sponge|Victoria sandwich
+Battenberg cake
+Eccles cake
+Rock cake
+Scones
+Clotted cream
+Fruitcake
+Lemon drizzle cake
+Coffee and walnut cake
+Eton mess
+Syllabub
+Fool
+Posset
+Crumble
+Apple crumble
+Rhubarb crumble
+Crisp|Apple crisp
+Cobbler
+Peach cobbler
+Buckle
+Grunt
+Slump
+Brown betty
+Pandowdy
+Clafoutis
+Tarte tatin
+Tarte au citron|Lemon tart
+Fruit tart
+Galette
+Profiteroles
+Croquembouche
+Paris-brest
+Saint honore
+Opera cake
+Fraisier
+Charlotte
+Charlotte russe
+Bavarois
+Ile flottante|Floating island
+Creme caramel
+Pot de creme
+Chocolate mousse
+Chocolate souffle
+Crepes suzette
+Cherries jubilee
+Baked alaska
+Bananas foster
+Molten lava cake|Lava cake
+Chocolate fondant
+Flourless chocolate cake
+Devil's food cake
+German chocolate cake
+Angel food cake
+Pound cake
+Chiffon cake
+Sponge cake
+Bundt cake
+Coffee cake
+Upside-down cake|Pineapple upside-down cake
+Boston cream pie
+Coconut cream pie
+Chocolate cream pie
+Banana cream pie
+Lemon meringue pie
+Pecan pie
+Sweet potato pie
+Shoofly pie
+Chess pie
+Buttermilk pie
+Mississippi mud pie
+Mud pie
+Grasshopper pie
+Cherry pie
+Blueberry pie
+Blackberry pie
+Rhubarb pie
+Strawberry rhubarb pie
+Mince pie
+Hand pie
+Fried pie
+Hostess cupcake
+Twinkie
+Ding dong
+Ho ho
+Swiss roll|Jelly roll
+Yule log|Buche de noel
+Cake pops
+Funnel cake
+Elephant ears
+Fried dough
+Beignets
+Malasadas
+Sopapillas
+Bunuelos
+Churros
+Tres leches cake
+Arroz con leche
+Flan
+Dulce de leche
+Alfajores
+Brigadeiro
+Quindim
+Pastel de nata
+Polvorones
+Mexican wedding cookies
+Conchas
+Tiramisu
+Panna cotta
+Cannoli
+Gelato
+Semifreddo
+Zabaglione
+Baklava
+Kunafa
+Basbousa
+Umm ali
+Malabi
+Galaktoboureko
+Loukoumades
+Halwa
+Gajar ka halwa
+Gulab jamun
+Rasgulla
+Rasmalai
+Jalebi
+Kheer
+Payasam
+Barfi
+Ladoo
+Peda
+Sandesh
+Mishti doi
+Shrikhand
+Kulfi
+Falooda
+Mochi
+Daifuku
+Dorayaki
+Taiyaki
+Dango
+Yokan
+Castella
+Matcha roll cake
+Mango sticky rice
+Mango pudding
+Egg tart
+Mooncake
+Tangyuan
+Sesame balls
+Red bean soup
+Tong sui
+Halo-halo
+Leche flan
+Ube halaya
+Bibingka
+Puto
+Cendol
+Kuih
+Onde onde
+Che
+Banh flan
+Pastel
+Gulab jamun
+Malva pudding
+Koeksister
+Melktert|Milk tart
+Puff puff
+Chin chin
+Ice cream
+Cake
+Cookies
+Pie
+Brownies
+Cheesecake
+Cupcakes
+Pudding
+Donuts
+Jello
+Mousse
+Fudge
+Eclair
+Sorbet
+Tart
+Trifle
+Souffle
+Creme brulee
+Sundae
+Banana split
+Macaron
+Cannoli
+Churro
+Crumble
+Pavlova
+Mochi

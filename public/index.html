@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <title>Nebulous: find the answer no one else would</title>
-  <meta name="description" content="A 2-player rare-answer duel in deep space. 25 seconds. One answer. The rarer, the better." />
+  <meta name="description" content="A rare-answer party game in deep space for 2 or more players. 25 seconds. One answer. The rarer, the better." />
   <meta name="theme-color" content="#070818" />
   <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
   <link rel="stylesheet" href="/style.css" />
@@ -50,10 +50,11 @@
       <details class="panel slim how">
         <summary>How to play</summary>
         <ol>
-          <li>Two players get the same prompt, like <em>“Name a fruit.”</em></li>
+          <li>Everyone in the room (2 or more players, no limit) gets the same prompt, like <em>“Name a fruit.”</em></li>
           <li>You have <strong>25 seconds</strong> before the star goes supernova. You get <strong>one</strong> answer.</li>
           <li><strong>Rarer answers score more</strong>: “Apple” is common stardust, “Jabuticaba” is a distant galaxy.</li>
-          <li><strong>Faster answers score more too.</strong> Wrong answers just score 0.</li>
+          <li><strong>Faster answers score more too.</strong></li>
+          <li>Close spellings are autocorrected. If your answer isn't valid you'll be told right away, so try again before the star blows!</li>
           <li>Rarity learns from every player, so what's rare today might be common tomorrow.</li>
         </ol>
       </details>
@@ -63,23 +64,20 @@
     <section id="screen-queue" class="screen">
       <div class="radar" aria-hidden="true"><span></span></div>
       <h2>Scanning the galaxy…</h2>
-      <p class="muted">Looking for another explorer to duel.</p>
+      <p class="muted">Looking for other explorers to play with.</p>
       <button id="btn-cancel-queue" class="btn">Cancel</button>
     </section>
 
     <!-- LOBBY -->
     <section id="screen-lobby" class="screen">
-      <h2>Room <span id="lobby-code" class="code"></span></h2>
-      <div class="share">
+      <h2 id="lobby-title">Room <span id="lobby-code" class="code"></span></h2>
+      <div class="share" id="share-box">
         <input id="share-link" readonly aria-label="Invite link" />
         <button id="btn-copy" class="btn small">Copy link</button>
       </div>
 
-      <div class="versus">
-        <div class="slot" id="slot-0"></div>
-        <div class="vs">VS</div>
-        <div class="slot" id="slot-1"></div>
-      </div>
+      <p class="crew-count" id="crew-count"></p>
+      <div class="crew" id="crew"></div>
 
       <div class="panel" id="settings">
         <div class="setting">
@@ -93,6 +91,7 @@
       </div>
 
       <button id="btn-start" class="btn primary big">Launch match 🚀</button>
+      <button id="btn-ready-next" class="btn primary big hidden">I'm in for the next game</button>
       <p id="lobby-wait" class="muted"></p>
       <button id="btn-leave" class="btn ghost">Leave room</button>
     </section>
@@ -106,6 +105,7 @@
     <!-- ROUND -->
     <section id="screen-round" class="screen">
       <div class="scorebar" id="scorebar"></div>
+      <p id="spectate-msg" class="spectate hidden">You joined mid-match. Watching this round, and you're in from the next one!</p>
       <p class="round-label"><span id="rd-label"></span> <span id="rd-daily" class="badge daily hidden">📡 Daily Transmission</span></p>
       <h2 class="prompt" id="rd-prompt"></h2>
 
@@ -129,12 +129,10 @@
         <input id="answer" maxlength="60" placeholder="Your rarest answer…" aria-label="Your answer" />
         <button class="btn primary" id="btn-answer">Lock in</button>
       </form>
+      <div id="feedback" class="feedback hidden" role="status" aria-live="polite"></div>
       <p id="locked-msg" class="locked hidden"></p>
 
-      <div class="opp-feed" id="opp-feed">
-        <span class="opp-star" id="opp-star"></span>
-        <span id="opp-status">Opponent is scanning…</span>
-      </div>
+      <div class="crew-feed" id="crew-feed" aria-label="Other players"></div>
     </section>
 
     <!-- REVEAL -->
@@ -142,7 +140,7 @@
       <div class="scorebar" id="scorebar-r"></div>
       <p class="round-label" id="rv-label"></p>
       <h2 class="prompt small" id="rv-prompt"></h2>
-      <div class="cards" id="rv-cards"></div>
+      <div class="results" id="rv-results"></div>
       <div class="lists">
         <div class="panel slim">
           <h3>Most common</h3>
@@ -160,12 +158,13 @@
     <!-- GAME OVER -->
     <section id="screen-over" class="screen">
       <h2 id="ov-title"></h2>
-      <div class="final" id="ov-final"></div>
+      <ol class="standings" id="ov-standings"></ol>
       <div class="panel slim">
+        <h3>Your answers</h3>
         <table class="recap" id="ov-recap"></table>
       </div>
       <div class="actions">
-        <button id="btn-rematch" class="btn primary">Rematch</button>
+        <button id="btn-rematch" class="btn primary">Play again</button>
         <button id="btn-home" class="btn">Back to base</button>
       </div>
       <p class="muted" id="ov-rematch"></p>

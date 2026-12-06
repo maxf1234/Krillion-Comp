@@ -1,0 +1,281 @@
+# Name a board game
+fillers: board game, game, the game of
+Monopoly
+Chess
+Scrabble
+Checkers|Draughts
+Clue|Cluedo
+Sorry
+Candy Land|Candyland
+Risk
+Life|The Game of Life
+Catan|Settlers of Catan
+Trouble
+Battleship
+Connect Four|Connect 4
+Operation
+Chutes and Ladders|Snakes and Ladders
+Backgammon
+Pictionary
+Trivial Pursuit
+Guess Who
+Mouse Trap
+Stratego
+Ticket to Ride
+Pandemic
+Go
+Mancala
+Parcheesi|Ludo
+Othello|Reversi
+Hungry Hungry Hippos
+Twister
+Carcassonne
+Codenames
+Mastermind
+Battleship
+Taboo
+Boggle
+Yahtzee
+Azul
+Wingspan
+Splendor
+Scattergories
+Risk Legacy
+Gloomhaven
+Terraforming Mars
+Agricola
+Puerto Rico
+Twilight Imperium
+Dixit
+Mysterium
+Cranium
+Balderdash
+Blokus
+Qwirkle
+Hive
+Shogi
+Xiangqi
+Arkham Horror
+Root
+Everdell
+Cascadia
+-- more
+Monopoly junior
+Monopoly deal
+Scrabble junior
+Chinese checkers
+Snakes and ladders
+Sorry sliders
+Payday
+Masterpiece
+Mall madness
+Dream phone
+Electronic battleship
+Crossbows and catapults
+Don't break the ice
+Don't wake daddy
+Hi ho cherry-o|Hi Ho Cherry O
+Chutes
+Cootie
+Perfection
+Ants in the pants
+Operation
+Hungry hippos
+Ludo
+Aggravation
+Wahoo
+Pachisi
+Carrom
+Nine men's morris|Morris
+Fox and geese
+Hnefatafl|Tafl
+Senet
+Royal game of ur|Ur
+Mehen
+Pente
+Gomoku
+Renju
+Connect 6
+Hex
+Havannah
+Tak
+Santorini
+Quoridor
+Quarto
+Abalone
+Dvonn
+Yinsh
+Gipf
+Zertz
+Tzaar
+Lines of action
+Onitama
+Patchwork
+Kingdomino
+Queendomino
+Sagrada
+Century: spice road|Century
+Wavelength
+7 wonders
+7 wonders duel
+Takenoko
+Tokaido
+King of tokyo
+King of new york
+Small world
+Smallworld
+Lords of waterdeep
+Stone age
+Caverna
+Le havre
+Agricola
+Power grid
+Brass
+Brass birmingham
+Through the ages
+Twilight struggle
+Scythe
+Terra mystica
+Gaia project
+Great western trail
+Orleans
+Viticulture
+Tzolk'in
+Teotihuacan
+Lisboa
+Vinhos
+The castles of burgundy|Castles of burgundy
+Concordia
+El grande
+Tigris and euphrates
+Samurai
+Ra
+Modern art
+Acquire
+Diplomacy
+Axis and allies
+Memoir 44
+Battle cry
+Heroquest
+Descent
+Mansions of madness
+Betrayal at house on the hill|Betrayal
+Dead of winter
+Zombicide
+Eldritch horror
+Spirit island
+Pandemic legacy
+Forbidden island
+Forbidden desert
+Flash point
+Robinson crusoe
+Mage knight
+Frosthaven
+Jaws of the lion
+Star wars: rebellion
+Star wars imperial assault
+Battlestar galactica
+Cosmic encounter
+Eclipse
+Dune
+Dune imperium
+Ark nova
+Brass lancashire
+Everdell
+Wingspan
+Parks
+Cascadia
+Calico
+Azul
+Sagrada
+Splendor
+Carcassonne
+Catan junior
+Seafarers
+Cities and knights
+Ticket to ride europe
+Puerto rico
+Roll for the galaxy
+Clank
+Lost ruins of arnak
+Clue junior
+Guess who
+Battleship
+Connect four
+Othello
+Backgammon
+Checkers
+Chess
+Go
+Shogi
+Xiangqi|Chinese chess
+Janggi
+Makruk
+Mahjong
+Dominoes
+Mexican train
+Rummikub
+Upwords
+Scattergories
+Boggle
+Taboo
+Pictionary
+Cranium
+Balderdash
+Trivial pursuit
+Outburst
+Catch phrase
+Mad gab
+Scene it
+Articulate
+Rapidough
+Mouse trap
+Life
+Candy land
+Chutes and ladders
+Trouble
+Sorry
+Stratego
+Risk
+Monopoly
+Scrabble
+Clue
+Mastermind
+Mancala
+Parcheesi
+Yahtzee
+Twister
+Operation
+Codenames
+Dixit
+Mysterium
+Pandemic
+Ticket to ride
+Catan
+Gloomhaven
+Terraforming mars
+Root
+Blokus
+Qwirkle
+Hive
+Twilight imperium
+Arkham horror
+Heroscape
+Labyrinth
+Tsuro
+Sequence
+Cribbage
+Backgammon
+Snakes & ladders
+Game of thrones
+Lord of the rings
+Fireball island
+Survive
+Atmosfear
+Nightmare
+Forbidden bridge
+Stay alive
+Downfall
+Guess where
+Hotels
+Mousetrap

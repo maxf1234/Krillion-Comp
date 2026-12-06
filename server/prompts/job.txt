@@ -1,0 +1,473 @@
+# Name a job
+fillers: job, a, an, worker
+Doctor
+Teacher
+Nurse
+Lawyer
+Firefighter
+Police officer|Cop|Police
+Engineer
+Chef|Cook
+Programmer|Software engineer|Developer
+Accountant
+Dentist
+Pilot
+Plumber
+Electrician
+Artist
+Mechanic
+Farmer
+Scientist
+Waiter|Waitress|Server
+Cashier
+Veterinarian|Vet
+Actor
+Writer|Author
+Musician
+Architect
+Carpenter
+Astronaut
+Barber
+Pharmacist
+Journalist
+Banker
+Photographer
+Soldier
+Janitor
+Librarian
+Mail carrier|Mailman|Postman
+Judge
+Surgeon
+Dancer
+Designer
+Professor
+Bartender
+Baker
+Truck driver
+Lifeguard
+Therapist
+Psychologist
+Translator
+Zookeeper
+Florist
+Tailor
+Locksmith
+Butcher
+Welder
+Blacksmith
+Sommelier
+Taxidermist
+Cartographer
+Actuary
+Farrier
+Cooper
+Glassblower
+Chimney sweep
+Lighthouse keeper
+Ventriloquist
+Falconer
+Puppeteer
+-- more
+Accountant
+Actuary
+Administrator
+Agent
+Air traffic controller
+Anesthesiologist
+Animator
+Archaeologist
+Archivist
+Art director
+Assistant
+Astronomer
+Athlete
+Auctioneer
+Auditor
+Babysitter|Nanny
+Bailiff
+Ballerina
+Bank teller
+Barista
+Beekeeper
+Bellhop
+Biologist
+Blogger
+Bodyguard
+Bookkeeper
+Botanist
+Bouncer
+Boxer
+Bricklayer
+Broker
+Stockbroker
+Bus driver
+Busboy
+Butler
+Buyer
+Cab driver|Taxi driver
+Camera operator
+Captain
+Caregiver
+Carpet layer
+Cartoonist
+Caterer
+CEO
+CFO
+Chaplain
+Chemist
+Chiropractor
+Choreographer
+Cinematographer
+Civil engineer
+Clerk
+Coach
+Coal miner|Miner
+Comedian
+Composer
+Concierge
+Conductor
+Construction worker
+Consultant
+Content creator
+Contractor
+Copywriter
+Coroner
+Correctional officer
+Cosmetologist
+Counselor
+Courier
+Court reporter
+Crossing guard
+Croupier|Dealer
+Curator
+Customer service representative
+Cybersecurity analyst
+Data scientist
+Delivery driver
+Dental hygienist
+Deputy
+Dermatologist
+Detective
+Dietitian|Nutritionist
+Diplomat
+Director
+Dishwasher
+Dispatcher
+DJ
+Dock worker|Longshoreman
+Dog walker
+Doorman
+Drafter
+Driver
+Drywaller
+Ecologist
+Economist
+Editor
+Electrician
+Embalmer
+EMT|Paramedic
+Entrepreneur
+Esthetician
+Event planner
+Exterminator
+Factory worker
+Farmhand
+Fashion designer
+Film director
+Financial advisor
+Firefighter
+Fisherman
+Fitness instructor|Personal trainer
+Flight attendant
+Food critic
+Forest ranger|Park ranger
+Forensic scientist
+Forklift operator
+Fortune teller
+Funeral director|Mortician
+Game designer
+Game developer
+Gardener
+Geneticist
+Geographer
+Geologist
+Glazier
+Goldsmith
+Graphic designer
+Grocer
+Groundskeeper
+Guard|Security guard
+Guide|Tour guide
+Gunsmith
+Gymnastics coach
+Hairdresser|Hairstylist
+Handyman
+Historian
+Home inspector
+Hospice worker
+Hotel manager
+Housekeeper
+HR manager|Human resources
+Hunter
+Illustrator
+Influencer
+Insurance agent
+Interior designer
+Interpreter
+Inventor
+Investment banker
+Investor
+IT technician
+Jeweler
+Jockey
+Joiner
+Judge
+Karate instructor
+Kindergarten teacher
+Lab technician
+Landlord
+Landscaper
+Laundry worker
+Lawyer|Attorney
+Legislator
+Lecturer
+Lifeguard
+Linguist
+Lineman
+Loan officer
+Lobbyist
+Logger|Lumberjack
+Lyricist
+Machinist
+Magician
+Maid
+Makeup artist
+Manager
+Manicurist
+Marine biologist
+Marketing manager
+Mason|Stonemason
+Massage therapist
+Mathematician
+Mayor
+Meteorologist|Weatherman
+Microbiologist
+Midwife
+Miner
+Missionary
+Model
+Monk
+Nun
+Priest
+Pastor
+Rabbi
+Imam
+Mover
+Museum guide
+Music teacher
+Neurologist
+Neurosurgeon
+News anchor
+Newscaster
+Notary
+Novelist
+Nurse practitioner
+Obstetrician
+Occupational therapist
+Oceanographer
+Office manager
+Oncologist
+Optician
+Optometrist
+Orthodontist
+Orthopedic surgeon
+Painter
+Paleontologist
+Paralegal
+Park ranger
+Pathologist
+Pediatrician
+Personal assistant
+Pest control
+Pet groomer|Groomer
+Physical therapist
+Physician
+Physicist
+Piano tuner
+Plasterer
+Playwright
+Podcaster
+Poet
+Politician
+Pool cleaner
+Porter
+Postal worker
+Potter
+Preacher
+Principal
+Printer
+Prison guard
+Private investigator
+Producer
+Product manager
+Professor
+Programmer
+Project manager
+Proofreader
+Prosecutor
+Psychiatrist
+Public defender
+Publicist
+Publisher
+Radio host
+Radiologist
+Rancher
+Real estate agent|Realtor
+Receptionist
+Recruiter
+Referee|Umpire
+Reporter
+Researcher
+Restaurant manager
+Roofer
+Sailor
+Salesman|Salesperson
+Sanitation worker|Garbage collector
+Scientist
+Screenwriter
+Sculptor
+Seamstress
+Secretary
+Senator
+Shepherd
+Sheriff
+Shoemaker|Cobbler
+Singer
+Social worker
+Software developer
+Sound engineer
+Speech therapist
+Spy
+Stagehand
+Statistician
+Stunt double|Stuntman
+Substitute teacher
+Surveyor
+Sushi chef
+Systems analyst
+Tattoo artist
+Tax collector
+Teaching assistant
+Technician
+Telemarketer
+Tennis coach
+Test pilot
+Therapist
+Ticket agent
+Toll booth operator
+Tour guide
+Toymaker
+Trader
+Train conductor
+Train driver|Engineer
+Translator
+Travel agent
+Tutor
+Upholsterer
+UX designer
+Valet
+Veterinarian
+Video editor
+Voice actor
+Waiter
+Watchmaker
+Web designer
+Web developer
+Wedding planner
+Window cleaner
+Window washer
+Wine maker|Winemaker
+Woodworker
+Writer
+YouTuber
+Youth pastor
+Zoologist
+Astronaut
+President
+King
+Queen
+Prime minister
+Governor
+General
+Admiral
+Pirate
+Knight
+Ninja
+Samurai
+Cowboy
+Wizard
+Clown
+Mime
+Juggler
+Acrobat
+Ringmaster
+Lion tamer
+Snake charmer
+Treasure hunter
+Bounty hunter
+Storm chaser
+Ice road trucker
+Crab fisherman
+Smokejumper
+Bomb disposal technician
+Hostage negotiator
+Air marshal
+Coast guard
+Marine
+Navy seal
+Pilot
+Doctor
+Teacher
+Nurse
+Chef
+Police officer
+Firefighter
+Farmer
+Engineer
+Dentist
+Artist
+Mechanic
+Plumber
+Carpenter
+Architect
+Baker
+Butcher
+Barber
+Cashier
+Janitor
+Librarian
+Mail carrier
+Soldier
+Banker
+Journalist
+Photographer
+Musician
+Actor
+Dancer
+Designer
+Florist
+Tailor
+Locksmith
+Welder
+Blacksmith
+Sommelier
+Taxidermist
+Cartographer
+Farrier
+Cooper
+Glassblower
+Chimney sweep
+Lighthouse keeper
+Ventriloquist
+Falconer
+Puppeteer

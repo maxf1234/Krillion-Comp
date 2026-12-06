@@ -1,0 +1,319 @@
+# Name a type of cheese
+fillers: cheese, cheeses
+Cheddar
+Mozzarella
+Swiss
+Parmesan
+American
+Brie
+Feta
+Gouda
+Provolone
+Pepper jack
+Colby
+Cream cheese
+Blue cheese
+Monterey jack
+Ricotta
+Goat cheese|Chevre
+Camembert
+Gruyere
+Havarti
+Cottage cheese
+Muenster
+Mascarpone
+Halloumi
+Manchego
+Gorgonzola
+Roquefort
+Stilton
+Edam
+Burrata
+Emmental
+Pecorino
+Asiago
+Paneer
+Fontina
+Queso fresco
+Jarlsberg
+Colby jack
+Limburger
+Wensleydale
+Taleggio
+Comte
+Raclette
+Red leicester
+Double gloucester
+Gjetost|Brunost
+Epoisses
+Reblochon
+Oaxaca
+Cotija
+Halloumi
+Caciocavallo
+Casu marzu
+Mimolette
+Pule
+-- more
+Sharp cheddar
+Mild cheddar
+White cheddar
+Vintage cheddar
+Smoked cheddar
+Aged gouda
+Smoked gouda
+Young gouda
+Baby swiss
+Swiss cheese
+American cheese
+Velveeta
+Cheez whiz
+Kraft singles
+String cheese
+Babybel
+Laughing cow
+Boursin
+Philadelphia
+Neufchatel
+Fresh mozzarella
+Buffalo mozzarella|Mozzarella di bufala
+Smoked mozzarella
+Bocconcini
+Ciliegine
+Stracciatella
+Scamorza
+Provola
+Parmigiano reggiano
+Grana padano
+Pecorino romano
+Pecorino sardo
+Pecorino toscano
+Fiore sardo
+Montasio
+Piave
+Bra
+Castelmagno
+Robiola
+Crescenza
+Stracchino
+Quartirolo
+Fontina val d'aosta
+Toma
+Raschera
+Bitto
+Ragusano
+Burrata
+Gorgonzola dolce
+Gorgonzola piccante
+Ricotta salata
+Mascarpone
+Caprino
+Brie de meaux
+Brie de melun
+Coulommiers
+Camembert de normandie
+Pont l'eveque
+Livarot
+Neufchatel
+Munster
+Maroilles
+Langres
+Chaource
+Brillat-savarin
+Saint-andre
+Delice de bourgogne
+Explorateur
+Pierre robert
+Saint-nectaire
+Cantal
+Salers
+Laguiole
+Fourme d'ambert
+Bleu d'auvergne
+Bleu des causses
+Bleu de gex
+Roquefort
+Morbier
+Mont d'or|Vacherin mont d'or
+Tomme de savoie
+Tomme
+Abondance
+Beaufort
+Comte
+Ossau-iraty
+Petit basque
+Valencay
+Crottin de chavignol
+Sainte-maure
+Selles-sur-cher
+Pouligny-saint-pierre
+Banon
+Mimolette
+Port salut
+Saint paulin
+Reblochon
+Tete de moine
+Appenzeller
+Emmentaler
+Gruyere
+Sbrinz
+Raclette
+Vacherin fribourgeois
+Tilsit
+Limburger
+Butterkase
+Bergkase
+Cambozola
+Quark
+Handkase
+Harzer
+Leerdammer
+Maasdam
+Edam
+Gouda
+Beemster
+Old amsterdam
+Leyden
+Boerenkaas
+Herve
+Chimay
+Wensleydale
+Lancashire
+Cheshire
+Caerphilly
+Stilton
+Blue stilton
+White stilton
+Shropshire blue
+Stinking bishop
+Cornish yarg
+Red leicester
+Double gloucester
+Single gloucester
+Derby
+Sage derby
+Lincolnshire poacher
+Cotswold
+Dubliner
+Cashel blue
+Gubbeen
+Ardrahan
+Coolea
+Durrus
+Manchego
+Mahon
+Idiazabal
+Roncal
+Tetilla
+Cabrales
+Valdeon
+Picon
+Torta del casar
+Zamorano
+Murcia al vino|Drunken goat
+Serra da estrela
+Sao jorge
+Azeitao
+Feta
+Kefalotyri
+Kasseri
+Graviera
+Mizithra
+Manouri
+Anthotyros
+Halloumi
+Beyaz peynir
+Kashkaval
+Sirene
+Telemea
+Bryndza
+Oscypek
+Korbacik
+Tvorog
+Farmer cheese
+Pot cheese
+Hoop cheese
+Brick cheese
+Colby
+Colby jack
+Monterey jack
+Dry jack
+Pepper jack
+Pinconning
+Teleme
+Cougar gold
+Humboldt fog
+Point reyes blue
+Maytag blue
+Red hawk
+Mt tam
+Harbison
+Rush creek reserve
+Pleasant ridge reserve
+Bayley hazen blue
+Cabot clothbound
+Muenster
+Queso blanco
+Queso fresco
+Queso oaxaca
+Asadero
+Chihuahua cheese|Queso chihuahua
+Panela
+Cotija
+Manchego mexicano
+Queso anejo
+Requeson
+Queijo minas
+Catupiry
+Queijo coalho
+Paneer
+Chhena
+Kalari
+Chura kampo
+Rubing
+Rushan
+Sakura cheese
+Feta
+Labneh
+Akkawi
+Nabulsi
+Jibneh
+Shanklish
+Ackawi
+Lighvan
+Brunost
+Gjetost
+Jarlsberg
+Nokkelost
+Gamalost
+Pultost
+Vasterbottensost
+Herrgardsost
+Prastost
+Danablu|Danish blue
+Havarti
+Esrom
+Samso
+Leipäjuusto|Squeaky cheese|Bread cheese
+Cheese curds
+Ricotta
+Cottage cheese
+Cream cheese
+Goat cheese
+Sheep cheese
+Blue cheese
+Processed cheese
+Vegan cheese
+Nutritional yeast
+Parmesan
+Pecorino
+Asiago
+Provolone
+Fontina
+Taleggio
+Gruyere
+Brie
+Camembert
+Cheddar
+Mozzarella
+Swiss

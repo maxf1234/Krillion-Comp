@@ -1,14 +1,16 @@
-// Nebulous game engine: rooms, quick match, rounds and scoring.
-// Transport-agnostic: a "client" is any object with send(msg) and an id.
+// Nebulous game engine: rooms of 2+ players (no upper limit), quick match,
+// rounds and scoring. Transport-agnostic: a "client" is any object with
+// send(msg) and an id.
 
 const crypto = require('crypto');
 const { CATEGORIES } = require('./categories');
-const { buildIndex, match } = require('./matcher');
+const { buildIndex, check } = require('./matcher');
 const { answerShare, rarityPoints, speedPoints } = require('./scoring');
 
 const INDEXES = CATEGORIES.map(buildIndex);
 const INDEX_BY_ID = new Map(INDEXES.map((ix) => [ix.id, ix]));
 
+const MIN_PLAYERS = 2;
 const ROUND_CHOICES = [3, 5, 7, 10];
 const DEFAULTS = {
   roundMs: 25000, // same 25 seconds as Krillion
@@ -16,6 +18,9 @@ const DEFAULTS = {
   revealMs: 12000, // auto-advance after the reveal screen
   reconnectMs: 20000, // how long a dropped player's seat is held
   countdownMs: 3000, // "3, 2, 1" before each round
+  quickStartMs: 10000, // quick match: wait this long for more players once 2 are in
+  maxAttempts: 30, // invalid tries allowed per round (stops spam)
+  maxPlayers: 0, // 0 = no limit
 };
 
 function makeCode() {
@@ -36,8 +41,7 @@ function utcDay(date = new Date()) {
 
 // The "Daily Transmission": the same prompt for everyone on a given UTC day.
 function dailyCategoryId(date = new Date()) {
-  const day = utcDay(date);
-  const h = crypto.createHash('sha256').update('nebulous:' + day).digest();
+  const h = crypto.createHash('sha256').update('nebulous:' + utcDay(date)).digest();
   return INDEXES[h.readUInt32BE(0) % INDEXES.length].id;
 }
 
@@ -50,10 +54,11 @@ function shuffle(arr) {
 }
 
 class Room {
-  constructor(server, code) {
+  constructor(server, code, { quick = false } = {}) {
     this.server = server;
     this.code = code;
-    this.players = []; // { id, token, name, client, score, connected, dropTimer }
+    this.quick = quick; // public quick-match room: starts itself
+    this.players = []; // see addPlayer
     this.hostId = null;
     this.settings = { rounds: 5, daily: true };
     this.state = 'lobby'; // lobby | countdown | playing | reveal | finished
@@ -61,6 +66,7 @@ class Room {
     this.plan = [];
     this.round = null;
     this.timer = null;
+    this.autoStart = null; // { at, timer } for quick rooms
     this.history = [];
   }
 
@@ -68,11 +74,23 @@ class Room {
     return this.server.opts;
   }
 
+  get connected() {
+    return this.players.filter((p) => p.connected);
+  }
+
+  get inMatch() {
+    return ['countdown', 'playing', 'reveal'].includes(this.state);
+  }
+
+  isFull() {
+    return this.opts.maxPlayers > 0 && this.players.length >= this.opts.maxPlayers;
+  }
+
   addPlayer(client, name) {
     const p = {
       id: client.id,
       token: crypto.randomBytes(12).toString('hex'),
-      name: cleanName(name),
+      name: this.uniqueName(cleanName(name)),
       client,
       score: 0,
       connected: true,
@@ -83,42 +101,61 @@ class Room {
     this.players.push(p);
     if (!this.hostId) this.hostId = p.id;
     client.roomCode = this.code;
-    client.send({ t: 'joined', code: this.code, you: p.id, token: p.token });
+    client.send({ t: 'joined', code: this.code, you: p.id, token: p.token, quick: this.quick });
+    // Joining mid-match: you play from the next round, starting at 0.
+    if (this.inMatch) {
+      client.send({ t: 'spectate', n: this.roundNo, total: this.plan.length });
+    }
     this.broadcastRoom();
+    this.maybeAutoStart();
     return p;
+  }
+
+  uniqueName(name) {
+    const taken = new Set(this.players.map((p) => p.name.toLowerCase()));
+    if (!taken.has(name.toLowerCase())) return name;
+    for (let i = 2; ; i++) {
+      const n = `${name.slice(0, 13)} ${i}`;
+      if (!taken.has(n.toLowerCase())) return n;
+    }
   }
 
   player(id) {
     return this.players.find((p) => p.id === id);
   }
 
-  opponentOf(id) {
-    return this.players.find((p) => p.id !== id);
-  }
-
   publicState() {
     return {
       t: 'room',
       code: this.code,
+      quick: this.quick,
       host: this.hostId,
       state: this.state,
       settings: this.settings,
       roundChoices: ROUND_CHOICES,
+      minPlayers: MIN_PLAYERS,
+      maxPlayers: this.opts.maxPlayers,
+      autoStartAt: this.autoStart ? this.autoStart.at : null,
+      round: this.roundNo,
+      totalRounds: this.plan.length,
       players: this.players.map((p) => ({
         id: p.id,
         name: p.name,
         score: p.score,
         connected: p.connected,
+        playing: this.round ? this.round.participants.has(p.id) : false,
+        rematch: p.wantsRematch,
       })),
     };
   }
 
-  broadcast(msg) {
-    for (const p of this.players) if (p.connected) p.client.send(msg);
+  broadcast(msg, exceptId = null) {
+    for (const p of this.players) if (p.connected && p.id !== exceptId) p.client.send(msg);
   }
 
   broadcastRoom() {
-    this.broadcast(this.publicState());
+    // serverNow lets clients convert autoStartAt into their own clock.
+    this.broadcast({ ...this.publicState(), serverNow: Date.now() });
   }
 
   clearTimer() {
@@ -126,8 +163,31 @@ class Room {
     this.timer = null;
   }
 
+  // ----- quick match auto start -----
+  maybeAutoStart() {
+    if (!this.quick || this.state !== 'lobby') return;
+    if (this.connected.length >= MIN_PLAYERS && !this.autoStart) {
+      const at = Date.now() + this.opts.quickStartMs;
+      this.autoStart = { at, timer: setTimeout(() => this.runAutoStart(), this.opts.quickStartMs) };
+      this.broadcastRoom();
+    }
+  }
+
+  cancelAutoStart() {
+    if (!this.autoStart) return;
+    clearTimeout(this.autoStart.timer);
+    this.autoStart = null;
+  }
+
+  runAutoStart() {
+    this.autoStart = null;
+    if (this.state === 'lobby' && this.connected.length >= MIN_PLAYERS) this.begin();
+    else this.broadcastRoom();
+  }
+
+  // ----- lobby -----
   updateSettings(byId, s) {
-    if (byId !== this.hostId || this.state !== 'lobby') return;
+    if (byId !== this.hostId || this.state !== 'lobby' || this.quick) return;
     if (ROUND_CHOICES.includes(Number(s.rounds))) this.settings.rounds = Number(s.rounds);
     if (typeof s.daily === 'boolean') this.settings.daily = s.daily;
     this.broadcastRoom();
@@ -136,10 +196,15 @@ class Room {
   start(byId) {
     if (byId !== this.hostId) return;
     if (this.state !== 'lobby' && this.state !== 'finished') return;
-    if (this.players.length < 2 || this.players.some((p) => !p.connected)) {
-      this.player(byId)?.client.send({ t: 'error', msg: 'Waiting for a second player.' });
+    if (this.connected.length < MIN_PLAYERS) {
+      this.player(byId)?.client.send({ t: 'error', msg: `Need at least ${MIN_PLAYERS} players to launch.` });
       return;
     }
+    this.begin();
+  }
+
+  begin() {
+    this.cancelAutoStart();
     for (const p of this.players) {
       p.score = 0;
       p.wantsRematch = false;
@@ -156,9 +221,11 @@ class Room {
     this.nextRound();
   }
 
+  // ----- rounds -----
   nextRound() {
     this.clearTimer();
     if (this.roundNo >= this.plan.length) return this.finish();
+    if (this.connected.length < MIN_PLAYERS) return this.abort();
     this.roundNo += 1;
     const categoryId = this.plan[this.roundNo - 1];
     const ix = INDEX_BY_ID.get(categoryId);
@@ -169,50 +236,80 @@ class Room {
       prompt: ix.prompt,
       daily: categoryId === this.dailyId,
       startedAt: 0,
-      answers: new Map(), // playerId -> { text, at }
+      participants: new Set(this.connected.map((p) => p.id)),
+      answers: new Map(), // playerId -> { text, answer, corrected, at }
+      attempts: new Map(), // playerId -> invalid tries
     };
     this.broadcastRoom();
-    this.broadcast({
-      t: 'countdown',
-      n: this.roundNo,
-      total: this.plan.length,
-      ms: this.opts.countdownMs,
-    });
+    this.broadcast({ t: 'countdown', n: this.roundNo, total: this.plan.length, ms: this.opts.countdownMs });
     this.timer = setTimeout(() => this.beginAnswering(), this.opts.countdownMs);
   }
 
-  beginAnswering() {
-    this.state = 'playing';
-    this.round.startedAt = Date.now();
-    this.broadcastRoom();
-    this.broadcast({
+  roundMsg(durationMs, resumed = false) {
+    return {
       t: 'round',
       n: this.roundNo,
       total: this.plan.length,
       prompt: this.round.prompt,
       daily: this.round.daily,
-      durationMs: this.opts.roundMs,
-    });
+      durationMs,
+      fullMs: this.opts.roundMs,
+      resumed,
+      locked: [...this.round.answers.keys()],
+    };
+  }
+
+  beginAnswering() {
+    this.state = 'playing';
+    this.round.startedAt = Date.now();
+    // Anyone who joined during the countdown plays this round too.
+    for (const p of this.connected) this.round.participants.add(p.id);
+    this.broadcastRoom();
+    this.broadcast(this.roundMsg(this.opts.roundMs));
     this.timer = setTimeout(() => this.reveal(), this.opts.roundMs + this.opts.latencyGraceMs);
   }
 
+  canAnswer(byId) {
+    return this.state === 'playing' && this.round.participants.has(byId) && !this.round.answers.has(byId);
+  }
+
   typing(byId) {
-    if (this.state !== 'playing' || this.round.answers.has(byId)) return;
-    const opp = this.opponentOf(byId);
-    if (opp?.connected) opp.client.send({ t: 'opp', status: 'typing' });
+    if (!this.canAnswer(byId)) return;
+    this.broadcast({ t: 'status', id: byId, status: 'typing' }, byId);
   }
 
   answer(byId, text) {
-    if (this.state !== 'playing') return;
-    if (this.round.answers.has(byId)) return;
+    if (!this.canAnswer(byId)) return;
+    const p = this.player(byId);
     const clean = String(text || '').trim().slice(0, 60);
     if (!clean) return;
-    this.round.answers.set(byId, { text: clean, at: Date.now() });
-    this.player(byId).client.send({ t: 'locked', text: clean });
-    const opp = this.opponentOf(byId);
-    if (opp?.connected) opp.client.send({ t: 'opp', status: 'locked' });
-    const active = this.players.filter((p) => p.connected);
-    if (active.every((p) => this.round.answers.has(p.id))) this.reveal();
+    const tries = this.round.attempts.get(byId) || 0;
+    if (tries >= this.opts.maxAttempts) {
+      p.client.send({ t: 'invalid', text: clean, reason: 'Too many tries this round.' });
+      return;
+    }
+    const result = check(INDEX_BY_ID.get(this.round.categoryId), clean);
+    if (result.status !== 'exact' && result.status !== 'corrected') {
+      // Not accepted: tell the player right away so they can try again.
+      this.round.attempts.set(byId, tries + 1);
+      p.client.send({ t: 'invalid', text: clean, suggestions: result.suggestions || [] });
+      return;
+    }
+    this.round.answers.set(byId, {
+      text: clean,
+      answer: result.answer,
+      corrected: result.status === 'corrected',
+      at: Date.now(),
+    });
+    p.client.send({ t: 'locked', text: clean, answer: result.answer, corrected: result.status === 'corrected' });
+    this.broadcast({ t: 'status', id: byId, status: 'locked' }, byId);
+    this.maybeEndRound();
+  }
+
+  maybeEndRound() {
+    if (this.state !== 'playing') return;
+    const waiting = this.connected.filter((p) => this.round.participants.has(p.id) && !this.round.answers.has(p.id));
+    if (!waiting.length) this.reveal();
   }
 
   reveal() {
@@ -227,38 +324,39 @@ class Room {
     const toRecord = [];
 
     for (const p of this.players) {
+      if (!this.round.participants.has(p.id)) continue;
       const a = this.round.answers.get(p.id);
-      const r = { id: p.id, name: p.name, text: a ? a.text : null, answer: null, valid: false,
-        rarityPts: 0, speedPts: 0, points: 0, oneIn: null, timeMs: null };
+      const r = {
+        id: p.id, name: p.name, text: a ? a.text : null, answer: null, valid: false, corrected: false,
+        rarityPts: 0, speedPts: 0, points: 0, oneIn: null, timeMs: null,
+      };
       if (a) {
+        const entry = ix.answers.find((x) => x.name === a.answer);
+        const share = answerShare(entry.rank, ix.answers.length, stats.count(categoryId, a.answer), total);
         r.timeMs = a.at - startedAt;
-        const canonical = match(ix, a.text);
-        if (canonical) {
-          const entry = ix.answers.find((x) => x.name === canonical);
-          const share = answerShare(entry.rank, ix.answers.length, stats.count(categoryId, canonical), total);
-          r.answer = canonical;
-          r.valid = true;
-          r.oneIn = Math.max(1, Math.round(1 / share));
-          r.rarityPts = rarityPoints(share);
-          r.speedPts = speedPoints(this.opts.roundMs - r.timeMs, this.opts.roundMs);
-          r.points = r.rarityPts + r.speedPts;
-          toRecord.push(canonical);
-        }
+        r.answer = a.answer;
+        r.valid = true;
+        r.corrected = a.corrected;
+        r.oneIn = Math.max(1, Math.round(1 / share));
+        r.rarityPts = rarityPoints(share);
+        r.speedPts = speedPoints(this.opts.roundMs - r.timeMs, this.opts.roundMs);
+        r.points = r.rarityPts + r.speedPts;
+        toRecord.push(a.answer);
       }
       p.score += r.points;
       results.push(r);
     }
     for (const c of toRecord) stats.record(categoryId, c);
+    results.sort((x, y) => y.points - x.points || (x.timeMs ?? 1e9) - (y.timeMs ?? 1e9));
 
-    const roundSummary = { n: this.roundNo, prompt: this.round.prompt, daily: this.round.daily, results };
-    this.history.push(roundSummary);
-    const last = this.roundNo >= this.plan.length;
+    const summary = { n: this.roundNo, prompt: this.round.prompt, daily: this.round.daily, results };
+    this.history.push(summary);
     this.broadcastRoom();
     this.broadcast({
       t: 'reveal',
-      ...roundSummary,
+      ...summary,
       total: this.plan.length,
-      last,
+      last: this.roundNo >= this.plan.length,
       common: this.commonAnswers(ix, 5),
       gems: this.rareGems(ix, 3),
       revealMs: this.opts.revealMs,
@@ -285,37 +383,56 @@ class Room {
 
   ready(byId) {
     if (this.state !== 'reveal') return;
-    const p = this.player(byId);
-    p.wantsNext = true;
-    this.broadcast({ t: 'ready', id: byId });
-    if (this.players.filter((x) => x.connected).every((x) => x.wantsNext)) this.nextRound();
+    this.player(byId).wantsNext = true;
+    const waiting = this.connected.filter((p) => !p.wantsNext).length;
+    this.broadcast({ t: 'ready', id: byId, waiting });
+    if (!waiting) this.nextRound();
+  }
+
+  standings() {
+    return [...this.players]
+      .sort((a, b) => b.score - a.score)
+      .map((p) => ({ id: p.id, name: p.name, score: p.score }));
   }
 
   finish() {
     this.clearTimer();
     this.state = 'finished';
-    const [a, b] = this.players;
-    let winner = null;
-    if (a && b && a.score !== b.score) winner = a.score > b.score ? a.id : b.id;
+    this.round = null;
+    const standings = this.standings();
+    const top = standings.length ? standings[0].score : 0;
+    const winners = standings.filter((p) => p.score === top && top > 0).map((p) => p.id);
     this.broadcastRoom();
-    this.broadcast({
-      t: 'gameOver',
-      winner,
-      players: this.players.map((p) => ({ id: p.id, name: p.name, score: p.score })),
-      history: this.history,
-    });
+    this.broadcast({ t: 'gameOver', winners, players: standings, history: this.history });
+  }
+
+  // Not enough players left to keep going.
+  abort() {
+    this.clearTimer();
+    this.state = 'lobby';
+    this.round = null;
+    this.roundNo = 0;
+    this.plan = [];
+    for (const p of this.players) p.score = 0;
+    this.broadcast({ t: 'notice', msg: 'Not enough players left, back to the lobby.' });
+    this.broadcastRoom();
+    this.maybeAutoStart();
   }
 
   rematch(byId) {
     if (this.state !== 'finished') return;
     this.player(byId).wantsRematch = true;
-    this.broadcast({ t: 'rematchVote', id: byId });
-    if (this.players.length === 2 && this.players.every((p) => p.connected && p.wantsRematch)) {
-      this.state = 'lobby';
-      this.start(this.hostId);
-    }
+    this.broadcastRoom();
+    this.checkRematch();
   }
 
+  checkRematch() {
+    if (this.state !== 'finished') return;
+    const c = this.connected;
+    if (c.length >= MIN_PLAYERS && c.every((p) => p.wantsRematch)) this.begin();
+  }
+
+  // ----- connections -----
   disconnect(byId) {
     const p = this.player(byId);
     if (!p) return;
@@ -324,14 +441,11 @@ class Room {
       this.removePlayer(byId);
       return;
     }
-    this.broadcast({ t: 'oppDropped', id: byId, ms: this.opts.reconnectMs });
+    this.broadcast({ t: 'dropped', id: byId, name: p.name, ms: this.opts.reconnectMs });
     this.broadcastRoom();
-    // If they were the only one we were waiting on, move the round along.
-    if (this.state === 'playing') {
-      const active = this.players.filter((x) => x.connected);
-      if (active.length && active.every((x) => this.round.answers.has(x.id))) this.reveal();
-    }
-    p.dropTimer = setTimeout(() => this.forfeit(byId), this.opts.reconnectMs);
+    this.maybeEndRound();
+    if (this.state === 'reveal' && this.connected.every((x) => x.wantsNext)) this.nextRound();
+    p.dropTimer = setTimeout(() => this.removePlayer(byId), this.opts.reconnectMs);
   }
 
   reconnect(client, token) {
@@ -341,45 +455,45 @@ class Room {
     p.dropTimer = null;
     p.client = client;
     p.connected = true;
-    // Keep the player's original id so scores/answers line up.
-    client.id = p.id;
+    client.id = p.id; // keep the original id so scores/answers line up
     client.roomCode = this.code;
-    client.send({ t: 'joined', code: this.code, you: p.id, token: p.token, resumed: true });
-    this.broadcast({ t: 'oppBack', id: p.id });
+    client.send({ t: 'joined', code: this.code, you: p.id, token: p.token, quick: this.quick, resumed: true });
+    this.broadcast({ t: 'back', id: p.id, name: p.name }, p.id);
     this.broadcastRoom();
     if (this.state === 'playing') {
-      const left = this.opts.roundMs - (Date.now() - this.round.startedAt);
-      client.send({ t: 'round', n: this.roundNo, total: this.plan.length, prompt: this.round.prompt,
-        daily: this.round.daily, durationMs: Math.max(0, left), resumed: true });
-      if (this.round.answers.has(p.id)) client.send({ t: 'locked', text: this.round.answers.get(p.id).text });
+      if (this.round.participants.has(p.id)) {
+        const left = this.opts.roundMs - (Date.now() - this.round.startedAt);
+        client.send(this.roundMsg(Math.max(0, left), true));
+        const a = this.round.answers.get(p.id);
+        if (a) client.send({ t: 'locked', text: a.text, answer: a.answer, corrected: a.corrected });
+      } else {
+        client.send({ t: 'spectate', n: this.roundNo, total: this.plan.length });
+      }
+    } else if (this.inMatch) {
+      client.send({ t: 'spectate', n: this.roundNo, total: this.plan.length });
     }
     return true;
   }
 
-  forfeit(byId) {
-    const p = this.player(byId);
-    if (!p || p.connected) return;
-    this.clearTimer();
-    this.removePlayer(byId);
-    this.broadcast({ t: 'oppLeft' });
-  }
-
   removePlayer(byId) {
     const p = this.player(byId);
-    if (p?.dropTimer) clearTimeout(p.dropTimer);
+    if (!p) return;
+    if (p.dropTimer) clearTimeout(p.dropTimer);
     this.players = this.players.filter((x) => x.id !== byId);
-    if (this.hostId === byId) this.hostId = this.players[0]?.id || null;
-    if (this.state !== 'lobby') {
-      this.clearTimer();
-      this.state = 'lobby';
-      for (const x of this.players) x.score = 0;
-    }
+    if (this.hostId === byId) this.hostId = this.players.find((x) => x.connected)?.id || this.players[0]?.id || null;
     if (!this.players.length) {
       this.clearTimer();
+      this.cancelAutoStart();
       this.server.rooms.delete(this.code);
       return;
     }
+    this.broadcast({ t: 'left', id: byId, name: p.name });
+    if (this.connected.length < MIN_PLAYERS) this.cancelAutoStart();
+    if (this.inMatch && this.connected.length < MIN_PLAYERS) return this.abort();
     this.broadcastRoom();
+    this.maybeEndRound();
+    if (this.state === 'reveal' && this.connected.every((x) => x.wantsNext)) this.nextRound();
+    this.checkRematch();
   }
 }
 
@@ -388,24 +502,25 @@ class GameServer {
     this.stats = stats;
     this.opts = { ...DEFAULTS, ...opts };
     this.rooms = new Map();
-    this.queue = []; // clients waiting for quick match: { client, name }
   }
 
   roomOf(client) {
     return client.roomCode ? this.rooms.get(client.roomCode) : null;
   }
 
-  createRoom() {
+  createRoom(options) {
     let code;
     do code = makeCode();
     while (this.rooms.has(code));
-    const room = new Room(this, code);
+    const room = new Room(this, code, options);
     this.rooms.set(code, room);
     return room;
   }
 
-  leaveQueue(client) {
-    this.queue = this.queue.filter((q) => q.client !== client);
+  // An open quick-match room that hasn't started yet, if any.
+  openQuickRoom() {
+    for (const r of this.rooms.values()) if (r.quick && r.state === 'lobby' && !r.isFull()) return r;
+    return null;
   }
 
   handle(client, msg) {
@@ -414,7 +529,6 @@ class GameServer {
     switch (msg.t) {
       case 'create': {
         if (room) return;
-        this.leaveQueue(client);
         this.createRoom().addPlayer(client, msg.name);
         break;
       }
@@ -424,30 +538,15 @@ class GameServer {
         const target = this.rooms.get(code);
         if (!target) return client.send({ t: 'error', msg: 'No room with that code.' });
         if (msg.token && target.reconnect(client, msg.token)) return;
-        if (target.players.length >= 2) return client.send({ t: 'error', msg: 'That room is full.' });
-        if (target.state !== 'lobby') return client.send({ t: 'error', msg: 'That game already started.' });
-        this.leaveQueue(client);
+        if (target.isFull()) return client.send({ t: 'error', msg: 'That room is full.' });
         target.addPlayer(client, msg.name);
         break;
       }
       case 'quick': {
-        if (room || this.queue.some((q) => q.client === client)) return;
-        const waiting = this.queue.shift();
-        if (waiting) {
-          const r = this.createRoom();
-          r.addPlayer(waiting.client, waiting.name);
-          r.addPlayer(client, msg.name);
-          r.start(r.hostId);
-        } else {
-          this.queue.push({ client, name: msg.name });
-          client.send({ t: 'queued' });
-        }
+        if (room) return;
+        (this.openQuickRoom() || this.createRoom({ quick: true })).addPlayer(client, msg.name);
         break;
       }
-      case 'cancelQuick':
-        this.leaveQueue(client);
-        client.send({ t: 'unqueued' });
-        break;
       case 'settings':
         room?.updateSettings(client.id, msg);
         break;
@@ -471,7 +570,6 @@ class GameServer {
           room.removePlayer(client.id);
           client.roomCode = null;
         }
-        this.leaveQueue(client);
         break;
       default:
         break;
@@ -479,9 +577,8 @@ class GameServer {
   }
 
   disconnect(client) {
-    this.leaveQueue(client);
     this.roomOf(client)?.disconnect(client.id);
   }
 }
 
-module.exports = { GameServer, Room, dailyCategoryId, INDEXES, INDEX_BY_ID, ROUND_CHOICES };
+module.exports = { GameServer, Room, dailyCategoryId, INDEXES, INDEX_BY_ID, ROUND_CHOICES, MIN_PLAYERS };

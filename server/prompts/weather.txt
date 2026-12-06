@@ -1,0 +1,225 @@
+# Name a type of weather
+fillers: weather, weathers
+Rain
+Snow
+Sunny|Sun|Sunshine
+Cloudy|Clouds
+Wind|Windy
+Storm
+Thunderstorm|Thunder
+Hail
+Fog
+Tornado
+Hurricane
+Lightning
+Sleet
+Drizzle
+Blizzard
+Humid|Humidity
+Heatwave|Heat wave
+Mist
+Frost
+Overcast
+Freezing rain
+Monsoon
+Typhoon
+Cyclone
+Drought
+Dust storm|Sandstorm
+Ice storm
+Squall
+Rainbow
+Haze
+Smog
+Whiteout
+Derecho
+Graupel
+Virga
+Microburst
+Haboob
+Polar vortex
+Sun shower|Sunshower
+Diamond dust
+Thundersnow
+Waterspout
+Chinook
+Mistral
+Sirocco
+-- more
+Raining
+Rainy
+Snowing
+Snowy
+Hot
+Cold
+Warm
+Cool
+Freezing
+Chilly
+Mild
+Clear
+Clear skies
+Partly cloudy
+Mostly sunny
+Gray skies
+Gloomy
+Damp
+Muggy
+Sticky
+Sweltering
+Scorching
+Boiling
+Balmy
+Breezy
+Gusty
+Blustery
+Calm
+Still
+Stormy
+Foggy
+Misty
+Hazy
+Smoggy
+Icy
+Frosty
+Slushy
+Wet
+Dry
+Arid
+Showers
+Scattered showers
+Rain showers
+Light rain
+Heavy rain
+Downpour
+Deluge
+Cloudburst
+Torrential rain
+Acid rain
+Flash flood
+Flood
+Flooding
+Snowstorm
+Snow flurries|Flurries
+Snow squall
+Lake effect snow
+Nor'easter
+Bomb cyclone
+Arctic blast
+Cold snap
+Cold front
+Warm front
+Occluded front
+High pressure
+Low pressure
+Jet stream
+Heat dome
+Indian summer
+Dog days
+Polar night
+Midnight sun
+Northern lights|Aurora
+Rainbow
+Double rainbow
+Moonbow
+Fogbow
+Halo
+Sundog
+Sun pillar
+Crepuscular rays
+Mirage
+Fata morgana
+Ball lightning
+Sheet lightning
+Heat lightning
+Dry lightning
+Thunder
+Supercell
+Mesocyclone
+Wall cloud
+Shelf cloud
+Funnel cloud
+Landspout
+Dust devil
+Fire whirl|Firenado
+Fire tornado
+Pyrocumulus
+Wildfire smoke
+Ash fall
+Volcanic winter
+Sandstorm
+Simoom
+Khamsin
+Harmattan
+Bora
+Foehn
+Santa ana winds|Santa ana
+Zonda
+Pampero
+Williwaw
+Katabatic wind
+Trade winds
+Westerlies
+Doldrums
+Gale
+Storm surge
+Tropical storm
+Tropical depression
+Willy-willy
+Atmospheric river
+Pineapple express
+El nino
+La nina
+Rime
+Hoar frost
+Black ice
+Freezing fog
+Freezing drizzle
+Ice pellets
+Snow grains
+Hailstorm
+Graupel
+Dew
+Sleet
+Drizzle
+Mist
+Fog
+Hail
+Snow
+Rain
+Sunny
+Cloudy
+Windy
+Storm
+Thunderstorm
+Lightning
+Tornado
+Hurricane
+Typhoon
+Cyclone
+Monsoon
+Blizzard
+Heatwave
+Drought
+Humid
+Overcast
+Frost
+Whiteout
+Polar vortex
+Derecho
+Haboob
+Microburst
+Virga
+Sun shower
+Diamond dust
+Thundersnow
+Waterspout
+Chinook
+Mistral
+Sirocco
+Squall
+Haze
+Smog
+Ice storm
+Dust storm
+Freezing rain

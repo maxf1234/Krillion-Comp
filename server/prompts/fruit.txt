@@ -1,0 +1,269 @@
+# Name a fruit
+fillers: fruit, fruits
+Apple
+Banana
+Orange
+Strawberry
+Grape
+Mango
+Pineapple
+Watermelon
+Blueberry
+Peach
+Pear
+Cherry
+Kiwi|Kiwifruit
+Lemon
+Raspberry
+Plum
+Lime
+Coconut
+Cantaloupe
+Apricot
+Pomegranate
+Papaya
+Blackberry
+Grapefruit
+Honeydew
+Nectarine
+Fig
+Avocado
+Tangerine
+Clementine
+Cranberry
+Passion fruit|Passionfruit
+Dragon fruit|Dragonfruit|Pitaya
+Lychee|Litchi
+Guava
+Persimmon
+Date
+Starfruit|Carambola
+Mandarin
+Gooseberry
+Kumquat
+Quince
+Durian
+Jackfruit
+Rambutan
+Elderberry
+Mulberry
+Boysenberry
+Tomato
+Plantain
+Mangosteen
+Loquat
+Soursop|Guanabana
+Pawpaw
+Ugli fruit
+Feijoa
+Tamarind
+Cherimoya
+Longan
+Salak|Snake fruit
+Yuzu
+Huckleberry
+Lingonberry
+Cloudberry
+Medlar
+Ackee
+Jabuticaba
+-- more
+Green apple
+Red apple
+Granny smith
+Honeycrisp
+Fuji apple
+Gala apple
+Bartlett pear
+Asian pear
+Blood orange
+Navel orange
+Seville orange
+Satsuma
+Pomelo
+Citron
+Key lime
+Finger lime
+Meyer lemon
+Bergamot
+Kaffir lime
+Calamansi
+Sweet lime
+Ugli
+Tangelo
+Mango steen
+Black currant|Blackcurrant
+Red currant|Redcurrant
+White currant
+Bilberry
+Dewberry
+Loganberry
+Marionberry
+Salmonberry
+Thimbleberry
+Tayberry
+Wineberry
+Chokeberry|Aronia
+Serviceberry|Saskatoon
+Barberry
+Goji berry|Goji|Wolfberry
+Acai|Acai berry
+Sea buckthorn
+Juniper berry
+Rowanberry
+Hackberry
+Cranberry bush
+Muscadine
+Concord grape
+Green grape
+Red grape
+Raisin
+Currant
+Prune
+Sultana
+Damson
+Greengage
+Mirabelle
+Sloe
+Pluot
+Aprium
+Plumcot
+Peacotum
+Donut peach|Saturn peach
+White peach
+Cherry plum
+Sour cherry
+Morello cherry
+Bing cherry
+Rainier cherry
+Maraschino cherry
+Acerola
+Barbados cherry
+Surinam cherry
+Cornelian cherry
+Ground cherry
+Cape gooseberry|Physalis
+Goldenberry
+Tomatillo
+Horned melon|Kiwano
+Galia melon
+Casaba melon
+Crenshaw melon
+Canary melon
+Charentais
+Muskmelon
+Bitter melon
+Winter melon
+Santa claus melon
+Sugar apple|Sweetsop
+Custard apple
+Atemoya
+Rollinia
+Ilama
+Sapodilla
+Mamey|Mamey sapote
+Black sapote
+White sapote
+Canistel|Eggfruit
+Lucuma
+Abiu
+Star apple|Caimito
+Miracle fruit|Miracle berry
+Monstera deliciosa
+Marang
+Cempedak
+Breadfruit
+Durian
+Langsat|Lanzones
+Duku
+Santol
+Pulasan
+Snakefruit
+Mangaba
+Cupuacu
+Cacao fruit
+Bacuri
+Camu camu
+Pequi
+Pitanga
+Pitomba
+Cashew apple
+Noni
+Bael
+Wood apple
+Jamun|Java plum
+Rose apple
+Water apple
+Malay apple
+Wax apple
+Otaheite apple
+Velvet apple|Mabolo
+Chico
+Jujube|Red date
+Medjool date
+Deglet noor
+Carob
+Prickly pear|Cactus pear
+Saguaro fruit
+Pitahaya
+Cherimoya
+Pepino|Pepino melon
+Tamarillo|Tree tomato
+Naranjilla|Lulo
+Babaco
+Chamburo
+Feijoa
+Kiwiberry|Hardy kiwi
+Golden kiwi
+Akebia
+Mayhaw
+Medlar
+Service tree fruit
+Olive
+Lychee
+Rambai
+Mangaba
+Pineberry
+Wild strawberry|Alpine strawberry
+Banana passion fruit
+Granadilla|Sweet granadilla
+Maracuya
+Grumichama
+Jaboticaba
+Cloudberry
+Arctic bramble
+Bearberry
+Crowberry
+Partridgeberry
+Oregon grape
+Salal
+Huckleberry
+Fig
+Mission fig
+Ackee
+Sapote
+Cocona
+Ice cream bean
+Monkey bread
+Baobab fruit
+Marula
+Kei apple
+Safou
+African cherry orange
+Horned cucumber
+Persimmon
+Fuyu
+Hachiya
+Quince
+Loquat
+Nashi
+Yellow watermelon
+Blood lime
+Australian finger lime
+Quandong
+Davidson plum
+Riberry
+Lilly pilly
+Muntries
+Kakadu plum
+Desert lime

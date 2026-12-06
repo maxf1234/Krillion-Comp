@@ -1,0 +1,89 @@
+# Name a country in Europe
+fillers: country
+France
+Germany
+Italy
+Spain
+United Kingdom|UK|Britain|Great Britain|England
+Portugal
+Greece
+Netherlands|Holland
+Ireland
+Sweden
+Norway
+Switzerland
+Poland
+Belgium
+Austria
+Denmark
+Finland
+Russia
+Ukraine
+Iceland
+Czech Republic|Czechia
+Hungary
+Croatia
+Romania
+Scotland
+Turkey|Turkiye
+Serbia
+Bulgaria
+Slovakia
+Slovenia
+Wales
+Luxembourg
+Monaco
+Estonia
+Latvia
+Lithuania
+Belarus
+Albania
+Malta
+Cyprus
+Bosnia|Bosnia and Herzegovina
+Montenegro
+Macedonia|North Macedonia
+Moldova
+Andorra
+Liechtenstein
+San Marino
+Vatican City|Vatican|Holy See
+Kosovo
+-- more
+Northern Ireland
+Faroe Islands
+Gibraltar
+Isle of Man
+Jersey
+Guernsey
+Aland Islands|Aland
+Svalbard
+Greenland
+Georgia
+Armenia
+Azerbaijan
+Kazakhstan
+Northern Cyprus
+Transnistria
+Yugoslavia
+Czechoslovakia
+Soviet Union|USSR
+East Germany
+West Germany
+Prussia
+Austria-Hungary
+Ottoman Empire
+Holy Roman Empire
+Sardinia
+Venice|Republic of Venice
+Catalonia
+Basque Country
+Corsica
+Sicily
+Bavaria
+Flanders
+Wallonia
+Lapland
+Crimea
+Abkhazia
+South Ossetia

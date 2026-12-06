@@ -3,7 +3,7 @@
 
 // How many "imaginary" answers the built-in list is worth. Higher = the
 // built-in order dominates for longer before real play data takes over.
-const PRIOR_WEIGHT = 30;
+const PRIOR_WEIGHT = 200;
 // An answer this rare (1 in 500) or rarer gets full rarity points.
 const RAREST_SHARE = 1 / 500;
 const MAX_RARITY_POINTS = 100;

@@ -1,0 +1,297 @@
+# Name a tool
+fillers: tool, tools, a
+-- more
+Hammer
+Screwdriver
+Wrench|Spanner
+Saw
+Drill
+Pliers
+Tape measure|Measuring tape
+Level
+Shovel|Spade
+Axe
+Rake
+Chisel
+Sandpaper
+Knife
+Scissors
+Ladder
+Crowbar
+Mallet
+Allen key|Allen wrench|Hex key
+Socket wrench|Ratchet
+Adjustable wrench
+Pipe wrench
+Monkey wrench
+Torque wrench
+Phillips screwdriver
+Flathead screwdriver
+Power drill
+Cordless drill
+Impact driver
+Hammer drill
+Jackhammer
+Nail gun
+Staple gun
+Glue gun|Hot glue gun
+Heat gun
+Soldering iron
+Blowtorch
+Welding torch
+Welder
+Angle grinder
+Bench grinder
+Belt sander
+Orbital sander
+Palm sander
+Circular saw
+Table saw
+Miter saw
+Band saw
+Jigsaw
+Reciprocating saw|Sawzall
+Scroll saw
+Chainsaw
+Hacksaw
+Coping saw
+Handsaw
+Bow saw
+Pruning saw
+Router
+Planer
+Jointer
+Lathe
+Drill press
+Vise
+Clamp
+C-clamp
+Bar clamp
+Workbench
+Sawhorse
+File
+Rasp
+Plane|Hand plane
+Spokeshave
+Drawknife
+Awl
+Punch
+Center punch
+Nail set
+Hatchet
+Maul|Splitting maul
+Sledgehammer
+Claw hammer
+Ball-peen hammer
+Rubber mallet
+Dead blow hammer
+Pickaxe|Pick
+Mattock
+Hoe
+Trowel
+Hand trowel
+Pitchfork
+Garden fork
+Shears
+Pruners|Secateurs
+Loppers
+Hedge trimmer
+Lawn mower
+Leaf blower
+Weed whacker|String trimmer|Strimmer
+Edger
+Wheelbarrow
+Hose
+Watering can
+Sprinkler
+Post hole digger
+Tamper
+Spirit level
+Laser level
+Square
+Speed square
+Try square
+Carpenter's square
+T-square
+Protractor
+Ruler
+Yardstick
+Caliper
+Micrometer
+Feeler gauge
+Stud finder
+Multimeter
+Voltage tester
+Wire stripper
+Wire cutters
+Needle-nose pliers
+Lineman's pliers
+Locking pliers|Vise grips
+Channel locks|Tongue and groove pliers
+Bolt cutters
+Tin snips
+Utility knife|Box cutter|Stanley knife
+Pocket knife
+Swiss army knife
+Multi-tool|Leatherman
+Putty knife
+Scraper
+Paint brush
+Paint roller
+Caulking gun
+Pry bar
+Nail puller
+Cat's paw
+Wrecking bar
+Tile cutter
+Grout float
+Pipe cutter
+Tubing cutter
+Pipe bender
+Plunger
+Plumber's snake|Drain snake
+Auger
+Tap and die
+Stud welder
+Rivet gun
+Pop rivet tool
+Riveter
+Crimping tool
+Cable tie gun
+Fish tape
+Torx driver
+Nut driver
+Impact wrench
+Air compressor
+Pneumatic drill
+Sandblaster
+Pressure washer
+Shop vac
+Dust collector
+Respirator
+Safety glasses|Goggles
+Ear protection
+Work gloves
+Hard hat
+Tool belt
+Toolbox
+Pegboard
+Magnet
+Flashlight|Torch
+Headlamp
+Extension cord
+Jumper cables
+Jack|Car jack
+Jack stands
+Tire iron|Lug wrench
+Tire pressure gauge
+Oil filter wrench
+Funnel
+Creeper
+Engine hoist
+Anvil
+Tongs
+Forge
+Bellows
+Swage block
+Hardy
+Fuller
+Quench tank
+Loom
+Spinning wheel
+Needle
+Thimble
+Sewing machine
+Crochet hook
+Knitting needles
+Pin
+Seam ripper
+Rotary cutter
+Iron
+Pencil
+Chalk line
+Plumb bob
+Marking gauge
+Scriber
+Compass
+Divider
+Magnifying glass
+Tweezers
+Scalpel
+Stethoscope
+Thermometer
+Calculator
+Abacus
+Slide rule
+Telescope
+Microscope
+Wheel
+Lever
+Pulley
+Wedge
+Inclined plane
+Screw
+Nail
+Bolt
+Rope
+Duct tape
+WD-40
+Zip tie
+Bungee cord
+Sledge
+Machete
+Scythe
+Sickle
+Plow|Plough
+Harrow
+Tiller
+Hoe
+Spade fork
+Dibber
+Broom
+Mop
+Dustpan
+Bucket
+Squeegee
+Spatula
+Whisk
+Ladle
+Tongs
+Grater
+Peeler
+Can opener
+Corkscrew
+Toothbrush
+Comb
+Hairbrush
+Razor
+Nail clippers
+Keys
+Lockpick
+Crowbar
+Shovel
+Trowel
+Pitchfork
+Rake
+Axe
+Chisel
+Drill
+Saw
+Hammer
+Screwdriver
+Wrench
+Pliers
+Level
+Tape measure
+Sandpaper
+Ladder
+Mallet
+Allen key
+Socket wrench
+Vise
+Clamp
+Lathe
+Router
+Planer
+Sander
+Grinder

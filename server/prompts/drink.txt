@@ -1,0 +1,317 @@
+# Name a drink
+fillers: drink, drinks, beverage, a glass of, cup of, a cup of, glass of
+-- more
+Water
+Coffee
+Tea
+Milk
+Orange juice
+Soda|Pop|Soft drink
+Coke|Coca-Cola|Coca cola
+Pepsi
+Sprite
+Lemonade
+Beer
+Wine
+Apple juice
+Hot chocolate|Hot cocoa
+Juice
+Iced tea|Sweet tea
+Smoothie
+Milkshake
+Dr Pepper
+Root beer
+Ginger ale
+Mountain Dew
+Fanta
+7 Up
+Red wine
+White wine
+Rose|Rose wine
+Champagne
+Prosecco
+Cava
+Sparkling water|Seltzer|Fizzy water
+Club soda
+Tonic water
+Mineral water
+Coconut water
+Gatorade
+Powerade
+Red Bull
+Monster
+Energy drink
+Sports drink
+Kool-Aid
+Capri sun
+Hawaiian punch
+Fruit punch
+Punch
+Cranberry juice
+Grape juice
+Grapefruit juice
+Tomato juice
+Pineapple juice
+Carrot juice
+Green juice
+Prune juice
+Pomegranate juice
+Chocolate milk
+Strawberry milk
+Almond milk
+Oat milk
+Soy milk
+Rice milk
+Coconut milk
+Buttermilk
+Kefir
+Lassi
+Mango lassi
+Ayran
+Horchata
+Agua fresca
+Jamaica|Agua de jamaica
+Tamarind drink
+Atole
+Champurrado
+Chicha
+Chicha morada
+Mate|Yerba mate
+Terere
+Guarana
+Inca Kola
+Irn-Bru
+Vimto
+Lucozade
+Ribena
+Tango
+Orangina
+Schweppes
+Canada Dry
+A&W
+Barq's
+Mug root beer
+Cream soda
+Birch beer
+Sarsaparilla
+Ginger beer
+Kombucha
+Kvass
+Bubble tea|Boba|Boba tea
+Milk tea
+Thai iced tea
+Chai|Chai latte
+Masala chai
+Matcha|Matcha latte
+Green tea
+Black tea
+Oolong
+White tea
+Earl grey
+English breakfast
+Darjeeling
+Assam
+Chamomile tea
+Peppermint tea
+Herbal tea
+Rooibos
+Hibiscus tea
+Jasmine tea
+Barley tea
+Genmaicha
+Pu-erh
+Espresso
+Americano
+Latte
+Cappuccino
+Flat white
+Macchiato
+Mocha
+Cortado
+Ristretto
+Lungo
+Affogato
+Frappuccino
+Frappe
+Iced coffee
+Cold brew
+Nitro cold brew
+Turkish coffee
+Irish coffee
+Vietnamese coffee
+Dalgona coffee
+Cafe de olla
+Cafe au lait
+Pumpkin spice latte
+Eggnog
+Apple cider
+Hot apple cider
+Mulled wine|Gluhwein
+Wassail
+Hot toddy
+Sake
+Soju
+Makgeolli
+Baijiu
+Shochu
+Mead
+Cider|Hard cider
+Perry
+IPA
+Lager
+Stout
+Guinness
+Porter
+Pilsner
+Ale
+Wheat beer|Hefeweizen
+Sour beer
+Light beer
+Root beer float
+Vodka
+Gin
+Rum
+Tequila
+Mezcal
+Whiskey|Whisky
+Bourbon
+Scotch
+Rye
+Brandy
+Cognac
+Armagnac
+Grappa
+Pisco
+Cachaca
+Absinthe
+Ouzo
+Raki
+Arak
+Sambuca
+Limoncello
+Amaretto
+Kahlua
+Baileys
+Jagermeister
+Schnapps
+Fireball
+Triple sec
+Cointreau
+Grand Marnier
+Chartreuse
+Campari
+Aperol
+Vermouth
+Port
+Sherry
+Madeira
+Marsala
+Margarita
+Mojito
+Martini
+Cosmopolitan
+Old fashioned
+Manhattan
+Negroni
+Daiquiri
+Pina colada
+Mai tai
+Long island iced tea
+Bloody mary
+Screwdriver
+Moscow mule
+Whiskey sour
+Tom collins
+Gin and tonic
+Rum and coke|Cuba libre
+Sex on the beach
+Tequila sunrise
+Mimosa
+Bellini
+Aperol spritz|Spritz
+Sangria
+Paloma
+Caipirinha
+Pisco sour
+Gimlet
+Sidecar
+Sazerac
+Mint julep
+White russian
+Black russian
+Espresso martini
+Dark and stormy
+Painkiller
+Zombie
+Hurricane
+Singapore sling
+French 75
+Kir royale
+Michelada
+Shandy
+Boilermaker
+Jello shot
+Shirley Temple
+Roy Rogers
+Arnold Palmer
+Virgin mary
+Mocktail
+Slushie|Slurpee|Icee
+Snapple
+Arizona iced tea|Arizona
+Vitaminwater
+Smartwater
+Fiji water
+Perrier
+San Pellegrino
+LaCroix
+Bubly
+Celsius
+Prime
+Liquid death
+Yakult
+Calpis|Calpico
+Ramune
+Pocari sweat
+Milo
+Ovaltine
+Nesquik
+Horlicks
+Bovril
+Sikhye
+Sujeonggwa
+Boza
+Salep
+Sahlab
+Tej
+Pulque
+Tepache
+Tejuino
+Pozol
+Kumis
+Airag
+Chang
+Tongba
+Toddy
+Palm wine
+Nimbu pani
+Jaljeera
+Thandai
+Rose milk
+Sugarcane juice
+Falooda
+Sherbet|Sharbat
+Doogh
+Tan
+Butterbeer
+Pumpkin juice
+Nuka-cola
+Duff beer
+Slurm
+Squishee
+Blue milk
+Romulan ale
+Polyjuice potion
+Grog
+Nectar
+Ambrosia

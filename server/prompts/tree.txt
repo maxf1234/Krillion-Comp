@@ -1,0 +1,343 @@
+# Name a type of tree
+fillers: tree, trees
+Oak
+Pine
+Maple
+Palm
+Birch
+Willow
+Apple
+Christmas tree
+Redwood
+Cherry|Cherry blossom
+Spruce
+Fir
+Cedar
+Elm
+Ash
+Aspen
+Sequoia
+Cypress
+Magnolia
+Dogwood
+Poplar
+Beech
+Hickory
+Walnut
+Sycamore
+Banyan
+Bamboo
+Baobab
+Eucalyptus
+Hemlock
+Juniper
+Larch
+Mahogany
+Olive
+Teak
+Yew
+Chestnut
+Linden|Lime tree
+Ginkgo
+Joshua tree
+Cottonwood
+Hawthorn
+Mangrove
+Acacia
+Jacaranda
+Rowan
+Alder
+Hornbeam
+Tamarack
+Sassafras
+Catalpa
+Bristlecone pine
+Dragon blood tree
+Ebony
+Kapok
+Monkey puzzle
+Wollemi pine
+Rainbow eucalyptus
+Quaking aspen
+-- more
+Red oak
+White oak
+Live oak
+Pin oak
+Cork oak
+Holm oak
+Bur oak
+Sugar maple
+Red maple
+Silver maple
+Japanese maple
+Norway maple
+Box elder
+Sweetgum
+Tulip tree|Tulip poplar
+Black walnut
+English walnut
+Butternut
+Pecan
+Shagbark hickory
+Chestnut
+Horse chestnut|Conkers
+Buckeye
+Beech
+Copper beech
+Hazel
+Filbert
+Paper birch
+Silver birch
+River birch
+Weeping willow
+Pussy willow
+White willow
+Cottonwood
+Lombardy poplar
+Black poplar
+Balsam fir
+Douglas fir
+Fraser fir
+Noble fir
+Grand fir
+White fir
+Silver fir
+Nordmann fir
+Blue spruce|Colorado blue spruce
+Norway spruce
+White spruce
+Black spruce
+Sitka spruce
+Eastern hemlock
+Western hemlock
+White pine
+Red pine
+Scots pine
+Ponderosa pine
+Lodgepole pine
+Longleaf pine
+Loblolly pine
+Pinyon pine
+Stone pine
+Aleppo pine
+Norfolk island pine
+Monterey pine
+Jack pine
+Sugar pine
+Giant sequoia
+Coast redwood
+Dawn redwood
+Bald cypress
+Leyland cypress
+Italian cypress
+Arborvitae
+Western red cedar
+Eastern red cedar
+Cedar of lebanon
+Deodar
+Atlas cedar
+Incense cedar
+Larch
+Tamarack
+Yew
+Juniper
+Ginkgo
+Monkey puzzle
+Wollemi pine
+Kauri
+Rimu
+Totara
+Pohutukawa
+Kowhai
+Silver fern
+Tree fern
+Cycad
+Sago palm
+Coconut palm
+Date palm
+Oil palm
+Royal palm
+Fan palm
+Palmetto
+Sabal palm
+Bottle palm
+Traveler's palm
+Banana tree
+Plantain tree
+Papaya tree
+Mango tree
+Avocado tree
+Orange tree
+Lemon tree
+Lime tree
+Grapefruit tree
+Fig tree
+Olive tree
+Pear tree
+Plum tree
+Peach tree
+Apricot tree
+Almond tree
+Cherry tree
+Apple tree
+Crabapple
+Quince
+Medlar
+Persimmon
+Pomegranate
+Mulberry
+Loquat
+Breadfruit
+Jackfruit
+Durian
+Cacao tree
+Coffee tree
+Nutmeg
+Clove tree
+Cinnamon tree
+Allspice
+Bay laurel|Bay tree
+Tea tree
+Rubber tree
+Gum tree
+Paperbark
+Ironbark
+Jarrah
+Karri
+Mountain ash
+Blue gum
+Ghost gum
+Snow gum
+River red gum
+Coolabah
+Bottlebrush
+Wattle
+Mimosa
+Silk tree
+Jacaranda
+Flame tree
+Royal poinciana|Flamboyant
+Frangipani|Plumeria
+African tulip tree
+Tabebuia|Trumpet tree
+Ipe
+Brazilwood
+Rosewood
+Purpleheart
+Zebrawood
+Lignum vitae
+Balsa
+Cecropia
+Kapok
+Ceiba
+Strangler fig
+Banyan
+Peepal|Bodhi tree|Sacred fig
+Neem
+Sal
+Sandalwood
+Mahogany
+Teak
+Ebony
+Rosewood
+Padauk
+Wenge
+Iroko
+Sapele
+Okoume
+Baobab
+Marula
+Acacia
+Umbrella thorn
+Whistling thorn
+Mopane
+Sausage tree
+Dragon tree
+Quiver tree
+Argan tree
+Carob tree
+Tamarisk
+Desert willow
+Mesquite
+Palo verde
+Ironwood
+Joshua tree
+Saguaro
+Smoke tree
+Catalpa
+Paulownia|Empress tree
+Magnolia
+Southern magnolia
+Saucer magnolia
+Star magnolia
+Dogwood
+Redbud
+Serviceberry
+Hawthorn
+Rowan|Mountain ash
+Elder|Elderberry
+Holly
+Boxwood
+Privet
+Laurel
+Rhododendron
+Camellia
+Crepe myrtle
+Myrtle
+Witch hazel
+Sassafras
+Spicebush
+Pawpaw
+Osage orange
+Honey locust
+Black locust
+Kentucky coffeetree
+Linden
+Basswood
+Lime
+Elm
+American elm
+Dutch elm
+Slippery elm
+Zelkova
+Hackberry
+Ash
+White ash
+Green ash
+Black ash
+Alder
+Hornbeam
+Hop hornbeam
+Sycamore
+Plane tree|London plane
+Sweet chestnut
+Aspen
+Trembling aspen
+Bristlecone pine
+Methuselah
+General sherman
+Hyperion
+Pando
+Dragon's blood tree
+Bonsai
+Christmas tree
+Palm
+Oak
+Pine
+Maple
+Birch
+Willow
+Redwood
+Spruce
+Fir
+Cedar
+Cypress
+Sequoia
+Poplar
+Walnut
+Hickory
+Eucalyptus
+Bamboo
+Olive
+Teak

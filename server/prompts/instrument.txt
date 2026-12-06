@@ -1,0 +1,383 @@
+# Name a musical instrument
+fillers: instrument
+Piano
+Guitar
+Drums|Drum
+Violin
+Flute
+Trumpet
+Saxophone|Sax
+Cello
+Clarinet
+Bass|Bass guitar
+Harp
+Trombone
+Ukulele
+Keyboard
+Tuba
+Harmonica
+French horn|Horn
+Oboe
+Viola
+Xylophone
+Banjo
+Accordion
+Tambourine
+Organ
+Triangle
+Bagpipes
+Recorder
+Bassoon
+Double bass|Upright bass
+Mandolin
+Cymbal
+Synthesizer|Synth
+Marimba
+Piccolo
+Glockenspiel
+Bongo
+Sitar
+Didgeridoo
+Kazoo
+Harpsichord
+Cowbell
+Theremin
+Lute
+Steel drum|Steelpan
+Timpani
+Vibraphone
+Ocarina
+Kalimba
+Djembe
+Bodhran
+Erhu
+Koto
+Shamisen
+Hurdy gurdy
+Celesta
+Zither
+Dulcimer
+Euphonium
+Sousaphone
+Cajon
+Tabla
+Balalaika
+Bouzouki
+Oud
+Glass harmonica
+-- more
+Electric guitar
+Acoustic guitar
+Classical guitar
+Twelve-string guitar|12 string guitar
+Slide guitar
+Lap steel guitar
+Pedal steel guitar
+Resonator guitar|Dobro
+Bass drum
+Snare drum
+Tom-tom
+Hi-hat
+Drum kit|Drum set
+Electronic drums
+Grand piano
+Upright piano
+Electric piano
+Rhodes
+Clavinet
+Pipe organ
+Hammond organ
+Reed organ|Harmonium
+Melodica
+Concertina
+Bandoneon
+Button accordion
+Fiddle
+Violin
+Electric violin
+Kit violin
+Viola da gamba
+Viol
+Rebec
+Hardanger fiddle
+Nyckelharpa
+Contrabassoon
+English horn|Cor anglais
+Bass clarinet
+Alto saxophone
+Tenor saxophone
+Soprano saxophone
+Baritone saxophone
+Bass saxophone
+Flugelhorn
+Cornet
+Bugle
+Piccolo trumpet
+Mellophone
+Baritone horn
+Alto horn
+Wagner tuba
+Ophicleide
+Serpent
+Sackbut
+Shawm
+Crumhorn
+Cornett|Zink
+Alphorn
+Conch shell
+Shofar
+Vuvuzela
+Pan flute|Panpipes
+Tin whistle|Penny whistle
+Irish flute
+Fife
+Bansuri
+Shakuhachi
+Dizi
+Xiao
+Ney
+Duduk
+Zurna
+Suona
+Bagpipe
+Uilleann pipes
+Gaita
+Hulusi
+Sheng
+Sho
+Khene
+Harmonica
+Jaw harp|Jew's harp
+Mouth harp
+Autoharp
+Lyre
+Kithara
+Psaltery
+Hammered dulcimer
+Appalachian dulcimer|Mountain dulcimer
+Cimbalom
+Santur
+Yangqin
+Qanun
+Kantele
+Gusli
+Kanun
+Guzheng
+Guqin
+Gayageum
+Kayagum
+Bandura
+Pipa
+Ruan
+Sanxian
+Biwa
+Charango
+Cuatro
+Tres
+Cavaquinho
+Requinto
+Vihuela
+Guitarron
+Bajo sexto
+Bajo quinto
+Tiple
+Timple
+Rubab
+Sarod
+Sarangi
+Esraj
+Dilruba
+Tanpura
+Veena
+Rudra veena
+Saraswati veena
+Santoor
+Mridangam
+Dhol
+Dholak
+Khol
+Pakhawaj
+Ghatam
+Kanjira
+Damaru
+Tabla
+Dhol tasha
+Taiko
+Kakko
+Janggu
+Buk
+Bodhran
+Riq
+Darbuka|Doumbek|Goblet drum
+Bendir
+Frame drum
+Tar
+Daf
+Udu
+Conga
+Bongos
+Timbales
+Cajon
+Guiro
+Maracas
+Claves
+Shaker
+Cabasa
+Agogo bells
+Cowbell
+Vibraslap
+Castanets
+Wood block
+Temple block
+Slapstick|Whip
+Ratchet
+Rainstick
+Ocean drum
+Thunder sheet
+Wind chimes
+Tubular bells|Chimes
+Gong
+Tam-tam
+Singing bowl
+Crotales
+Handbells
+Sleigh bells
+Glass harp
+Waterphone
+Hang drum|Handpan
+Tongue drum
+Steelpan
+Balafon
+Gyil
+Mbira
+Kalimba
+Kora
+Ngoni
+Akonting
+Valiha
+Berimbau
+Talking drum
+Dundun
+Sabar
+Ashiko
+Bata drum
+Surdo
+Repinique
+Tamborim
+Pandeiro
+Cuica
+Apito
+Ganza
+Triangle
+Xylophone
+Marimba
+Vibraphone
+Glockenspiel
+Celesta
+Toy piano
+Music box
+Hurdy-gurdy
+Barrel organ
+Calliope
+Player piano
+Mellotron
+Moog|Moog synthesizer
+Theremin
+Ondes martenot
+Keytar
+Drum machine
+Sampler
+Turntables|Turntable
+Laptop
+Vocoder
+Talk box
+Stylophone
+Omnichord
+Optigan
+Electric bass
+Fretless bass
+Upright bass
+Washtub bass
+Washboard
+Spoons
+Jug
+Bones
+Kazoo
+Comb and paper
+Musical saw
+Nose flute
+Ocarina
+Slide whistle
+Swanee whistle
+Duck call
+Siren
+Tuba
+Euphonium
+Sousaphone
+Recorder
+Bass recorder
+Tenor recorder
+Alto recorder
+Soprano recorder
+Sopranino
+Lute
+Theorbo
+Archlute
+Oud
+Bouzouki
+Baglama|Saz
+Tambura
+Balalaika
+Domra
+Mandola
+Mandocello
+Banjolele
+Tenor banjo
+Five-string banjo
+Ukulele
+Baritone ukulele
+Cello
+Double bass
+Violin
+Viola
+Harp
+Concert harp
+Celtic harp
+Paraguayan harp
+Aeolian harp
+Erhu
+Morin khuur
+Igil
+Gadulka
+Lira
+Rebab
+Kamancheh
+Sitar
+Koto
+Shamisen
+Harpsichord
+Clavichord
+Virginal
+Spinet
+Fortepiano
+Harmonium
+Accordion
+Organ
+Piano
+Keyboard
+Synth
+Drums
+Guitar
+Bass
+Flute
+Clarinet
+Oboe
+Bassoon
+Saxophone
+Trumpet
+Trombone
+French horn
+Piccolo
+Timpani
+Cymbals
+Tambourine

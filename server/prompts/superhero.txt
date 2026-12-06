@@ -1,0 +1,475 @@
+# Name a superhero
+fillers: superhero, super hero, hero, the
+Spider-Man|Spiderman
+Batman
+Superman
+Iron Man|Ironman
+Wonder Woman
+Captain America
+Hulk|The Hulk
+Thor
+Black Panther
+Wolverine
+Flash|The Flash
+Aquaman
+Black Widow
+Deadpool
+Green Lantern
+Doctor Strange
+Captain Marvel
+Ant-Man|Antman
+Hawkeye
+Robin
+Cyclops
+Storm
+Scarlet Witch
+Daredevil
+Green Arrow
+Supergirl
+Shazam
+Cyborg
+Batgirl
+Vision
+Falcon
+Star-Lord|Starlord
+Groot
+Gambit
+Rogue
+Nightwing
+Silver Surfer
+Wasp
+Jean Grey
+Beast
+Ghost Rider
+Punisher
+Martian Manhunter
+Hellboy
+Blade
+Moon Knight
+Ms. Marvel|Ms Marvel|Kamala Khan
+Luke Cage
+Iron Fist
+Nightcrawler
+Squirrel Girl
+Booster Gold
+Blue Beetle
+Zatanna
+Plastic Man
+Raven
+Starfire
+Beast Boy
+Hawkgirl
+Mister Fantastic|Mr Fantastic
+-- more
+Spider-Woman|Spiderwoman
+Spider-Gwen|Ghost-Spider|Gwen Stacy
+Miles Morales
+Spider-Man 2099
+Venom
+Carnage
+Black Cat
+Silk
+Scarlet Spider
+Ironheart
+War Machine
+Rescue
+Pepper Potts
+Iron Patriot
+Winter Soldier|Bucky|Bucky Barnes
+US Agent
+Sharon Carter|Agent 13
+Agent Carter|Peggy Carter
+Nick Fury
+Maria Hill
+Phil Coulson
+Quicksilver
+Wonder Man
+Hercules
+Valkyrie
+Sif
+Loki
+Odin
+Heimdall
+Beta Ray Bill
+Jane Foster
+Mighty Thor
+She-Hulk
+Red Hulk
+Amadeus Cho
+Skaar
+Abomination
+Captain Britain
+Union Jack
+Black Knight
+Sentry
+Nova
+Quasar
+Adam Warlock
+Gamora
+Drax
+Rocket|Rocket Raccoon
+Mantis
+Nebula
+Yondu
+Kraglin
+Cosmo
+Moondragon
+Phyla-Vell
+Photon|Monica Rambeau
+Spectrum
+Ms Marvel
+Carol Danvers
+Binary
+Marvel Boy
+Hulkling
+Wiccan
+Speed
+Stature
+Patriot
+Kate Bishop
+America Chavez
+Squirrel Girl
+Tigra
+Hellcat
+Firestar
+Iceman
+Angel
+Archangel
+Havok
+Polaris
+Banshee
+Sunfire
+Thunderbird
+Colossus
+Kitty Pryde|Shadowcat
+Psylocke
+Jubilee
+Dazzler
+Bishop
+Cable
+Domino
+X-23|Laura Kinney
+Magik
+Mirage
+Cannonball
+Sunspot
+Wolfsbane
+Karma
+Warlock
+Magneto
+Mystique
+Professor X|Charles Xavier
+Emma Frost
+Cyclops
+Phoenix
+Dark Phoenix
+Northstar
+Aurora
+Guardian
+Sasquatch
+Shaman
+Snowbird
+Puck
+Forge
+Longshot
+Multiple Man
+Strong Guy
+Siryn
+M
+Husk
+Chamber
+Synch
+Armor
+Pixie
+Hope Summers
+Blink
+Nightcrawler
+Juggernaut
+Sabretooth
+Deathstrike
+Black Bolt
+Medusa
+Crystal
+Karnak
+Gorgon
+Triton
+Lockjaw
+Human Torch
+Invisible Woman|Sue Storm
+Thing|The Thing
+Mister Fantastic
+Franklin Richards
+Valeria Richards
+Silver Sable
+Moon Girl
+Devil Dinosaur
+Echo
+Elektra
+Jessica Jones
+Misty Knight
+Colleen Wing
+Shang-Chi
+White Tiger
+Nighthawk
+Hyperion
+Doctor Spectrum
+Blue Marvel
+Spectrum
+Black Panther
+Shuri
+Okoye
+Storm
+Cloak
+Dagger
+Werewolf by Night
+Man-Thing
+Doctor Voodoo
+Wong
+Clea
+Ghost Rider
+Robbie Reyes
+Johnny Blaze
+Dr Strange
+Daredevil
+Punisher
+Captain America
+Sam Wilson
+Bucky
+Superman
+Superboy
+Conner Kent
+Power Girl
+Supergirl
+Kara Zor-El
+Steel
+Krypto
+Batwoman
+Catwoman
+Huntress
+Black Canary
+Oracle
+Spoiler
+Red Hood
+Red Robin
+Tim Drake
+Damian Wayne
+Jason Todd
+Dick Grayson
+Alfred
+Azrael
+Batwing
+Bluebird
+Signal
+Orphan
+Cassandra Cain
+Wonder Girl
+Donna Troy
+Cassie Sandsmark
+Artemis
+Nubia
+Hippolyta
+Aqualad
+Mera
+Tempest
+Kid Flash
+Wally West
+Barry Allen
+Jay Garrick
+Impulse
+Bart Allen
+Jesse Quick
+Max Mercury
+Green Lantern
+Hal Jordan
+John Stewart
+Guy Gardner
+Kyle Rayner
+Jessica Cruz
+Simon Baz
+Alan Scott
+Sinestro
+Kilowog
+Star Sapphire
+Atom
+Ray Palmer
+Firestorm
+Hawkman
+Black Lightning
+Static|Static Shock
+Icon
+Vixen
+Doctor Fate
+Spectre
+Phantom Stranger
+Swamp Thing
+John Constantine|Constantine
+Deadman
+Etrigan
+Captain Atom
+Blue Beetle
+Jaime Reyes
+Ted Kord
+Booster Gold
+The Question
+Rorschach
+Doctor Manhattan
+Nite Owl
+Silk Spectre
+Ozymandias
+Comedian
+Green Arrow
+Speedy
+Arsenal
+Red Arrow
+Mister Terrific
+Wildcat
+Sandman
+Starman
+Stargirl
+Hourman
+Jakeem Thunder
+Doctor Mid-Nite
+Obsidian
+Jade
+Power Man
+Captain Marvel Jr
+Mary Marvel
+Billy Batson
+Black Adam
+Big Barda
+Mister Miracle
+Orion
+Lightray
+Metron
+Highfather
+Elongated Man
+Ambush Bug
+Animal Man
+Metamorpho
+Black Orchid
+Katana
+Deathstroke
+Harley Quinn
+Poison Ivy
+Bane
+Joker
+Lobo
+Hawkgirl
+Fire
+Ice
+Guardian
+Plastic Man
+Martian Manhunter
+Cyborg
+Raven
+Starfire
+Beast Boy
+Terra
+Jericho
+Kid Devil
+Miss Martian
+Superboy-Prime
+Kamandi
+Jonah Hex
+Sgt Rock
+The Spirit
+The Phantom
+Flash Gordon
+The Shadow
+The Green Hornet
+Zorro
+The Lone Ranger
+Dick Tracy
+Rocketeer
+Spawn
+Invincible
+Omni-Man
+Atom Eve
+Allen the Alien
+Savage Dragon
+Witchblade
+Darkness
+Madman
+Hellboy
+Abe Sapien
+Liz Sherman
+Judge Dredd
+Tank Girl
+Teenage Mutant Ninja Turtles|Ninja Turtles|TMNT
+Leonardo
+Raphael
+Donatello
+Michelangelo
+Power Rangers
+Mighty Morphin Power Rangers
+Ultraman
+Kamen Rider
+Astro Boy
+Sailor Moon
+Goku
+All Might
+Deku|Izuku Midoriya
+Saitama|One Punch Man
+Mob
+Captain Planet
+He-Man
+She-Ra
+Darkwing Duck
+Underdog
+Mighty Mouse
+Super Grover
+Mr Incredible
+Elastigirl
+Frozone
+Dash
+Violet
+Jack-Jack
+Syndrome
+Megamind
+Hancock
+Kick-Ass
+Hit-Girl
+Big Daddy
+Captain Underpants
+Bananaman
+Danger Mouse
+Inspector Gadget
+Static Shock
+Ben 10
+Kim Possible
+Powerpuff Girls
+Blossom
+Bubbles
+Buttercup
+Robin
+Batgirl
+Nightwing
+Batman
+Wonder Woman
+Flash
+Aquaman
+Shazam
+Spider-Man
+Iron Man
+Thor
+Hulk
+Hawkeye
+Black Widow
+Ant-Man
+Wasp
+Vision
+Scarlet Witch
+Falcon
+Star-Lord
+Groot
+Deadpool
+Wolverine
+Gambit
+Rogue
+Beast
+Jean Grey
+Silver Surfer
+Moon Knight
+Blade
+Luke Cage
+Iron Fist
