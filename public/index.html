@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Nebulous: find the answer no one else would</title>
+  <meta name="description" content="A 2-player rare-answer duel in deep space. 25 seconds. One answer. The rarer, the better." />
+  <meta name="theme-color" content="#070818" />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <canvas id="stars" aria-hidden="true"></canvas>
+
+  <div id="conn" class="conn hidden" role="status">Reconnecting to mission control…</div>
+  <div id="toast" class="toast hidden" role="alert"></div>
+
+  <main id="app">
+
+    <!-- HOME -->
+    <section id="screen-home" class="screen active">
+      <header class="brand">
+        <div class="logo-star" aria-hidden="true"></div>
+        <h1>NEBULOUS</h1>
+        <p class="tagline">Find the answer no one else would.</p>
+      </header>
+
+      <div class="panel">
+        <label class="field">
+          <span>Your callsign</span>
+          <input id="name" maxlength="16" autocomplete="nickname" placeholder="e.g. Comet Kid" />
+        </label>
+
+        <div class="actions">
+          <button id="btn-quick" class="btn primary">⚡ Quick match</button>
+          <button id="btn-create" class="btn">🪐 Create private room</button>
+        </div>
+
+        <div class="join-row">
+          <input id="join-code" maxlength="4" placeholder="CODE" autocapitalize="characters" aria-label="Room code" />
+          <button id="btn-join" class="btn">Join</button>
+        </div>
+      </div>
+
+      <div class="daily-teaser panel slim">
+        <span class="badge daily">📡 Daily Transmission</span>
+        <p id="daily-prompt">Tuning in…</p>
+      </div>
+
+      <details class="panel slim how">
+        <summary>How to play</summary>
+        <ol>
+          <li>Two players get the same prompt, like <em>“Name a fruit.”</em></li>
+          <li>You have <strong>25 seconds</strong> before the star goes supernova. You get <strong>one</strong> answer.</li>
+          <li><strong>Rarer answers score more</strong>: “Apple” is common stardust, “Jabuticaba” is a distant galaxy.</li>
+          <li><strong>Faster answers score more too.</strong> Wrong answers just score 0.</li>
+          <li>Rarity learns from every player, so what's rare today might be common tomorrow.</li>
+        </ol>
+      </details>
+    </section>
+
+    <!-- QUEUE -->
+    <section id="screen-queue" class="screen">
+      <div class="radar" aria-hidden="true"><span></span></div>
+      <h2>Scanning the galaxy…</h2>
+      <p class="muted">Looking for another explorer to duel.</p>
+      <button id="btn-cancel-queue" class="btn">Cancel</button>
+    </section>
+
+    <!-- LOBBY -->
+    <section id="screen-lobby" class="screen">
+      <h2>Room <span id="lobby-code" class="code"></span></h2>
+      <div class="share">
+        <input id="share-link" readonly aria-label="Invite link" />
+        <button id="btn-copy" class="btn small">Copy link</button>
+      </div>
+
+      <div class="versus">
+        <div class="slot" id="slot-0"></div>
+        <div class="vs">VS</div>
+        <div class="slot" id="slot-1"></div>
+      </div>
+
+      <div class="panel" id="settings">
+        <div class="setting">
+          <span>Rounds</span>
+          <div class="seg" id="seg-rounds"></div>
+        </div>
+        <label class="setting toggle">
+          <span>Open with today's Daily Transmission</span>
+          <input type="checkbox" id="opt-daily" />
+        </label>
+      </div>
+
+      <button id="btn-start" class="btn primary big">Launch match 🚀</button>
+      <p id="lobby-wait" class="muted"></p>
+      <button id="btn-leave" class="btn ghost">Leave room</button>
+    </section>
+
+    <!-- COUNTDOWN -->
+    <section id="screen-countdown" class="screen">
+      <p class="round-label" id="cd-round"></p>
+      <div class="countdown" id="cd-num">3</div>
+    </section>
+
+    <!-- ROUND -->
+    <section id="screen-round" class="screen">
+      <div class="scorebar" id="scorebar"></div>
+      <p class="round-label"><span id="rd-label"></span> <span id="rd-daily" class="badge daily hidden">📡 Daily Transmission</span></p>
+      <h2 class="prompt" id="rd-prompt"></h2>
+
+      <div class="supernova" id="nova">
+        <svg viewBox="-100 -100 200 200" aria-hidden="true">
+          <defs>
+            <radialGradient id="g-core">
+              <stop offset="0%" stop-color="#ffffff" />
+              <stop offset="35%" id="g-mid" stop-color="#fff3b0" />
+              <stop offset="100%" id="g-edge" stop-color="#ffb347" stop-opacity="0" />
+            </radialGradient>
+          </defs>
+          <g id="nova-rays"></g>
+          <circle id="nova-core" r="40" fill="url(#g-core)" />
+        </svg>
+        <div class="nova-time" id="nova-time">25</div>
+        <div class="boom" id="boom"></div>
+      </div>
+
+      <form id="answer-form" class="answer-form" autocomplete="off">
+        <input id="answer" maxlength="60" placeholder="Your rarest answer…" aria-label="Your answer" />
+        <button class="btn primary" id="btn-answer">Lock in</button>
+      </form>
+      <p id="locked-msg" class="locked hidden"></p>
+
+      <div class="opp-feed" id="opp-feed">
+        <span class="opp-star" id="opp-star"></span>
+        <span id="opp-status">Opponent is scanning…</span>
+      </div>
+    </section>
+
+    <!-- REVEAL -->
+    <section id="screen-reveal" class="screen">
+      <div class="scorebar" id="scorebar-r"></div>
+      <p class="round-label" id="rv-label"></p>
+      <h2 class="prompt small" id="rv-prompt"></h2>
+      <div class="cards" id="rv-cards"></div>
+      <div class="lists">
+        <div class="panel slim">
+          <h3>Most common</h3>
+          <ol id="rv-common"></ol>
+        </div>
+        <div class="panel slim">
+          <h3>Rare gems you could've said</h3>
+          <ul id="rv-gems"></ul>
+        </div>
+      </div>
+      <button id="btn-next" class="btn primary big">Next round</button>
+      <p class="muted" id="rv-auto"></p>
+    </section>
+
+    <!-- GAME OVER -->
+    <section id="screen-over" class="screen">
+      <h2 id="ov-title"></h2>
+      <div class="final" id="ov-final"></div>
+      <div class="panel slim">
+        <table class="recap" id="ov-recap"></table>
+      </div>
+      <div class="actions">
+        <button id="btn-rematch" class="btn primary">Rematch</button>
+        <button id="btn-home" class="btn">Back to base</button>
+      </div>
+      <p class="muted" id="ov-rematch"></p>
+    </section>
+  </main>
+
+  <script src="/app.js"></script>
+</body>
+</html>
