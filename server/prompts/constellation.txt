@@ -1,4 +1,5 @@
 # Name a constellation
+complete: yes
 fillers: constellation, the constellation
 Orion
 Big Dipper|Ursa Major|Great Bear

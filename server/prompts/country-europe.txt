@@ -1,4 +1,5 @@
 # Name a country in Europe
+complete: yes
 fillers: country
 France
 Germany

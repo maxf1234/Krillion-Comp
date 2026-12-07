@@ -91,7 +91,11 @@ Kix
 - Lines starting with `--` are comments.
 - Duplicates are ignored, so you can safely append more answers.
 
-Run `npm test` afterward, since it checks that every answer matches itself.
+Run `npm run prompts` (a size and health report) and `npm test` afterward. The tests check that every answer matches itself.
+
+### Daily content bot
+
+A scheduled Claude Code session runs once a day. It adds new categories, expands the smallest ones, runs the tests, and pushes to `main`, where Railway deploys it. It follows [CONTENT_GUIDE.md](CONTENT_GUIDE.md); edit that file to steer what it adds. Each run adds a line to the run log at the bottom of the guide.
 
 ## Project layout
 
