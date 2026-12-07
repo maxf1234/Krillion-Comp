@@ -1,18 +1,17 @@
 // Turns what a player typed into a canonical answer for a category.
 //
-// Flexible on purpose, so "close enough" answers count:
+// Forgiving about formatting, strict about spelling:
 //   - ignores capitals, accents, punctuation, spaces/hyphens and plurals
 //     ("Spider man" = "spider-man" = "Spiderman", "cherries" = "Cherry")
 //   - ignores filler words for the category ("beagle dog", "gouda cheese")
 //   - ignores word order ("retriever golden")
-//   - accepts a distinctive part of a longer answer ("Bedlington" -> Bedlington terrier)
-//   - autocorrects small typos, including swapped letters ("Jupter", "Jupietr")
-//   - suggests answers for near misses or ambiguous partials ("Did you mean…?")
+//   - autocorrects small typos ONLY: 1 letter off for short answers, at most
+//     2 for long ones, swapped letters count as 1 ("Jupter", "Jupietr")
+//   - when a 1-2 letter typo is ambiguous, offers "Did you mean…?" choices
+// Partial answers ("Bedlington" for Bedlington terrier) are not accepted.
 
 const GENERIC_FILLERS = new Set(['the', 'a', 'an', 'some', 'my']);
 const TOKEN_SYNONYMS = { st: 'saint', mt: 'mount', ft: 'fort', mr: 'mister', n: 'and', w: 'with' };
-// A partial answer is accepted outright only if it covers this much of the answer.
-const PARTIAL_COVERAGE = 0.55;
 
 function normalize(text) {
   return String(text || '')
@@ -73,12 +72,14 @@ function distance(a, b, max) {
   return prev[b.length];
 }
 
-// Typos we autocorrect for a word of this many letters.
+// How many letters off an answer can be and still be autocorrected.
+// Kept strict on purpose: never more than 2 letters.
+//   1-3 letters: must be exact   4-7 letters: 1 off   8+ letters: up to 2 off
+const MAX_TYPOS = 2;
 function allowedTypos(len) {
   if (len <= 3) return 0;
-  if (len <= 8) return 1;
-  if (len <= 13) return 2;
-  return 3;
+  if (len <= 7) return 1;
+  return MAX_TYPOS;
 }
 
 // Build a lookup for one category. Answers are listed most-common first;
@@ -88,8 +89,6 @@ function buildIndex(category) {
   const answers = []; // { name, rank }
   const exact = new Map(); // key -> answer index
   const fuzzyKeys = []; // [key, answer index]
-  const byToken = new Map(); // distinctive word -> Set(answer index)
-  const formWords = []; // answer index -> [core words of each spelling]
 
   const keysFor = (form) => {
     const all = tokens(form);
@@ -99,7 +98,7 @@ function buildIndex(category) {
       out.add(core.join(''));
       if (core.length > 1) out.add([...core].sort().join(''));
     }
-    return { keys: [...out].filter(Boolean), core: core.length ? core : all };
+    return { keys: [...out].filter(Boolean) };
   };
 
   for (const line of category.answers) {
@@ -110,57 +109,24 @@ function buildIndex(category) {
     if (!primary || exact.has(primary)) continue; // duplicate entry
     const idx = answers.length;
     answers.push({ name: forms[0], rank: idx + 1 });
-    formWords.push(info.map((x) => x.core));
-    for (const { keys, core } of info) {
+    for (const { keys } of info) {
       for (const k of keys) {
         if (!exact.has(k)) {
           exact.set(k, idx);
           fuzzyKeys.push([k, idx]);
         }
       }
-      if (core.length > 1) {
-        for (const t of core) {
-          if (t.length < 3) continue;
-          if (!byToken.has(t)) byToken.set(t, new Set());
-          byToken.get(t).add(idx);
-        }
-      }
     }
   }
-  return { id: category.id, prompt: category.prompt, fillers, answers, exact, fuzzyKeys, byToken, formWords };
-}
-
-// How much of an answer the typed words make up, using the shortest spelling
-// that contains all of them ("bedlington" is 10 of 17 letters of "Bedlington terrier").
-function coverage(index, idx, words) {
-  let best = 0;
-  for (const form of index.formWords[idx]) {
-    if (!words.every((w) => form.includes(w))) continue;
-    const total = form.join('').length;
-    best = Math.max(best, words.join('').length / total);
-  }
-  return best;
-}
-
-// Answers containing every one of these words (for partial answers).
-function partialCandidates(index, words) {
-  if (!words.length || words.some((w) => w.length < 3)) return [];
-  let result = null;
-  for (const w of words) {
-    const set = index.byToken.get(w);
-    if (!set) return [];
-    result = result ? new Set([...result].filter((x) => set.has(x))) : new Set(set);
-    if (!result.size) return [];
-  }
-  return [...result].sort((a, b) => a - b);
+  return { id: category.id, prompt: category.prompt, fillers, answers, exact, fuzzyKeys };
 }
 
 /**
  * Check a player's answer.
  * Returns one of:
  *   { status: 'exact',     answer }          valid, typed as listed (give or take case/plurals/fillers)
- *   { status: 'corrected', answer }          valid after autocorrecting a typo or completing a partial
- *   { status: 'suggest',   suggestions }     not accepted, but here are close answers
+ *   { status: 'corrected', answer }          valid after autocorrecting a 1-2 letter typo
+ *   { status: 'suggest',   suggestions }     not accepted; answers 1-2 letters away to pick from
  *   { status: 'invalid' }                    not an answer for this prompt
  */
 function check(index, input) {
@@ -176,43 +142,29 @@ function check(index, input) {
 
   const name = (i) => index.answers[i].name;
 
-  // A distinctive part of a longer answer: "bedlington" -> "Bedlington terrier".
-  // Accepted only if it's most of the answer; otherwise offered as a suggestion.
-  const partial = partialCandidates(index, words);
-  const typed = words.join('').length;
-  if (partial.length === 1 && typed >= 5 && coverage(index, partial[0], words) >= PARTIAL_COVERAGE) {
-    return { status: 'corrected', answer: name(partial[0]) };
-  }
-
-  // Typos: find the closest listed spelling.
+  // Typos: find listed spellings at most 1-2 letters away (see allowedTypos).
   const k = words.join('');
   const max = allowedTypos(k.length);
-  const best = new Map(); // answer index -> best distance
-  if (k.length >= 4) {
+  const near = new Map(); // answer index -> fewest letters off
+  if (max > 0) {
     for (const [candidate, idx] of index.fuzzyKeys) {
-      const limit = Math.min(max, allowedTypos(candidate.length)) + 1; // +1 = "did you mean" range
+      const limit = Math.min(max, allowedTypos(candidate.length));
+      if (limit === 0) continue;
       const d = distance(k, candidate, limit);
-      if (d <= limit && (!best.has(idx) || d < best.get(idx))) best.set(idx, d);
+      if (d <= limit && (!near.has(idx) || d < near.get(idx))) near.set(idx, d);
     }
   }
-  const ranked = [...best.entries()].sort((a, b) => a[1] - b[1] || a[0] - b[0]);
-  if (ranked.length) {
-    const [topIdx, topD] = ranked[0];
-    const topLimit = Math.min(max, allowedTypos(Math.min(k.length, name(topIdx).length)));
-    const tie = ranked.length > 1 && ranked[1][1] === topD;
-    // Typos rarely change the first letter, so only autocorrect when it matches.
-    const sameStart = index.fuzzyKeys.some(([c, i]) => i === topIdx && c[0] === k[0] && distance(k, c, topD) === topD);
-    if (topD <= topLimit && !tie && sameStart) return { status: 'corrected', answer: name(topIdx) };
-  }
+  const ranked = [...near.entries()].sort((a, b) => a[1] - b[1] || a[0] - b[0]);
+  if (!ranked.length) return { status: 'invalid' };
 
-  const suggestions = [];
-  for (const i of partial.slice(0, 4)) suggestions.push(name(i));
-  for (const [i] of ranked) {
-    if (suggestions.length >= 4) break;
-    if (!suggestions.includes(name(i))) suggestions.push(name(i));
-  }
-  if (suggestions.length) return { status: 'suggest', suggestions };
-  return { status: 'invalid' };
+  // Autocorrect only when there's one clear closest answer and the first
+  // letter matches (typos rarely change it). Otherwise offer the close
+  // answers as "Did you mean…?" choices.
+  const [topIdx, topD] = ranked[0];
+  const tie = ranked.length > 1 && ranked[1][1] === topD;
+  const sameStart = index.fuzzyKeys.some(([c, i]) => i === topIdx && c[0] === k[0] && distance(k, c, topD) === topD);
+  if (!tie && sameStart) return { status: 'corrected', answer: name(topIdx) };
+  return { status: 'suggest', suggestions: ranked.slice(0, 3).map(([i]) => name(i)) };
 }
 
 // Back-compat helper: the canonical answer if accepted, else null.

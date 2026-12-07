@@ -87,27 +87,37 @@ test('junk never fuzzy-matches in any category', () => {
 
 const ixOf = (id) => INDEXES.find((i) => i.id === id);
 
-test('flexible: fillers, word order, partial names, swapped letters', () => {
+test('flexible formatting: fillers, word order, aliases, swapped letters', () => {
   assert.deepEqual(check(ixOf('dog-breed'), 'beagle dog'), { status: 'exact', answer: 'Beagle' });
   assert.deepEqual(check(ixOf('cheese'), 'gouda cheese'), { status: 'exact', answer: 'Gouda' });
   assert.equal(check(ixOf('dog-breed'), 'retriever golden').answer, 'Golden retriever');
-  assert.deepEqual(check(ixOf('dog-breed'), 'bedlington'), { status: 'corrected', answer: 'Bedlington terrier' });
   assert.equal(check(ixOf('planet-moon'), 'Jupietr').answer, 'Jupiter');
   assert.equal(check(ixOf('harry-potter'), 'professor snape').answer, 'Snape');
   assert.equal(check(ixOf('dinosaur'), 't rex').answer, 'Tyrannosaurus rex');
   assert.equal(check(ixOf('country'), 'untied states').answer, 'United States');
 });
 
-test('autocorrect reports corrections; near misses and ambiguous partials get suggestions', () => {
-  assert.equal(check(ixOf('fruit'), 'bananna').status, 'corrected');
-  assert.equal(check(ixOf('fruit'), 'banana').status, 'exact');
-  const weasley = check(ixOf('harry-potter'), 'weasley');
-  assert.equal(weasley.status, 'suggest');
-  assert.ok(weasley.suggestions.includes('Ron Weasley'));
-  // A typo that changes the first letter isn't auto-accepted.
-  assert.notEqual(check(ixOf('body-part'), 'river').status, 'corrected');
-  // Partial words that are a small part of a long answer aren't auto-accepted.
-  assert.notEqual(check(ixOf('board-game'), 'house').status, 'corrected');
+test('autocorrect is strict: only 1-2 letters off', () => {
+  const fruit = ixOf('fruit');
+  assert.equal(check(fruit, 'banana').status, 'exact');
+  assert.deepEqual(check(fruit, 'bananna'), { status: 'corrected', answer: 'Banana' }); // 1 off
+  assert.deepEqual(check(fruit, 'strawbery'), { status: 'corrected', answer: 'Strawberry' }); // 1 off
+  assert.equal(check(ixOf('planet-moon'), 'jupietr').answer, 'Jupiter'); // swapped letters = 1
+  assert.equal(check(ixOf('dog-breed'), 'golden retreiver').answer, 'Golden retriever'); // 2 off, long
+  // 3+ letters off: rejected.
+  assert.equal(check(fruit, 'strwbry').status, 'invalid');
+  assert.equal(check(ixOf('dog-breed'), 'goldn retrevr').status, 'invalid');
+  // Short answers (4-7 letters) allow only 1.
+  assert.equal(check(fruit, 'bnna').status, 'invalid');
+  // Partial names don't count.
+  assert.equal(check(ixOf('dog-breed'), 'bedlington').status, 'invalid');
+  assert.equal(check(ixOf('harry-potter'), 'weasley').status, 'invalid');
+  assert.equal(check(ixOf('board-game'), 'house').status, 'invalid');
+  // Close but ambiguous, or a different first letter: offer choices, don't accept.
+  const sport = check(ixOf('sport'), 'baetball');
+  assert.equal(sport.status, 'suggest');
+  assert.ok(sport.suggestions.includes('Basketball'));
+  assert.equal(check(ixOf('body-part'), 'river').status, 'suggest');
 });
 
 test('answer lists are big', () => {

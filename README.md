@@ -15,17 +15,16 @@ Rarity is a **hybrid**:
 2. Every valid answer players give is recorded in `data/stats.json`.
 3. Rarity gradually shifts toward real player behavior. If everyone starts saying "Durian," it stops being rare.
 
-### Flexible answers
+### Answer checking
 
-Answer checking is deliberately forgiving:
+Forgiving about formatting, strict about spelling:
 
 - **Ignored:** capitals, accents, punctuation, spaces and hyphens, "the/a/an", and plurals. "Spider man", "spider-man" and "Spiderman" all count.
-- **Filler words** for the prompt are optional: "beagle dog", "gouda cheese", "professor Snape".
-- **Word order** doesn't matter: "retriever golden".
-- **Distinctive partial names** count: "Bedlington" → Bedlington terrier.
+- **Filler words** for the prompt are optional ("beagle dog", "gouda cheese", "professor Snape"), and word order doesn't matter ("retriever golden").
 - **Aliases** count: `Luna` → Moon, `T rex` → Tyrannosaurus rex, `UK` → United Kingdom.
-- **Autocorrect:** close typos are corrected automatically, including swapped letters ("Jupietr" → Jupiter). The player sees what their answer became.
-- **"Did you mean…?"** appears for near misses and ambiguous answers ("Weasley" → Ron / Ginny / Fred / George), with one-tap buttons.
+- **Autocorrect only for small typos:** 1 letter off for answers of 4–7 letters, at most 2 letters off for longer ones, and none for 1–3 letter answers. Swapped letters count as one ("Jupietr" → Jupiter). The player sees what their answer was corrected to.
+- **No partial answers:** "Bedlington" doesn't count for Bedlington terrier.
+- **"Did you mean…?"** appears only when a 1–2 letter typo is ambiguous ("Baetball" → Basketball or Baseball?).
 - **Invalid answers** are rejected immediately so you can retry before the supernova.
 
 ## Features
